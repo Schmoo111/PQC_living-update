@@ -1,0 +1,15 @@
+{
+  "name": "PQC Today",
+  "short_name": "PQC Today",
+  "description": "A living briefing on post-quantum cryptography for banking.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#170d45",
+  "theme_color": "#2f1a5e",
+  "icons": [
+    {"src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png"},
+    {"src": "icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable"}
+  ]
+}
