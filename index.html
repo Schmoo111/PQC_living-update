@@ -111,7 +111,7 @@ header .stamp b{color:var(--on-brand)}
 </header>
 <nav class="jump" aria-label="Sections">
   <details id="jumpmenu"><summary><span class="lbl">Sections</span><span class="cur" id="jumpcur">Jump to a section</span></summary><div class="grid">
-  <a href="#latest">Latest</a><a href="#bottom-line">Bottom line</a><a href="#clock">The clock</a><a href="#events">What happened</a><a href="#known">Known vs unknown</a><a href="#bank">For a bank</a><a href="#rules">Deadlines</a><a href="#actions">What to do</a><a href="#solutions">Solutions</a><a href="#teams">By team</a><a href="#watch">Watchlist</a><a href="#library">Explainers</a><a href="#sources">Sources</a>
+  <a href="#latest">What's new</a><a href="#bottom-line">Bottom line</a><a href="#clock">The clock</a><a href="#events">What happened</a><a href="#known">Known vs unknown</a><a href="#bank">For a bank</a><a href="#rules">Deadlines</a><a href="#actions">What to do</a><a href="#solutions">Solutions</a><a href="#teams">By team</a><a href="#watch">Watchlist</a><a href="#library">Explainers</a><a href="#sources">Sources</a>
   </div></details>
 </nav>
 <p class="howto">Underlined terms open an explainer: a one-line answer, a plain-English version, then a deep dive. Numbers in brackets open the source.</p>
@@ -127,9 +127,20 @@ header .stamp b{color:var(--on-brand)}
 .older summary{cursor:pointer;font-size:14px;color:var(--accent);font-weight:500}
 @media (max-width:520px){.log li{grid-template-columns:1fr}.log .body{grid-column:1}}
 </style>
+<style>
+.wn{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:12px}
+.wn .latest h3{font-size:16.5px;display:flex;justify-content:space-between;align-items:baseline;gap:10px;flex-wrap:wrap}
+.wn .latest h3 small{font:500 12px var(--mono);color:var(--muted)}
+.tp{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:11px}
+.tp li{font-size:15px;display:flex;flex-direction:column;gap:3px}
+.tp .meta2{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.tp time{font:500 12px var(--mono);color:var(--muted)}
+.tag2{font:600 10.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--sevbg);color:var(--sev)}
+.tp .empty{color:var(--muted)}
+</style>
 <section id="latest">
-  <h2>Latest updates</h2>
-  <div class="latest" id="log"></div>
+  <h2>What's new</h2>
+  <div class="wn" id="wn"></div>
 </section>
 
 <style>
@@ -387,14 +398,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "meta": {
 "headline": "PQC Today",
 "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-"updated": "2026-12-06T17:45:00Z",
-"update": 4,
+"updated": "2026-12-06T17:52:00Z",
+"update": 5,
 "level": "Accelerate",
 "levelNote": "No live break",
 "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
 "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
 },
 "log": [
+{
+"date": "2026-12-06",
+"title": "Talking points refreshed",
+"body": "Replaced the change log with What's new: since the last update and the last 24 hours."
+},
 {
 "date": "2026-12-06",
 "title": "New: solutions and mitigating controls",
@@ -1816,6 +1832,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "",
 "url": "https://www.ncsc.gov.uk/whitepaper/quantum-networking-technologies",
 "tag": "Primary"
+},
+{
+"id": "openai-joint",
+"pub": "OpenAI and Anthropic",
+"title": "Joint statement on recent advances in cryptography",
+"date": "5 Dec 2026",
+"url": "https://openai.com/index/joint-statement-recent-advances-cryptography/",
+"tag": "Primary"
+},
+{
+"id": "breachnews",
+"pub": "BreachNews",
+"title": "Anthropic and OpenAI confirm AI models found weaknesses in internet cryptography",
+"date": "6 Dec 2026",
+"url": "https://breachnews.com/research/anthropic-openai-ai-cryptography-weaknesses/",
+"tag": "Secondary"
+},
+{
+"id": "vanja",
+"pub": "vanja.io",
+"title": "Anthropic and OpenAI's cryptography statement, read closely",
+"date": "6 Dec 2026",
+"url": "https://vanja.io/anthropic-openai-cryptography/",
+"tag": "Secondary"
+},
+{
+"id": "newsquawk",
+"pub": "Newsquawk (citing the FT)",
+"title": "ECB preparing letter urging eurozone banks to speed encryption upgrades",
+"date": "3 Dec 2026",
+"url": "https://www.newsquawk.com/headlines/ecb-preparing-letter-urging-eurozone-banks-to-speed-encryption-upgrades",
+"tag": "Secondary"
 }
 ],
 "teams": {
@@ -2476,6 +2524,54 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 }
 ],
 "note": "Products are named as public examples, not endorsements. Check exact versions, certifications and support with each vendor before relying on them."
+},
+"whatsnew": {
+"since": {
+"from": "2026-12-06T17:34:00Z",
+"items": [
+{
+"tag": "Confirmed",
+"text": "Still no algorithm named. As of 6 December, no paper, code or demonstration of a practical attack is public [^breachnews]."
+},
+{
+"tag": "Analysis",
+"text": "An independent scan of the two AI labs' own websites found all already use [[hybrid|hybrid]] post-quantum key exchange but still sign with P-256 keys: signatures are the harder part to migrate [^vanja]."
+},
+{
+"tag": "Reported",
+"text": "The Financial Stability Board's deputy secretary general said cyber and quantum threats may have outpaced regulators' ability to respond [^pymnts-boe]."
+}
+]
+},
+"day": {
+"items": [
+{
+"when": "5 Dec, evening UTC",
+"tag": "Official",
+"text": "OpenAI and Anthropic's joint statement: they found the weaknesses behind the US warning, the flaws are in the maths and have always existed, and NIST's post-quantum standards are unaffected [^openai-joint]."
+},
+{
+"when": "5 Dec",
+"tag": "Official",
+"text": "Both labs pulled their own post-quantum migration forward from 'several years out' to the first half of 2027, critical systems first [^openai-joint]."
+},
+{
+"when": "5 Dec",
+"tag": "Official",
+"text": "The labs are restricting access to the findings, withholding methods and adding safeguards so their models can't help build new attacks [^openai-joint]."
+},
+{
+"when": "6 Dec",
+"tag": "Unverified",
+"text": "Speculation centres on [[p-256|P-256]] after Bruce Schneier relayed a source saying it was 'broken'; he cautions that may mean weaker than expected, not practical to attack [^breachnews]."
+},
+{
+"when": "6 Dec",
+"tag": "Confirmed",
+"text": "No regulator or other vendor issued a new statement in the window; the next expected item is the ECB's letter to large eurozone banks [^newsquawk]."
+}
+]
+}
 }
 }
 </script>
@@ -2501,12 +2597,15 @@ $('deck').textContent=M.deck;
 $('stamp').innerHTML=`Last updated <b>${fmtDate(M.updated)}</b> · Update ${esc(M.update)}`;
 $('status').innerHTML=`<div class="lvl"><small>Status</small>${esc(M.level)}</div><p>${inl(M.statusLine)}</p><p class="sub">${esc(M.levelNote)}. ${esc(M.statusSub)}</p>`;
 
-/* latest log, with "new since your last visit" */
-let seen=null;try{seen=localStorage.getItem('pqc-seen')}catch(e){}
-const log=D.log||[];
-const li=e=>`<li><time>${esc(e.date)}</time><div><b>${esc(e.title)}</b>${seen&&e.date>seen?'<span class="new">New since your last visit</span>':''}</div><div class="body">${paras(e.body)}</div></li>`;
-$('log').innerHTML=`<ul class="log">${log.slice(0,3).map(li).join('')}</ul>`+(log.length>3?`<details class="older"><summary>Earlier updates (${log.length-3})</summary><ul class="log" style="margin-top:12px">${log.slice(3).map(li).join('')}</ul></details>`:'');
-try{if(log[0])localStorage.setItem('pqc-seen',log[0].date)}catch(e){}
+/* what's new: top talking points since the last update and in the last 24 hours */
+{const W=D.whatsnew||{};const TC={"Confirmed":"low","Official":"low","Reported":"med","Analysis":"med","Unverified":"high","Theoretical":"med"};
+ let seenU=null;try{seenU=+localStorage.getItem('pqc-seen-update')||null}catch(e){}
+ const isNew=seenU&&+M.update>seenU;
+ const fmt=iso=>{const d=new Date(iso);return isNaN(d)?esc(iso):d.toLocaleString('en-GB',{day:'numeric',month:'short',hour:'2-digit',minute:'2-digit',timeZone:'UTC'})+' UTC'};
+ const items=(arr,withTime)=>arr&&arr.length?`<ul class="tp">${arr.map(i=>`<li><span class="meta2"><span class="tag2 ${TC[i.tag]||'med'}">${esc(i.tag)}</span>${withTime&&i.when?`<time>${esc(i.when)}</time>`:''}</span><span>${inl(i.text)}</span></li>`).join('')}</ul>`:`<ul class="tp"><li class="empty">Nothing material.</li></ul>`;
+ const since=W.since||{},day=W.day||{};
+ $('wn').innerHTML=`<div class="latest"><h3><span>Since the last update${isNew?'<span class="new">New for you</span>':''}</span><small>${since.from?'since '+fmt(since.from):''}</small></h3>${items(since.items,false)}</div><div class="latest"><h3><span>Last 24 hours</span><small>to ${fmt(M.updated)}</small></h3>${items(day.items,true)}</div>`;
+ try{localStorage.setItem('pqc-seen-update',String(M.update))}catch(e){}}
 
 /* bottom line */
 $('bl').innerHTML=D.bottomLine.map(b=>`<li>${inl(b)}</li>`).join('');
