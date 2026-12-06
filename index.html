@@ -49,7 +49,7 @@
   --accent:#b9a2ff; --accent-soft:#2a2244; --crit:#f09ab8; --high:#f2b072; --med:#ddd07a; --low:#93d2ad;
   --crit-bg:#3a1a29; --high-bg:#3a2715; --med-bg:#333015; --low-bg:#17301f; --shadow:0 1px 2px rgba(0,0,0,.3),0 6px 20px rgba(0,0,0,.25)}
 *{box-sizing:border-box;min-width:0}
-html{scroll-padding-top:72px}
+html{scroll-padding-top:84px}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 var(--body);overflow-x:clip}
 .wrap{max-width:780px;margin:0 auto;padding:20px max(16px,env(safe-area-inset-right,0px)) 56px max(16px,env(safe-area-inset-left,0px));display:flex;flex-direction:column;gap:36px}
 a{color:var(--accent);text-underline-offset:2px}
@@ -89,9 +89,17 @@ header .stamp b{color:var(--on-brand)}
 .status p{font-size:15px}
 .status .sub{color:var(--on-brand-muted);font-size:13.5px}
 @media (max-width:480px){.status{grid-template-columns:1fr}.status .lvl{grid-row:auto;justify-self:start;display:flex;gap:8px;align-items:baseline}}
-.jump{display:flex;gap:8px;overflow-x:auto;padding-bottom:2px;scrollbar-width:none}
-.jump a{flex:none;font-size:14px;border-radius:999px;padding:6px 13px;text-decoration:none;background:var(--accent-soft);color:var(--accent);font-weight:500}
-.jump a:hover{background:var(--warm-soft);color:var(--warm-ink)}
+.jump{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;margin:-12px 0 -16px}
+.jump details{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
+.jump summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:10px;padding:10px 14px;min-height:44px;font-size:14.5px}
+.jump summary::-webkit-details-marker{display:none}
+.jump summary .lbl{font:600 12px var(--mono);text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.jump summary .cur{font-weight:600;color:var(--fg);flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.jump summary::after{content:"";flex:none;width:8px;height:8px;border-right:2.5px solid var(--accent);border-bottom:2.5px solid var(--accent);transform:rotate(45deg);margin:-4px 4px 0;transition:transform .15s}
+.jump details[open] summary::after{transform:rotate(-135deg);margin-top:4px}
+.jump .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:6px;padding:4px 10px 12px}
+.jump .grid a{font-size:14px;border-radius:10px;padding:9px 12px;text-decoration:none;background:var(--accent-soft);color:var(--accent);font-weight:500;min-height:40px;display:flex;align-items:center}
+.jump .grid a:hover,.jump .grid a[aria-current=true]{background:var(--warm-soft);color:var(--warm-ink)}
 .howto{font-size:14px;color:var(--muted);display:flex;gap:10px;flex-wrap:wrap;align-items:center}
 </style>
 <header>
@@ -102,7 +110,9 @@ header .stamp b{color:var(--on-brand)}
   <div class="status" id="status"></div>
 </header>
 <nav class="jump" aria-label="Sections">
+  <details id="jumpmenu"><summary><span class="lbl">Sections</span><span class="cur" id="jumpcur">Jump to a section</span></summary><div class="grid">
   <a href="#latest">Latest</a><a href="#bottom-line">Bottom line</a><a href="#clock">The clock</a><a href="#events">What happened</a><a href="#known">Known vs unknown</a><a href="#bank">For a bank</a><a href="#rules">Deadlines</a><a href="#actions">What to do</a><a href="#solutions">Solutions</a><a href="#teams">By team</a><a href="#watch">Watchlist</a><a href="#library">Explainers</a><a href="#sources">Sources</a>
+  </div></details>
 </nav>
 <p class="howto">Underlined terms open an explainer: a one-line answer, a plain-English version, then a deep dive. Numbers in brackets open the source.</p>
 
@@ -2533,6 +2543,17 @@ $('rulesrows').innerHTML=D.rules.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${
 /* actions + watch */
 $('acts').innerHTML=D.actions.map(a=>`<div class="act${a.now?' now':''}"><h3>${esc(a.title)}</h3><ol>${a.items.map(i=>`<li>${inl(i)}</li>`).join('')}</ol></div>`).join('');
 $('watchlist').innerHTML=D.watch.map(w=>`<li class="${w.open?'open':''}"><time>${esc(w.date)}</time><span>${inl(w.text)}</span></li>`).join('');
+
+/* section menu */
+{const jm=$('jumpmenu'),links=[...jm.querySelectorAll('.grid a')];
+ jm.addEventListener('click',e=>{if(e.target.closest('.grid a'))jm.open=false});
+ document.addEventListener('click',e=>{if(jm.open&&!jm.contains(e.target))jm.open=false});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape'&&jm.open){jm.open=false;jm.querySelector('summary').focus()}});
+ const secs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+ const spy=()=>{let cur=null;for(const sct of secs){if(sct.getBoundingClientRect().top<120)cur=sct}
+   links.forEach(a=>a.setAttribute('aria-current',cur&&a.getAttribute('href')==='#'+cur.id?'true':'false'));
+   const a=cur&&links.find(x=>x.getAttribute('href')==='#'+cur.id);$('jumpcur').textContent=a?a.textContent:'Jump to a section'};
+ let tk=false;window.addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{spy();tk=false})}},{passive:true});spy();}
 
 /* solutions */
 const SO=D.solutions;
