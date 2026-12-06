@@ -1,4 +1,4 @@
-# PQC current state
+# PQC Today
 
 A living one-page briefing on post-quantum cryptography for banking, published at https://pqc.availabiliti.com.
 
