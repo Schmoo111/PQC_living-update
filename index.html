@@ -332,14 +332,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "meta": {
 "headline": "PQC Today",
 "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-"updated": "2026-12-06T17:30:00Z",
-"update": 2,
+"updated": "2026-12-06T17:34:41Z",
+"update": 3,
 "level": "Accelerate",
 "levelNote": "No live break",
 "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
 "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
 },
 "log": [
+{
+"date": "2026-12-06",
+"title": "UK regulators push banks to move faster",
+"body": "Added the Bank of England's December moves. It reportedly told bank and market-infrastructure chiefs on 2 December to move to post-quantum cryptography as soon as possible [^pymnts-boe]; the PRA's chief told MPs she was very concerned about cryptography weaknesses [^insjournal]. Its November Financial Stability Report already called an orderly transition a priority [^boe-fsr].\n\nUpdated the UK deadlines row, a bank point, a new event card, and the risk team's links."
+},
 {
 "date": "2026-12-06",
 "title": "Renamed PQC Today; new by-team toolkit",
@@ -353,7 +358,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 ],
 "bottomLine": [
 "**No one can break bank encryption today.** No [[quantum-computer|quantum computer]] big enough exists, and officials say the newly found weaknesses are not an immediate, widespread threat [^konfirmity].",
-"**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^konfirmity].",
+"**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
 "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. See [[ai-cryptanalysis|AI-found weaknesses]].",
 "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist].",
 "**Deadlines are converging.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]; some browser and vendor changes bite as early as March 2027 [^google-chrome]."
@@ -497,6 +502,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 },
 {
 "date": "2 Dec 2026",
+"cls": "high",
+"label": "Reported",
+"topic": "Regulators",
+"title": "Bank of England tells bank chiefs to move to post-quantum cryptography as soon as possible",
+"text": "At the first meeting of its new Systemic Resilience Council, which focuses on AI-enabled cyber threats, the Bank of England reportedly told chief executives of banks and market infrastructure firms to move to [[pqc|post-quantum cryptography]] as soon as possible [^pymnts-boe]. This comes from Reuters, citing unnamed sources; no deadline was reported [^pymnts-boe].\n\nThe same day, Prudential Regulation Authority chief Katharine Braddick told Parliament's Treasury Committee she was \"very concerned\" about cryptography weaknesses [^insjournal]. She said supervisors had thought decryption was a quantum computing risk [^insjournal].\n\nThe Bank's November Financial Stability Report (confirmed) said firms should prepare by \"identifying where cryptography is used\", and pointed to the NCSC dates [^boe-fsr].",
+"so": "**So what:** the UK central bank has moved from long-term planning to \"as soon as possible\". Expect supervisors to ask UK-regulated firms for their plan."
+},
+{
+"date": "2 Dec 2026",
 "cls": "crit",
 "label": "Confirmed",
 "topic": "Government",
@@ -589,7 +603,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "points": [
 "**The industry is behind.** Only 8% of 85 EU banks surveyed by the EBA had a working migration plan [^pymnts].",
 "**Cost is material.** Boston Consulting Group estimates about $12 billion industry-wide for an orderly switch, up to $25 billion if rushed [^pymnts].",
-"**The risk owner is shifting.** The head of the Bank of England's Prudential Regulation Authority said the risk may now arise from frontier AI rather than quantum computing [^pymnts].",
+"**The risk owner is shifting.** The head of the Bank of England's Prudential Regulation Authority said the risk may now arise from frontier AI rather than quantum computing [^pymnts], and told MPs she was \"very concerned\" [^insjournal].",
 "**Suppliers set the pace.** Large banks now ask post-quantum questions in vendor risk reviews [^pqfs]; FINMA expects firms to talk to providers about roadmaps [^deloitte].",
 "**Expect fraud.** Scammers are sending fake \"quantum-safe upgrade\" notices and lookalike portals [^cyble]."
 ]
@@ -614,7 +628,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 ],
 [
 "United Kingdom",
-"NCSC migration timelines [^ncsc]; NCSC says current dates are sufficient but move sooner if possible [^pymnts]",
+"NCSC migration timelines [^ncsc]; NCSC says current dates are sufficient but move sooner if possible [^pymnts]; Bank of England reportedly told bank chiefs on 2 Dec to move as soon as possible [^pymnts-boe]; FCA expects firms not to wait for the milestones [^fca-blog]",
 "Plan by 2028; priority systems by 2031; all by 2035 [^ncsc]"
 ],
 [
@@ -679,6 +693,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "Open",
 "open": true,
 "text": "ECB letter to large eurozone banks and any new supervisory deadlines [^pymnts]."
+},
+{
+"date": "Open",
+"open": true,
+"text": "Any formal Bank of England, PRA or FCA expectation or deadline following the 2 December Systemic Resilience Council [^pymnts-boe]."
 },
 {
 "date": "1 Jan 2027",
@@ -938,7 +957,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "title": "Harvest now, decrypt later",
 "short": "Stealing encrypted data now, to unlock it once code-breaking becomes possible.",
 "plain": "Adversaries can record encrypted traffic today at little cost and wait. It is the reason the quantum threat is a present-day risk [^konfirmity].\n\nA cousin risk, \"trust now, forge later\", affects signatures in long-lived devices [^konfirmity].",
-"bank": "Anything that must stay confidential past the early 2030s, such as customer records and long-dated contracts, is exposed [^csis].",
+"bank": "Anything that must stay confidential past the early 2030s, such as customer records and long-dated contracts, is exposed [^hsbc] [^csis].",
 "deep": "The fix is to move [[key-exchange|key exchange]] first, ideally to [[hybrid|hybrid]] ML-KEM, which protects new traffic immediately; data already captured cannot be re-protected [^konfirmity].",
 "related": [
 "key-exchange",
@@ -952,7 +971,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "short": "AI systems finding new flaws in encryption maths: the accelerant of 2026.",
 "plain": "In July 2026 an Anthropic model broke a test version of HAWK, a candidate signature scheme, and sped up an attack on a weakened AES [^thn-confirm]. In December the US government said AI labs had disclosed discoveries affecting cryptography in use [^konfirmity]; OpenAI and Anthropic then confirmed they each found weaknesses while testing unreleased models [^thn-confirm].\n\nThe labs say the weaknesses \"have always existed\" in the maths; they are withholding methods and adding safeguards so their models cannot help build attacks [^thn-confirm].",
 "bank": "The threat may arrive without a quantum computer, and attackers will use AI too. Expect further findings; this is why timelines are compressing.",
-"deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm].",
+"deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal].",
 "related": [
 "cirg",
 "lattices",
@@ -1429,6 +1448,46 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "4 Dec 2026",
 "url": "https://www.itweb.co.za/article/post-quantum-calls-for-immediate-deployment-of-quantum-safe-security-as-ai-advances-accelerate-cryptographic-threats/JBwErvn3j8a76Db2",
 "tag": "Secondary"
+},
+{
+"id": "pymnts-boe",
+"pub": "PYMNTS (citing Reuters)",
+"title": "Bank of England presses lenders to adopt post-quantum cryptography fast",
+"date": "4 Dec 2026",
+"url": "https://www.pymnts.com/cybersecurity/2026/bank-of-england-presses-lenders-adopt-post-quantum-cryptography-fast/",
+"tag": "Secondary"
+},
+{
+"id": "insjournal",
+"pub": "Insurance Journal",
+"title": "UK watchdog urges banks to prepare for AI-driven cryptography risks",
+"date": "2 Dec 2026",
+"url": "https://insurancejournal.com/news/international/2026/12/02/894071.htm",
+"tag": "Secondary"
+},
+{
+"id": "boe-fsr",
+"pub": "Bank of England",
+"title": "Financial Stability Report, November 2026",
+"date": "Nov 2026",
+"url": "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026.pdf",
+"tag": "Primary"
+},
+{
+"id": "fca-blog",
+"pub": "FCA",
+"title": "Act now to be resilient in the quantum future",
+"date": "3 Nov 2026",
+"url": "https://www.fca.org.uk/news/blogs/act-now-be-resilient-quantum-future",
+"tag": "Primary"
+},
+{
+"id": "hsbc",
+"pub": "HSBC",
+"title": "Increasing focus on quantum timelines demands a disciplined response",
+"date": "2026",
+"url": "https://www.hsbc.com/news-and-views/views/hsbc-views/increasing-focus-on-quantum-timelines-demands-a-disciplined-response",
+"tag": "Primary"
 }
 ],
 "teams": {
@@ -1451,6 +1510,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "https://www.gov.uk/government/publications/advancing-a-coordinated-roadmap-for-the-transition-to-post-quantum-cryptography-in-the-financial-sector/g7-cyber-expert-group-statement-on-advancing-a-coordinated-roadmap-for-the-transition-to-post-quantum-cryptography-in-the-financial-sector-january-20",
 "Official",
 "The shared frame regulators use for banks."
+],
+[
+"Bank of England: Financial Stability Report, November 2026",
+"https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026.pdf",
+"Official",
+"Central bank view: an orderly move is a priority."
 ],
 [
 "Europol Quantum Safe Financial Forum: call to action",
@@ -1479,7 +1544,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "steps": [
 "Add PQC to the risk taxonomy, with data shelf-life as the key factor (the [[mosca|Mosca test]]).",
 "Map each market's expectations: deadlines table above.",
-"Track supervisor surveys and letters (EBA, ECB, FINMA, HKMA, MAS).",
+"Track supervisor surveys and letters (EBA, ECB, Bank of England and PRA, FINMA, HKMA, MAS).",
 "Set audit tests for inventory completeness and vendor roadmaps."
 ],
 "links": [
@@ -1500,6 +1565,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "https://www.europol.europa.eu/cms/sites/default/files/documents/Post-quantum-cryptography-report.pdf",
 "Official",
 "Risk-based way to decide what moves first."
+],
+[
+"FCA: Act now to be resilient in the quantum future",
+"https://www.fca.org.uk/news/blogs/act-now-be-resilient-quantum-future",
+"Official",
+"What the UK conduct regulator expects of firms."
 ],
 [
 "FINMA Guidance 05/2026 (summary)",
