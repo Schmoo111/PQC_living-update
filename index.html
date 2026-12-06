@@ -307,6 +307,10 @@ li::marker{color:var(--warm)}
 <section id="solutions">
   <h2>Solutions and controls</h2>
   <p class="lead" style="margin-bottom:6px" id="sollead"></p>
+  <h3 class="solsub">The standards: NIST and CNSA 2.0</h3>
+  <p style="font-size:15.5px;margin-bottom:12px" id="stdlead"></p>
+  <div class="tablewrap"><table class="stack"><thead><tr><th></th><th>NIST standards</th><th>CNSA 2.0</th></tr></thead><tbody id="stdrows"></tbody></table></div>
+  <p class="oneline" id="stdbank"></p>
   <h3 class="solsub">Which solution for which job</h3>
   <div class="tablewrap"><table class="stack"><thead><tr><th>The job</th><th>Use now</th><th>Readiness</th><th>Watch out for</th></tr></thead><tbody id="jobs"></tbody></table></div>
   <h3 class="solsub">What is available</h3>
@@ -406,6 +410,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
 },
 "log": [
+{
+"date": "2026-12-06",
+"title": "Added NIST vs CNSA 2.0 comparison",
+"body": "New comparison table in Solutions and controls."
+},
 {
 "date": "2026-12-06",
 "title": "Talking points refreshed",
@@ -1191,7 +1200,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "group": "events",
 "title": "CNSA 2.0",
 "short": "The NSA's list of approved algorithms for US national-security systems.",
-"plain": "It sets the strongest options: ML-KEM-1024, ML-DSA-87, LMS/XMSS for firmware and AES-256 [^konfirmity]. New national-security systems must comply from 1 January 2027 [^konfirmity].",
+"plain": "It sets the strongest options: ML-KEM-1024, ML-DSA-87, LMS/XMSS for firmware and AES-256 [^konfirmity]. New national-security systems must comply from 1 January 2027 [^konfirmity].\n\nCNSA 2.0 does not invent new maths: the NSA chose its algorithms from those NIST selected, then picked the strongest settings [^cnsa-faq]. See the side-by-side comparison in the Solutions and controls section.",
 "bank": "Many vendors build to it, so it shapes what products banks can buy.",
 "deep": "Interim baselines where full PQC is not ready: RSA-3072 or P-384 [^konfirmity].",
 "related": [
@@ -1864,6 +1873,22 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "3 Dec 2026",
 "url": "https://www.newsquawk.com/headlines/ecb-preparing-letter-urging-eurozone-banks-to-speed-encryption-upgrades",
 "tag": "Secondary"
+},
+{
+"id": "cnsa-faq",
+"pub": "NSA",
+"title": "The Commercial National Security Algorithm Suite 2.0 and quantum computing FAQ",
+"date": "Dec 2024",
+"url": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF",
+"tag": "Primary"
+},
+{
+"id": "nist-news",
+"pub": "NIST",
+"title": "NIST releases first 3 finalized post-quantum encryption standards",
+"date": "13 Aug 2024",
+"url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+"tag": "Primary"
 }
 ],
 "teams": {
@@ -2572,6 +2597,42 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 }
 ]
 }
+},
+"standards": {
+"lead": "**[[nist|NIST]] writes the rulebook for everyone; [[cnsa2|CNSA 2.0]] is the NSA's stricter subset of it for US national-security systems.** NSA chose the CNSA 2.0 algorithms from those NIST selected, so it adds no new maths: it narrows the menu to the strongest settings and attaches hard dates [^cnsa-faq].",
+"rows": [
+[
+"Who sets it",
+"NIST, the US standards body, after a public competition [^gsma]",
+"NSA, the US signals-intelligence and security agency [^cnsa-faq]"
+],
+[
+"What it is",
+"Official standards anyone can adopt: FIPS 203 ([[ml-kem|ML-KEM]]), FIPS 204 ([[ml-dsa|ML-DSA]]), FIPS 205 ([[hash-sigs|SLH-DSA]]) [^nist-news]",
+"The list of algorithms and settings approved for national-security systems [^cnsa-faq]"
+],
+[
+"Who must follow it",
+"US federal agencies; everyone else adopts it voluntarily",
+"National-security systems and their suppliers"
+],
+[
+"Choice",
+"Several algorithms, each at several strength levels",
+"Fewer options, strongest settings only: ML-KEM-1024, ML-DSA-87, LMS/XMSS for firmware, AES-256 [^konfirmity]"
+],
+[
+"Hybrid modes",
+"Allowed during the transition",
+"Stricter: the common web hybrid is not full CNSA 2.0 compliance [^konfirmity]"
+],
+[
+"Key dates",
+"Plans to deprecate RSA and elliptic curves after 2030 [^cyble]",
+"New national-security purchases must comply from 1 January 2027 [^konfirmity]"
+]
+],
+"bank": "**For a bank:** build to NIST, which regulators and auditors will expect. CNSA 2.0 matters indirectly: many vendors build to it, it is a useful gold standard for the most sensitive systems, and it can apply directly if the bank serves US government clients."
 }
 }
 </script>
@@ -2653,6 +2714,12 @@ $('watchlist').innerHTML=D.watch.map(w=>`<li class="${w.open?'open':''}"><time>$
    links.forEach(a=>a.setAttribute('aria-current',cur&&a.getAttribute('href')==='#'+cur.id?'true':'false'));
    const a=cur&&links.find(x=>x.getAttribute('href')==='#'+cur.id);$('jumpcur').textContent=a?a.textContent:'Jump to a section'};
  let tk=false;window.addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(()=>{spy();tk=false})}},{passive:true});spy();}
+
+/* standards comparison */
+const ST=D.standards;
+if(ST){$('stdlead').innerHTML=inl(ST.lead);$('stdbank').innerHTML=inl(ST.bank);
+ const sh=['','NIST standards','CNSA 2.0'];
+ $('stdrows').innerHTML=ST.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${sh[i]}"${i===0?' style="font-weight:600"':''}>${inl(c)}</td>`).join('')}</tr>`).join('');}
 
 /* solutions */
 const SO=D.solutions;
