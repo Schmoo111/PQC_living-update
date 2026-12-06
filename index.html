@@ -353,7 +353,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 ],
 "bottomLine": [
 "**No one can break bank encryption today.** No [[quantum-computer|quantum computer]] big enough exists, and officials say the newly found weaknesses are not an immediate, widespread threat [^konfirmity].",
-"**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
+"**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^konfirmity].",
 "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. See [[ai-cryptanalysis|AI-found weaknesses]].",
 "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist].",
 "**Deadlines are converging.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]; some browser and vendor changes bite as early as March 2027 [^google-chrome]."
@@ -938,7 +938,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "title": "Harvest now, decrypt later",
 "short": "Stealing encrypted data now, to unlock it once code-breaking becomes possible.",
 "plain": "Adversaries can record encrypted traffic today at little cost and wait. It is the reason the quantum threat is a present-day risk [^konfirmity].\n\nA cousin risk, \"trust now, forge later\", affects signatures in long-lived devices [^konfirmity].",
-"bank": "Anything that must stay confidential past the early 2030s, such as customer records and long-dated contracts, is exposed [^hsbc] [^csis].",
+"bank": "Anything that must stay confidential past the early 2030s, such as customer records and long-dated contracts, is exposed [^csis].",
 "deep": "The fix is to move [[key-exchange|key exchange]] first, ideally to [[hybrid|hybrid]] ML-KEM, which protects new traffic immediately; data already captured cannot be re-protected [^konfirmity].",
 "related": [
 "key-exchange",
@@ -1325,14 +1325,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "2026",
 "url": "https://postquantum.com/cnsa-2-0/financial-services/",
 "tag": "Secondary"
-},
-{
-"id": "hsbc",
-"pub": "HSBC",
-"title": "Increasing focus on quantum timelines demands a disciplined response",
-"date": "2026",
-"url": "https://www.hsbc.com/news-and-views/views/hsbc-views/increasing-focus-on-quantum-timelines-demands-a-disciplined-response",
-"tag": "Primary"
 },
 {
 "id": "nist",
