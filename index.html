@@ -102,7 +102,7 @@ header .stamp b{color:var(--on-brand)}
   <div class="status" id="status"></div>
 </header>
 <nav class="jump" aria-label="Sections">
-  <a href="#latest">Latest</a><a href="#bottom-line">Bottom line</a><a href="#clock">The clock</a><a href="#events">What happened</a><a href="#known">Known vs unknown</a><a href="#bank">For a bank</a><a href="#rules">Deadlines</a><a href="#actions">What to do</a><a href="#teams">By team</a><a href="#watch">Watchlist</a><a href="#library">Explainers</a><a href="#sources">Sources</a>
+  <a href="#latest">Latest</a><a href="#bottom-line">Bottom line</a><a href="#clock">The clock</a><a href="#events">What happened</a><a href="#known">Known vs unknown</a><a href="#bank">For a bank</a><a href="#rules">Deadlines</a><a href="#actions">What to do</a><a href="#solutions">Solutions</a><a href="#teams">By team</a><a href="#watch">Watchlist</a><a href="#library">Explainers</a><a href="#sources">Sources</a>
 </nav>
 <p class="howto">Underlined terms open an explainer: a one-line answer, a plain-English version, then a deep dive. Numbers in brackets open the source.</p>
 
@@ -258,6 +258,44 @@ li::marker{color:var(--warm)}
 .teamnote{font-size:13.5px;color:var(--muted);margin-top:10px}
 @media (max-width:700px){.teampanel{grid-template-columns:1fr}}
 </style>
+<style>
+.solsub{font:600 18px var(--display);margin:22px 0 10px}
+.solsub:first-of-type{margin-top:0}
+.rd{font:600 10.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:999px;white-space:nowrap;background:var(--sevbg);color:var(--sev)}
+.cats{display:flex;flex-direction:column;gap:10px}
+.cat{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--sev);border-radius:14px;box-shadow:var(--shadow)}
+.cat summary{cursor:pointer;list-style:none;padding:13px 16px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:4px 12px;align-items:center}
+.cat summary::-webkit-details-marker{display:none}
+.cat summary b{font-family:var(--display);font-size:16.5px}
+.cat summary .one{grid-column:1/-1;font-size:14.5px;color:var(--muted)}
+.cat summary::after{content:"Details +";grid-column:1/-1;font-size:13px;color:var(--accent);font-weight:600}
+.cat[open] summary::after{content:"Hide \2212"}
+.cat .body{padding:0 16px 14px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px;font-size:14.5px}
+.cat .body h4{font:600 12px var(--body);text-transform:uppercase;letter-spacing:.05em;color:var(--muted);margin:0 0 4px}
+.cat .ex{grid-column:1/-1}
+.cat .ex ul{margin:0;padding-left:18px;display:flex;flex-direction:column;gap:5px}
+.ctrls{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}
+.cgroup{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--brand-2);border-radius:14px;padding:14px 16px;box-shadow:var(--shadow)}
+.cgroup h4{font:600 16px var(--display);margin:0 0 10px}
+.cgroup ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.cgroup li{font-size:14.5px;display:flex;flex-direction:column;gap:2px}
+.cgroup li b{display:flex;gap:8px;align-items:baseline;justify-content:space-between}
+.when{font:600 10.5px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--warm-ink);white-space:nowrap}
+.solnote{font-size:13.5px;color:var(--muted);margin-top:10px}
+</style>
+<section id="solutions">
+  <h2>Solutions and controls</h2>
+  <p class="lead" style="margin-bottom:6px" id="sollead"></p>
+  <h3 class="solsub">Which solution for which job</h3>
+  <div class="tablewrap"><table class="stack"><thead><tr><th>The job</th><th>Use now</th><th>Readiness</th><th>Watch out for</th></tr></thead><tbody id="jobs"></tbody></table></div>
+  <h3 class="solsub">What is available</h3>
+  <div class="cats" id="cats"></div>
+  <h3 class="solsub">Mitigating controls</h3>
+  <p style="margin-bottom:12px;font-size:15.5px" id="ctrllead"></p>
+  <div class="ctrls" id="ctrls"></div>
+  <p class="solnote" id="solnote"></p>
+</section>
+
 <section id="teams">
   <h2>Find what you need, by team</h2>
   <p class="lead" style="margin-bottom:12px" id="teamslead"></p>
@@ -339,14 +377,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "meta": {
 "headline": "PQC Today",
 "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-"updated": "2026-12-06T17:34:41Z",
-"update": 3,
+"updated": "2026-12-06T17:50:00Z",
+"update": 4,
 "level": "Accelerate",
 "levelNote": "No live break",
 "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
 "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
 },
 "log": [
+{
+"date": "2026-12-06",
+"title": "New: solutions and mitigating controls",
+"body": "Added a Solutions and controls section: which solution fits which job, what is available now and how ready it is (with public product examples), and the controls that cut risk during migration. New explainers cover post-quantum VPNs, pre-shared keys, quantum key distribution and product validation."
+},
 {
 "date": "2026-12-06",
 "title": "UK regulators push banks to move faster",
@@ -1114,7 +1157,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "deep": "A device that only verifies classical signatures may need physical replacement once those signatures can be forged [^konfirmity]. Hash-based signatures are the usual choice for firmware.",
 "related": [
 "signatures",
-"hash-sigs"
+"hash-sigs",
+"validation"
 ]
 },
 "cnsa2": {
@@ -1140,6 +1184,57 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "related": [
 "lattices",
 "ai-cryptanalysis"
+]
+},
+"vpn": {
+"group": "fix",
+"title": "Post-quantum VPNs (IPsec / IKEv2)",
+"short": "Encrypted tunnels between sites, upgraded to add ML-KEM to how they agree keys.",
+"plain": "Many bank links run over VPNs: encrypted tunnels between offices, data centres and partners. Each tunnel agrees a secret key using IKEv2. The upgrade adds ML-KEM to that step, alongside the classical method [^cf-ipsec].",
+"bank": "Partner and branch links carry long-lived data, so they are prime targets for harvest now, decrypt later.",
+"deep": "RFC 9370 allows up to seven extra key exchanges in IKEv2, which can be post-quantum KEMs such as ML-KEM [^paloalto]. The IETF draft for hybrid ML-KEM in IKEv2 arrived only in late 2025, roughly four years after TLS [^cf-ipsec]. Signatures (ML-DSA) for VPN authentication follow later on most platforms [^cisco-fw].",
+"related": [
+"key-exchange",
+"ml-kem",
+"ppk",
+"hybrid"
+]
+},
+"ppk": {
+"group": "fix",
+"title": "Pre-shared keys (PPK)",
+"short": "A secret key placed in advance and mixed into the key exchange as extra protection.",
+"plain": "Two sites share a secret key ahead of time. It is mixed into the normal key exchange, so a future attacker who breaks the public-key part still lacks the secret.",
+"bank": "A useful stop-gap for a few critical fixed links, not for the whole estate.",
+"deep": "Defined for IKEv2 in RFC 8784 [^cisco-fw]. The UK NCSC notes pre-placed symmetric keys bring key management and usability challenges [^ncsc-qsc].",
+"related": [
+"vpn",
+"symmetric",
+"qkd"
+]
+},
+"qkd": {
+"group": "fix",
+"title": "Quantum key distribution (QKD)",
+"short": "Sharing keys using quantum physics over special hardware; not a substitute for PQC.",
+"plain": "QKD uses the physics of light to share keys and detect eavesdropping. It needs dedicated hardware and links, and it cannot do digital signatures [^ncsc-qsc].",
+"bank": "Not a migration strategy. At most, a supplement on specific high-value links, always alongside PQC.",
+"deep": "The UK NCSC will not support QKD for government or military use, calls PQC the best mitigation, and says other sectors should not rely on QKD alone [^ncsc-qkd]. QKD also provides no authentication, so PQC is still needed [^cf-ipsec].",
+"related": [
+"pqc",
+"ppk"
+]
+},
+"validation": {
+"group": "bank",
+"title": "Algorithm vs module validation (CAVP and FIPS 140-3)",
+"short": "Two different certificates: one proves the algorithm is implemented correctly, the other approves the whole device.",
+"plain": "Vendors can show an algorithm passed NIST's tests (CAVP) long before the whole product earns FIPS 140-3 approval. Many regulated uses require the second.",
+"bank": "Ask vendors which one they hold for ML-KEM and ML-DSA, and when the full validation is expected.",
+"deep": "Several HSM makers hold CAVP certificates for ML-KEM, ML-DSA and SLH-DSA, while mainstream platforms such as nShield 5 and Luna G7/K7 were still in the FIPS 140-3 queue for combined validation in late 2026 [^enc-hsm].",
+"related": [
+"hsm",
+"nist"
 ]
 }
 },
@@ -1495,6 +1590,222 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "2026",
 "url": "https://www.hsbc.com/news-and-views/views/hsbc-views/increasing-focus-on-quantum-timelines-demands-a-disciplined-response",
 "tag": "Primary"
+},
+{
+"id": "apple",
+"pub": "Apple",
+"title": "Quantum-secure cryptography in Apple operating systems",
+"date": "2026",
+"url": "https://support.apple.com/en-gb/guide/security/secc7c82e533/web",
+"tag": "Primary"
+},
+{
+"id": "cf-sase",
+"pub": "Cloudflare",
+"title": "Cloudflare One: post-quantum encryption across the full platform",
+"date": "23 Feb 2026",
+"url": "https://blog.cloudflare.com/post-quantum-sase",
+"tag": "Primary"
+},
+{
+"id": "aws-pqc",
+"pub": "AWS",
+"title": "Post-quantum cryptography at AWS",
+"date": "2026",
+"url": "https://aws.amazon.com/fr/security/post-quantum-cryptography/",
+"tag": "Primary"
+},
+{
+"id": "pq-openssl",
+"pub": "PostQuantum.com",
+"title": "OpenSSL 3.5 ships with post-quantum cryptography on by default",
+"date": "Apr 2025",
+"url": "https://postquantum.com/security-pqc/openssl-3-5-pqc-default/",
+"tag": "Secondary"
+},
+{
+"id": "openssl35",
+"pub": "OpenSSL Library",
+"title": "OpenSSL 3.5 final release",
+"date": "8 Apr 2025",
+"url": "https://openssl-library.org/post/2025-04-08-openssl-35-final-release",
+"tag": "Primary"
+},
+{
+"id": "java",
+"pub": "Oracle",
+"title": "Post-quantum cryptography in long-term support JDK releases",
+"date": "2026",
+"url": "https://blogs.oracle.com/java/post-quantum-cryptography-in-long-term-support-jdk-releases",
+"tag": "Primary"
+},
+{
+"id": "ms-pqc",
+"pub": "Microsoft",
+"title": "Post-quantum cryptography APIs now generally available on Microsoft platforms",
+"date": "18 Nov 2025",
+"url": "https://techcommunity.microsoft.com/blog/microsoft-security-blog/-/4469093",
+"tag": "Primary"
+},
+{
+"id": "ms-guide",
+"pub": "Microsoft",
+"title": "Companion guide: transitioning to post-quantum cryptography",
+"date": "2026",
+"url": "https://techcommunity.microsoft.com/discussions/windows-security/companion-guide-transitioning-to-post-quantum-cryptography/4504853",
+"tag": "Primary"
+},
+{
+"id": "oqs",
+"pub": "Open Quantum Safe",
+"title": "Open Quantum Safe project",
+"date": "",
+"url": "https://openquantumsafe.org/",
+"tag": "Primary"
+},
+{
+"id": "paloalto",
+"pub": "Palo Alto Networks",
+"title": "Configure post-quantum IKEv2 VPNs with RFC 9242 and RFC 9370 hybrid keys",
+"date": "2026",
+"url": "https://docs.paloaltonetworks.com/content/techdocs/en_US/network-security/quantum-security/administration/configure-quantum-resistant-ikev2-vpns/configure-post-quantum-ikev2-vpns-with-rfc-9242-and-rfc-9370-hybrid-keys",
+"tag": "Primary"
+},
+{
+"id": "cisco-fw",
+"pub": "Cisco",
+"title": "Preparing for post-quantum cryptography: the Secure Firewall roadmap",
+"date": "2026",
+"url": "https://blogs.cisco.com/security/preparing-for-post-quantum-cryptography-the-secure-firewall-roadmap",
+"tag": "Primary"
+},
+{
+"id": "cf-ipsec",
+"pub": "Cloudflare",
+"title": "Post-quantum encryption for Cloudflare IPsec is generally available",
+"date": "30 Apr 2026",
+"url": "https://blog.cloudflare.com/post-quantum-ipsec",
+"tag": "Primary"
+},
+{
+"id": "entrust",
+"pub": "Entrust",
+"title": "Entrust nShield HSMs achieve NIST CAVP validation",
+"date": "2025",
+"url": "https://www.entrust.com/company/newsroom/entrust-nshield-hsms-achieve-validation-from-nist-cryptographic-algorithm-validation-program",
+"tag": "Primary"
+},
+{
+"id": "enc-hsm",
+"pub": "Encryption Consulting",
+"title": "Are your HSMs post-quantum ready?",
+"date": "Late 2026",
+"url": "https://www.encryptionconsulting.com/?p=91957",
+"tag": "Secondary"
+},
+{
+"id": "enc-hsm2",
+"pub": "Encryption Consulting",
+"title": "PQC certificates need quantum-safe HSMs",
+"date": "2026",
+"url": "https://www.encryptionconsulting.com/?p=91647",
+"tag": "Secondary"
+},
+{
+"id": "aws-kms",
+"pub": "AWS",
+"title": "Post-quantum keys in AWS KMS",
+"date": "2026",
+"url": "https://docs.aws.amazon.com/kms/latest/developerguide/pqkeys.html",
+"tag": "Primary"
+},
+{
+"id": "gcp-kms",
+"pub": "Google Cloud",
+"title": "Quantum-safe digital signatures in Cloud KMS",
+"date": "28 Jul 2026",
+"url": "https://cloud.google.com/blog/products/identity-security/future-proofing-data-integrity-quantum-safe-digital-signatures-in-cloud-kms",
+"tag": "Primary"
+},
+{
+"id": "digicert",
+"pub": "DigiCert",
+"title": "DigiCert's 2029 post-quantum infrastructure migration plan",
+"date": "28 May 2026",
+"url": "https://www.digicert.com/blog/digicert-post-quantum-infrastructure-migration-plan",
+"tag": "Primary"
+},
+{
+"id": "digicert-pki",
+"pub": "DigiCert",
+"title": "Planning for post-quantum cryptography (PKI playbook)",
+"date": "2026",
+"url": "https://docs.digicert.com/zh/trust-architecture-playbook/issuance-pillar/planning-for-post-quantum-cryptography.html",
+"tag": "Primary"
+},
+{
+"id": "sectigo",
+"pub": "Sectigo",
+"title": "Private PQC certificates in Sectigo Certificate Manager",
+"date": "14 Apr 2026",
+"url": "https://www.sectigo.com/resource-library/private-pqc-in-sectigo-certificate-manager",
+"tag": "Primary"
+},
+{
+"id": "enc-inv",
+"pub": "Encryption Consulting",
+"title": "Top cryptographic inventory vendors and methodologies",
+"date": "2026",
+"url": "https://www.encryptionconsulting.com/cryptographic-inventory-vendors/",
+"tag": "Secondary"
+},
+{
+"id": "ibm",
+"pub": "IBM",
+"title": "Quantum-safe discovery and assessment",
+"date": "2026",
+"url": "https://www.ibm.com/partnerplus/directory/solution/0820",
+"tag": "Primary"
+},
+{
+"id": "qz-inv",
+"pub": "Quantum Zeitgeist",
+"title": "Comparing post-quantum discovery tools",
+"date": "Oct 2026",
+"url": "https://quantumzeitgeist.com/?p=362421",
+"tag": "Secondary"
+},
+{
+"id": "sonatype",
+"pub": "Sonatype",
+"title": "Sonatype Guide CBOM (preview)",
+"date": "2026",
+"url": "https://help.sonatype.com/en/sonatype-guide-cbom.html",
+"tag": "Primary"
+},
+{
+"id": "cbom",
+"pub": "OWASP CycloneDX",
+"title": "Cryptography Bill of Materials (CBOM)",
+"date": "",
+"url": "https://cyclonedx.org/capabilities/cbom",
+"tag": "Primary"
+},
+{
+"id": "ncsc-qsc",
+"pub": "UK NCSC",
+"title": "Preparing for quantum-safe cryptography",
+"date": "",
+"url": "https://www.ncsc.gov.uk/whitepaper/quantum-safe-cryptography",
+"tag": "Primary"
+},
+{
+"id": "ncsc-qkd",
+"pub": "UK NCSC",
+"title": "Quantum networking technologies",
+"date": "",
+"url": "https://www.ncsc.gov.uk/whitepaper/quantum-networking-technologies",
+"tag": "Primary"
 }
 ],
 "teams": {
@@ -1792,6 +2103,369 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 ]
 }
 ]
+},
+"solutions": {
+"lead": "The tools to start are mostly here already. Key exchange is the most mature; certificates and hardware are catching up. Use the guide below to match each job to what is ready, then apply the controls that cut risk while the rest arrives.",
+"jobs": [
+[
+"Websites, APIs and mobile apps",
+"[[hybrid|Hybrid]] key exchange in [[tls|TLS 1.3]]; keep classical certificates from non-P-256 issuers for now",
+"Ready",
+"Old proxies and inspection devices that can't handle larger handshakes"
+],
+[
+"Internal service-to-service traffic",
+"Hybrid TLS; pilot post-quantum certificates from a private CA",
+"Partly ready",
+"Every library and load balancer in the path must support it"
+],
+[
+"Site-to-site and partner VPNs",
+"[[vpn|IPsec VPN]] with ML-KEM added to the key exchange",
+"Partly ready",
+"Both ends must upgrade; IKEv1 fallback switches it off"
+],
+[
+"Admin access (SSH)",
+"Hybrid key exchange, now the default in OpenSSH [^konfirmity]",
+"Ready",
+"Old SSH clients and appliances"
+],
+[
+"Data at rest and backups",
+"[[symmetric|AES-256]]; protect the keys that wrap it with PQC or HSM-held keys",
+"Ready",
+"Keys delivered or wrapped with RSA or ECC"
+],
+[
+"Code, firmware and update signing",
+"[[hash-sigs|LMS/XMSS]] or ML-DSA, held in an [[hsm|HSM]] or cloud key service",
+"Partly ready",
+"Devices that can only check old signatures"
+],
+[
+"Long-lived signed records",
+"ML-DSA or SLH-DSA, or dual classical + post-quantum signatures",
+"Pilot",
+"Verifying software and archive formats"
+],
+[
+"Public website certificates",
+"Wait for post-quantum public certificates; move off P-256 issuers now",
+"Not yet",
+"Chrome's 15 March 2027 P-256 cut-off [^google-chrome]"
+],
+[
+"Payment HSMs, cards and terminals",
+"Follow scheme and vendor roadmaps; plan hardware refresh",
+"Not yet",
+"Long device lifecycles and certification cycles"
+],
+[
+"Highest-value fixed links",
+"PQC, optionally plus a [[ppk|pre-shared key]]; [[qkd|QKD]] only as a supplement",
+"Interim",
+"Key management effort; QKD hardware and distance limits"
+]
+],
+"cats": [
+{
+"name": "Hybrid TLS in browsers, operating systems and cloud",
+"ready": "Ready",
+"one": "The quickest win: protects traffic against harvest now, decrypt later.",
+"what": "Adds ML-KEM to the normal key exchange at the start of each connection.",
+"for": "Websites, APIs, mobile apps, cloud services.",
+"watch": "Needs TLS 1.3; some middleboxes and TLS inspection tools need upgrades.",
+"ex": [
+[
+"Apple: on by default for apps using its networking APIs in iOS 26 and macOS 26 [^apple]",
+""
+],
+[
+"Cloudflare: well over 60% of human traffic to its network already uses hybrid ML-KEM [^cf-sase]",
+""
+],
+[
+"AWS: hybrid ML-KEM on CloudFront, KMS and S3 endpoints [^aws-pqc]",
+""
+],
+[
+"OpenSSL 3.5: hybrid is the default TLS key exchange [^pq-openssl]",
+""
+]
+],
+"cls": "low"
+},
+{
+"name": "Crypto libraries and operating-system APIs",
+"ready": "Ready",
+"one": "What developers build with: ML-KEM and ML-DSA are now in mainstream libraries.",
+"what": "Programming interfaces for the new algorithms.",
+"for": "In-house applications, middleware, custom protocols.",
+"watch": "Use long-term-support versions and approved libraries; never write your own crypto.",
+"ex": [
+[
+"OpenSSL 3.5, long-term support until April 2030 [^openssl35]",
+""
+],
+[
+"Java: ML-KEM and ML-DSA since JDK 24; JDK 27 adds the remaining core pieces (Sept 2026) [^java]",
+""
+],
+[
+"Windows Server 2025, Windows 11 and .NET 10: ML-KEM and ML-DSA generally available [^ms-pqc]",
+""
+],
+[
+"Open Quantum Safe: open-source libraries for testing [^oqs]",
+""
+]
+],
+"cls": "low"
+},
+{
+"name": "Post-quantum VPNs and firewalls",
+"ready": "Partly ready",
+"one": "Site-to-site encryption is moving now; remote access and signatures follow.",
+"what": "Adds ML-KEM to the IPsec (IKEv2) key exchange, alongside classical Diffie-Hellman.",
+"for": "Branch, data-centre and partner links.",
+"watch": "Both ends must support the same method; check firmware versions and interoperability.",
+"ex": [
+[
+"Palo Alto Networks: post-quantum IKEv2 VPNs from PAN-OS 11.2 [^paloalto]",
+""
+],
+[
+"Cisco Secure Firewall: ML-KEM targeted for late 2026, ML-DSA in 2027 [^cisco-fw]",
+""
+],
+[
+"Cisco routers and Fortinet FortiOS 7.6.6+ validated with Cloudflare's post-quantum IPsec [^cf-ipsec]",
+""
+],
+[
+"Apple: post-quantum encryption in its built-in VPN client [^apple]",
+""
+]
+],
+"cls": "med"
+},
+{
+"name": "HSMs and cloud key management",
+"ready": "Partly ready",
+"one": "The vaults for the most important keys now support the new algorithms; certification is catching up.",
+"what": "Generate and use ML-KEM, ML-DSA and LMS keys inside protected hardware.",
+"for": "CA keys, code signing, payment and data-protection keys.",
+"watch": "Algorithm certification (CAVP) is not the same as full FIPS 140-3 module validation, which most mainstream HSMs still await [^enc-hsm]. ML-DSA signing costs roughly 5x ECDSA [^enc-hsm2].",
+"ex": [
+[
+"Entrust nShield 5 firmware 13.8: ML-DSA, ML-KEM and SLH-DSA [^entrust]",
+""
+],
+[
+"Thales Luna firmware 7.9: native ML-KEM and ML-DSA [^enc-hsm]",
+""
+],
+[
+"AWS KMS: ML-DSA keys in FIPS 140-3 Level 3 HSMs [^aws-kms]",
+""
+],
+[
+"Google Cloud KMS: ML-DSA, SLH-DSA and ML-KEM generally available (July 2026) [^gcp-kms]",
+""
+]
+],
+"cls": "med"
+},
+{
+"name": "PKI and certificates",
+"ready": "Partly ready",
+"one": "Private post-quantum certificates can be issued today; public web certificates are not there yet.",
+"what": "Certificate authorities that issue ML-DSA certificates and manage their lifecycle.",
+"for": "Internal mTLS, devices, code signing, testing.",
+"watch": "Public post-quantum certificates depend on browser and CA/Browser Forum acceptance; some revocation checks (OCSP) don't yet cover them [^digicert-pki].",
+"ex": [
+[
+"DigiCert Private CA: ML-DSA certificates today [^digicert]",
+""
+],
+[
+"Sectigo Private PQC inside its certificate manager [^sectigo]",
+""
+],
+[
+"Microsoft Active Directory Certificate Services: ML-DSA server certificates [^ms-guide]",
+""
+],
+[
+"Let's Encrypt: quantum-resistant certificates from early February 2027 [^thn-confirm]",
+""
+]
+],
+"cls": "med"
+},
+{
+"name": "Discovery and inventory tools",
+"ready": "Ready",
+"one": "Find where encryption lives before replacing it.",
+"what": "Scan code, networks, hosts and certificate stores and output a [[inventory|CBOM]].",
+"for": "Building and maintaining the inventory.",
+"watch": "No single technique finds everything; combine methods [^enc-inv].",
+"ex": [
+[
+"IBM Quantum Safe Explorer and Guardium Cryptography Manager [^ibm]",
+""
+],
+[
+"Keyfactor, SandboxAQ and others with different strengths [^qz-inv]",
+""
+],
+[
+"Sonatype CBOM CLI: free preview tool for code and cloud [^sonatype]",
+""
+],
+[
+"OWASP CycloneDX: the standard CBOM format [^cbom]",
+""
+]
+],
+"cls": "low"
+},
+{
+"name": "Pre-shared keys mixed into key exchange",
+"ready": "Interim",
+"one": "A stop-gap for fixed, high-value links where PQC is not yet supported.",
+"what": "Adds a secret, pre-placed key to the VPN key exchange (RFC 8784).",
+"for": "A small number of critical point-to-point links.",
+"watch": "Key distribution and rotation are hard to run at scale [^ncsc-qsc].",
+"ex": [
+[
+"Supported in Cisco Secure Firewall's post-quantum roadmap [^cisco-fw]",
+""
+]
+],
+"cls": "med"
+},
+{
+"name": "Quantum key distribution (QKD)",
+"ready": "Not recommended",
+"one": "Physics-based key sharing over special hardware; not a replacement for PQC.",
+"what": "Shares keys using quantum effects over fibre or free-space links.",
+"for": "At most, a supplement on specific high-value links.",
+"watch": "Needs specialist hardware and gives no digital signatures [^ncsc-qsc]; the UK NCSC says it should not be relied on alone [^ncsc-qkd].",
+"ex": [
+[
+"UK NCSC: PQC is the best mitigation [^ncsc-qkd]",
+""
+]
+],
+"cls": "crit"
+}
+],
+"ctrlLead": "These reduce risk now, whatever stage the migration is at. Most are good security practice anyway.",
+"controls": [
+{
+"name": "Protect data in transit",
+"items": [
+[
+"Switch on hybrid key exchange",
+"Closes the harvest-now gap on new traffic wherever products already support it.",
+"Now"
+],
+[
+"Enforce TLS 1.3 and IKEv2",
+"Older protocols cannot carry post-quantum key exchange; IKEv1 fallback disables it [^paloalto].",
+"Now"
+],
+[
+"Upgrade TLS inspection and proxies",
+"Devices in the middle must support hybrid groups or they force a downgrade.",
+"Next"
+],
+[
+"Prefer private links for the most sensitive flows",
+"Less exposure on the public internet means less to harvest.",
+"Next"
+]
+]
+},
+{
+"name": "Reduce what can be harvested",
+"items": [
+[
+"Shorten data retention",
+"Data that is deleted cannot be decrypted later.",
+"Now"
+],
+[
+"Encrypt sensitive records at the application layer",
+"Use AES-256 with keys held in an HSM, so a captured connection reveals less.",
+"Next"
+],
+[
+"Classify data by secrecy lifetime",
+"Drives priority: anything secret past 2030 goes first ([[mosca|Mosca test]]).",
+"Now"
+]
+]
+},
+{
+"name": "Harden what you have",
+"items": [
+[
+"Use stronger interim classical settings",
+"Where PQC isn't ready: P-384 or RSA-3072, AES-256 [^konfirmity].",
+"Now"
+],
+[
+"Move off P-256 certificate issuers",
+"Required for Chrome from 15 March 2027 [^google-chrome].",
+"Now"
+],
+[
+"Sign firmware with hash-based signatures",
+"Protects devices that must be trusted for years ([[hash-sigs|LMS/XMSS]]).",
+"Next"
+],
+[
+"Automate certificate lifecycle",
+"Makes swapping algorithms a routine renewal, not a project.",
+"Next"
+]
+]
+},
+{
+"name": "Govern the change",
+"items": [
+[
+"Keep a live cryptographic inventory",
+"You can only protect and swap what you can see.",
+"Ongoing"
+],
+[
+"Set a crypto policy and monitor it",
+"Alert on weak algorithms and on critical connections that are not post-quantum.",
+"Next"
+],
+[
+"Write PQC into contracts",
+"Require dated support for FIPS 203/204 and hybrid modes from suppliers.",
+"Now"
+],
+[
+"Stop buying non-upgradable hardware",
+"Avoid locking in another decade of quantum-vulnerable devices.",
+"Now"
+],
+[
+"Track exceptions with expiry dates",
+"Any system left on classical crypto needs an owner and an end date.",
+"Ongoing"
+]
+]
+}
+],
+"note": "Products are named as public examples, not endorsements. Check exact versions, certifications and support with each vendor before relying on them."
 }
 }
 </script>
@@ -1859,6 +2533,16 @@ $('rulesrows').innerHTML=D.rules.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${
 /* actions + watch */
 $('acts').innerHTML=D.actions.map(a=>`<div class="act${a.now?' now':''}"><h3>${esc(a.title)}</h3><ol>${a.items.map(i=>`<li>${inl(i)}</li>`).join('')}</ol></div>`).join('');
 $('watchlist').innerHTML=D.watch.map(w=>`<li class="${w.open?'open':''}"><time>${esc(w.date)}</time><span>${inl(w.text)}</span></li>`).join('');
+
+/* solutions */
+const SO=D.solutions;
+if(SO){$('sollead').textContent=SO.lead;$('ctrllead').textContent=SO.ctrlLead;$('solnote').textContent=SO.note;
+ const RC={"Ready":"low","Partly ready":"med","Pilot":"med","Interim":"med","Not yet":"high","Not recommended":"crit"};
+ const jh=['The job','Use now','Readiness','Watch out for'];
+ $('jobs').innerHTML=SO.jobs.map(r=>`<tr>${r.map((c,i)=>i===2?`<td data-l="${jh[i]}"><span class="rd ${RC[c]||'med'}">${esc(c)}</span></td>`:`<td data-l="${jh[i]}"${i===0?' style="font-weight:600"':''}>${inl(c)}</td>`).join('')}</tr>`).join('');
+ $('cats').innerHTML=SO.cats.map(c=>`<details class="cat ${RC[c.ready]||'med'}"><summary><b>${esc(c.name)}</b><span class="rd">${esc(c.ready)}</span><span class="one">${inl(c.one)}</span></summary><div class="body"><div><h4>What it does</h4>${inl(c.what)}</div><div><h4>Use it for</h4>${inl(c.for)}</div><div><h4>Watch out for</h4>${inl(c.watch)}</div><div class="ex"><h4>Examples</h4><ul>${c.ex.map(e=>`<li>${inl(e[0])}</li>`).join('')}</ul></div></div></details>`).join('');
+ $('ctrls').innerHTML=SO.controls.map(g=>`<div class="cgroup"><h4>${esc(g.name)}</h4><ul>${g.items.map(([t,w,when])=>`<li><b><span>${esc(t)}</span><span class="when">${esc(when)}</span></b><span>${inl(w)}</span></li>`).join('')}</ul></div>`).join('');
+}
 
 /* teams */
 const TM=D.teams;
