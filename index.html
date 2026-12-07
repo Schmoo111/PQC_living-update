@@ -133,6 +133,17 @@ header .deck.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:v
 .listen audio{flex:1 1 260px;min-width:0;height:40px}
 .listen .rec{flex-basis:100%;font-size:12.5px;color:var(--muted)}
 .refresh{flex:none;width:32px;height:32px;margin-left:6px;padding:0;border-radius:50%;border:1px solid rgba(255,255,255,.24);background:rgba(255,255,255,.12);color:var(--on-brand);font:600 17px/1 var(--body);cursor:pointer;display:inline-grid;place-items:center}.refresh:hover{background:rgba(255,255,255,.22)}.refresh:disabled{opacity:.5}.refresh.spin{animation:rf .8s linear infinite}@keyframes rf{to{transform:rotate(360deg)}}
+.mini{position:fixed;left:50%;bottom:calc(12px + env(safe-area-inset-bottom,0px));transform:translate(-50%,140%);width:min(560px,calc(100% - 24px));z-index:40;display:flex;align-items:center;gap:10px;padding:8px 10px 8px 8px;border-radius:16px;background:var(--brand);color:var(--on-brand);box-shadow:0 10px 30px rgba(20,10,60,.35);transition:transform .25s ease;visibility:hidden}
+.mini.on{transform:translate(-50%,0);visibility:visible}
+.mini button{flex:none;border:0;cursor:pointer;color:inherit;background:rgba(255,255,255,.14);border-radius:50%;width:40px;height:40px;display:grid;place-items:center;font:600 16px/1 var(--body)}
+.mini .pp{background:var(--warm-on-brand);color:#2a1200}
+.mini .mi{flex:1;min-width:0;display:flex;flex-direction:column;gap:5px}
+.mini .mt{font:600 13px var(--body);display:flex;justify-content:space-between;gap:8px;white-space:nowrap}
+.mini .mt span:last-child{font:500 12px var(--mono);opacity:.8}
+.mini .bar{height:6px;border-radius:3px;background:rgba(255,255,255,.22);cursor:pointer;position:relative}
+.mini .bar i{position:absolute;inset:0 auto 0 0;border-radius:3px;background:var(--warm-on-brand);width:0}
+.mini .x{width:32px;height:32px;font-size:15px;background:transparent}
+@media (prefers-reduced-motion:reduce){.mini{transition:none}}
 .latest{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--warm);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
 .log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
 .log li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 14px}
@@ -157,6 +168,7 @@ header .deck.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:v
 <section id="latest">
   <h2>What's new</h2>
   <div class="listen" id="listen" hidden></div>
+  <div class="mini" id="mini" role="region" aria-label="Audio player"><button type="button" class="pp" id="mpp" aria-label="Pause">❚❚</button><div class="mi"><div class="mt"><span id="mname">What's new</span><span id="mtime">0:00</span></div><div class="bar" id="mbar" role="slider" aria-label="Seek" tabindex="0"><i id="mfill"></i></div></div><button type="button" class="x" id="mx" aria-label="Stop and close player">✕</button></div>
   <div class="wn" id="wn"></div>
 </section>
 
@@ -3317,9 +3329,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   },
   "audio": {
-   "recorded": "2026-12-07T10:41:00Z",
+   "recorded": "2026-12-07T11:14:00Z",
    "update": 8,
-   "v": "8a",
+   "v": "8b",
    "voices": [
     "emma",
     "boss"
@@ -3426,7 +3438,22 @@ $('status').innerHTML=`<summary><span class="lvl"><small>Status</small>${esc(M.l
   L.hidden=false;const au=L.querySelector('audio');
   L.querySelector('.vs').addEventListener('click',e=>{const b=e.target.closest('[data-voice]');if(!b)return;const play=!au.paused;cur=b.dataset.voice;
     try{localStorage.setItem('pqc-voice',cur)}catch(x){}
-    L.querySelectorAll('[data-voice]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.voice===cur));au.src=src(cur);if(play)au.play().catch(()=>{})});}}
+    L.querySelectorAll('[data-voice]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.voice===cur));au.src=src(cur);if(play)au.play().catch(()=>{})});
+  /* mini player: follows you down the page while playing, tucks away when paused or when the main player is in view */
+  const mini=$('mini'),mpp=$('mpp'),mfill=$('mfill'),mtime=$('mtime'),mbar=$('mbar');let inView=true,hideT=null;
+  const t=x=>isFinite(x)?Math.floor(x/60)+':'+String(Math.floor(x%60)).padStart(2,'0'):'0:00';
+  const show=()=>{const want=!inView&&au.currentTime>0&&!au.ended&&(!au.paused||hideT!==null);mini.classList.toggle('on',want);mini.setAttribute('aria-hidden',String(!want))};
+  new IntersectionObserver(es=>{inView=es[0].isIntersecting;show()},{rootMargin:'-60px 0px 0px 0px'}).observe(L);
+  au.addEventListener('play',()=>{clearTimeout(hideT);hideT=null;mpp.textContent='❚❚';mpp.setAttribute('aria-label','Pause');$('mname').textContent=(NM[cur]||['Audio'])[0]+' · What\'s new';show()});
+  au.addEventListener('pause',()=>{mpp.textContent='▶';mpp.setAttribute('aria-label','Play');clearTimeout(hideT);hideT=setTimeout(()=>{hideT=null;show()},8000);show()});
+  au.addEventListener('ended',()=>{clearTimeout(hideT);hideT=null;show()});
+  au.addEventListener('timeupdate',()=>{const d=au.duration||0;mfill.style.width=(d?au.currentTime/d*100:0)+'%';mtime.textContent=t(au.currentTime)+' / '+t(d)});
+  mpp.addEventListener('click',()=>{au.paused?au.play().catch(()=>{}):au.pause()});
+  $('mx').addEventListener('click',()=>{au.pause();clearTimeout(hideT);hideT=null;mini.classList.remove('on');mini.setAttribute('aria-hidden','true')});
+  const seek=x=>{const r=mbar.getBoundingClientRect(),d=au.duration;if(d)au.currentTime=Math.max(0,Math.min(1,(x-r.left)/r.width))*d};
+  mbar.addEventListener('click',e=>seek(e.clientX));
+  mbar.addEventListener('keydown',e=>{if(e.key==='ArrowRight')au.currentTime+=10;if(e.key==='ArrowLeft')au.currentTime-=10});
+  mini.setAttribute('aria-hidden','true');}}
 
 /* bottom line */
 $('bl').innerHTML=D.bottomLine.map(b=>`<li>${inl(b)}</li>`).join('');
