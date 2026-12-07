@@ -402,14 +402,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "meta": {
 "headline": "PQC Today",
 "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-"updated": "2026-12-06T17:52:00Z",
-"update": 5,
+"updated": "2026-12-07T07:34:00Z",
+"update": 6,
 "level": "Accelerate",
 "levelNote": "No live break",
 "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
 "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
 },
 "log": [
+{
+"date": "2026-12-07",
+"title": "NSA reportedly weighs curbs on AI code-breaking research",
+"body": "New event card and What's new items on the Reuters report that the NSA is weighing restrictions on AI cryptography research, and that Google, OpenAI and Anthropic paused such work. Added the 10 December House hearing and the BN254 warning; updated known/unknown, watchlist and the AI-found weaknesses explainer."
+},
 {
 "date": "2026-12-06",
 "title": "Added NIST vs CNSA 2.0 comparison",
@@ -559,6 +564,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 },
 "events": [
 {
+"date": "6 Dec 2026",
+"cls": "high",
+"label": "Reported",
+"topic": "Government",
+"title": "NSA reportedly weighs curbs on AI-powered code-breaking research",
+"text": "Reuters, citing two unnamed sources, reports that the NSA is weighing broad restrictions on cryptography research by AI companies [^theblock-nsa]. Options include government security clearances for staff doing sensitive work, an NSA first look at significant findings, and limits on commercial AI's ability to find flaws in algorithms [^theblock-nsa] [^unite-nsa].\n\nGoogle, OpenAI and Anthropic have reportedly already paused this research at the NSA's request: Anthropic since October, Google since November [^theblock-nsa]. It is unclear whether the proposals will become formal rules or who would enforce them [^theblock-nsa]. Critics note that foreign labs are free to pursue the same work [^unite-nsa].",
+"so": "**So what:** details of the weakness may stay secret for longer, so banks should not wait for disclosure before acting. Assume capable adversaries may find the same flaws."
+},
+{
 "date": "5 Dec 2026",
 "cls": "crit",
 "label": "Confirmed",
@@ -653,7 +667,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "**Which algorithm is affected.** Not named by the NSA or the companies [^thn-confirm].",
 "**Whether it is P-256 and X25519.** That is cryptographer Filippo Valsorda's reading of the NSA's wording, not confirmed [^cyble]. A source told Bruce Schneier \"P-256 was broken\", with no details [^darkreading].",
 "**Whether a quantum computer is needed,** or what an attack would cost [^thn-confirm]. Mozilla's wording points to an advance on ordinary computers [^thn-confirm].",
-"**Whether Chrome's change is linked** to the discovery [^bleeping]."
+"**Whether Chrome's change is linked** to the discovery [^bleeping].",
+"**Whether the NSA will restrict AI cryptography research,** and how that would affect public disclosure. Reported by Reuters from unnamed sources [^theblock-nsa]."
 ]
 },
 "bank": {
@@ -783,6 +798,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "Open",
 "open": true,
 "text": "Any formal Bank of England, PRA or FCA expectation or deadline following the 2 December Systemic Resilience Council [^pymnts-boe]."
+},
+{
+"date": "Open",
+"open": true,
+"text": "Whether the NSA formally restricts AI cryptography research, or requires early access to findings [^theblock-nsa]."
+},
+{
+"date": "10 Dec 2026",
+"text": "US House Homeland Security subcommittee hearing on frontier AI and encryption risks [^house-hearing]."
 },
 {
 "date": "1 Jan 2027",
@@ -1056,7 +1080,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "short": "AI systems finding new flaws in encryption maths: the accelerant of 2026.",
 "plain": "In July 2026 an Anthropic model broke a test version of HAWK, a candidate signature scheme, and sped up an attack on a weakened AES [^thn-confirm]. In December the US government said AI labs had disclosed discoveries affecting cryptography in use [^konfirmity]; OpenAI and Anthropic then confirmed they each found weaknesses while testing unreleased models [^thn-confirm].\n\nThe labs say the weaknesses \"have always existed\" in the maths; they are withholding methods and adding safeguards so their models cannot help build attacks [^thn-confirm].",
 "bank": "The threat may arrive without a quantum computer, and attackers will use AI too. Expect further findings; this is why timelines are compressing.",
-"deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal].",
+"deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa].",
 "related": [
 "cirg",
 "lattices",
@@ -1889,6 +1913,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "13 Aug 2024",
 "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
 "tag": "Primary"
+},
+{
+"id": "theblock-nsa",
+"pub": "The Block (citing Reuters)",
+"title": "NSA weighs restrictions on AI-powered cryptography research as Google, OpenAI and Anthropic pause work: Reuters",
+"date": "6 Dec 2026",
+"url": "https://www.theblock.co/news/regulation/2026-12-06-nsa-weighs-restrictions-on-ai-powered-cryptography-research-as-google-openai-and-anthropic-pause-work-reuters-450823",
+"tag": "Secondary"
+},
+{
+"id": "unite-nsa",
+"pub": "Unite.AI (citing Reuters)",
+"title": "NSA Considers Security Clearances for Sensitive AI Cryptography Work",
+"date": "6 Dec 2026",
+"url": "https://www.unite.ai/nsa-considers-security-clearances-for-sensitive-ai-cryptography-work/",
+"tag": "Secondary"
+},
+{
+"id": "house-hearing",
+"pub": "House Committee on Homeland Security",
+"title": "Media advisory: Ogles announces hearing to assess US resilience against AI threats, encryption risks, and major IT failures",
+"date": "3 Dec 2026",
+"url": "https://homeland.house.gov/2026/12/03/media-advisory-ogles-announces-hearing-to-assess-us-resilience-against-ai-threats-encryption-risks-and-major-it-failures/",
+"tag": "Primary"
+},
+{
+"id": "ct-bn254",
+"pub": "Cointelegraph",
+"title": "BN254 explained: What Ethereum's warning means for crypto",
+"date": "7 Dec 2026",
+"url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
+"tag": "Secondary"
 }
 ],
 "teams": {
@@ -2552,48 +2608,56 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 },
 "whatsnew": {
 "since": {
-"from": "2026-12-06T17:34:00Z",
+"from": "2026-12-06T17:52:00Z",
 "items": [
 {
-"tag": "Confirmed",
-"text": "Still no algorithm named. As of 6 December, no paper, code or demonstration of a practical attack is public [^breachnews]."
-},
-{
-"tag": "Analysis",
-"text": "An independent scan of the two AI labs' own websites found all already use [[hybrid|hybrid]] post-quantum key exchange but still sign with P-256 keys: signatures are the harder part to migrate [^vanja]."
+"tag": "Reported",
+"text": "The NSA is reportedly weighing curbs on AI-powered code-breaking research, including security clearances for AI lab staff and a first look at major findings [^theblock-nsa] [^unite-nsa]. Reuters, citing two unnamed sources, could not say whether these will become formal rules [^theblock-nsa]."
 },
 {
 "tag": "Reported",
-"text": "The Financial Stability Board's deputy secretary general said cyber and quantum threats may have outpaced regulators' ability to respond [^pymnts-boe]."
+"text": "Google, OpenAI and Anthropic have reportedly paused AI cryptography research at the NSA's request; Anthropic's work has been on hold since October and Google's since November [^theblock-nsa]."
+},
+{
+"tag": "Analysis",
+"text": "If adopted, these curbs could slow public disclosure of which algorithm is affected. OpenAI and Anthropic say slowing legitimate research will not stop adversaries from making similar discoveries [^theblock-nsa]."
+},
+{
+"tag": "Confirmed",
+"text": "A US House Homeland Security subcommittee will hold a hearing on frontier AI and encryption risks on 10 December [^house-hearing]."
+},
+{
+"tag": "Reported",
+"text": "The Ethereum Foundation said a niche elliptic curve used in some blockchain privacy tools, BN254, should be treated as insecure [^ct-bn254]. No link to the AI labs' findings has been shown, and no method was named [^ct-bn254]."
 }
 ]
 },
 "day": {
 "items": [
 {
-"when": "5 Dec, evening UTC",
-"tag": "Official",
-"text": "OpenAI and Anthropic's joint statement: they found the weaknesses behind the US warning, the flaws are in the maths and have always existed, and NIST's post-quantum standards are unaffected [^openai-joint]."
+"when": "6 Dec, evening UTC",
+"tag": "Reported",
+"text": "Reuters: the NSA is weighing broad restrictions on AI-powered cryptography research by AI companies, including clearances and early NSA access to findings [^theblock-nsa]. The NSA and the companies did not immediately comment [^theblock-nsa]."
 },
 {
-"when": "5 Dec",
-"tag": "Official",
-"text": "Both labs pulled their own post-quantum migration forward from 'several years out' to the first half of 2027, critical systems first [^openai-joint]."
+"when": "6 Dec",
+"tag": "Reported",
+"text": "Google, OpenAI and Anthropic have paused AI cryptography research at the NSA's request, according to the same report [^theblock-nsa]. Critics say foreign labs remain free to pursue the work [^unite-nsa]."
 },
 {
-"when": "5 Dec",
-"tag": "Official",
-"text": "The labs are restricting access to the findings, withholding methods and adding safeguards so their models can't help build new attacks [^openai-joint]."
+"when": "6 Dec",
+"tag": "Reported",
+"text": "The Ethereum Foundation said the BN254 curve should now be treated as insecure; it says ordinary Ethereum wallets are not affected [^ct-bn254]. BN254 is not one of the mainstream web or payment curves."
 },
 {
 "when": "6 Dec",
 "tag": "Unverified",
-"text": "Speculation centres on [[p-256|P-256]] after Bruce Schneier relayed a source saying it was 'broken'; he cautions that may mean weaker than expected, not practical to attack [^breachnews]."
+"text": "Speculation still centres on [[p-256|P-256]] after Bruce Schneier relayed a source saying it was 'broken'; he cautions that may mean weaker than expected, not practical to attack [^breachnews]."
 },
 {
-"when": "6 Dec",
+"when": "7 Dec",
 "tag": "Confirmed",
-"text": "No regulator or other vendor issued a new statement in the window; the next expected item is the ECB's letter to large eurozone banks [^newsquawk]."
+"text": "Still no algorithm named, and no new regulator statement overnight. The next fixed date is the US House hearing on 10 December [^house-hearing]."
 }
 ]
 }
