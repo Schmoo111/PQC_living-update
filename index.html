@@ -442,6 +442,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "log": [
   {
    "date": "2026-12-07",
+   "title": "More detail on CNSA 2.0",
+   "body": "Expanded the CNSA 2.0 explainer (full algorithm list, deadlines, timeline by type of system, hybrids, the CNSA 1.0 interim, the December 2026 NSA advisory, what it means for a bank). Added two rows and fuller dates to the NIST vs CNSA 2.0 table. Added two NSA links for the procurement team."
+  },
+  {
+   "date": "2026-12-07",
    "title": "Microsoft follows Chrome on P-256; Windows cut-off is 23 February",
    "body": "Updated the Chrome card into a Chrome and Microsoft card: Edge and WebView2 distrust P-256 certificate issuers from 15 March 2027 and Windows drops P-256 roots on 23 February 2027, with certificate-tracker counts. Updated bottom line, known/unknown, clock, actions, watchlist, solutions, the P-256 explainer and the infrastructure team. Added the UK regulators' joint effective-practices paper to the Bank of England card, the UK rules row and the board and risk team links."
   },
@@ -1460,15 +1465,18 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "cnsa2": {
    "group": "events",
    "title": "CNSA 2.0",
-   "short": "The NSA's list of approved algorithms for US national-security systems.",
-   "plain": "It sets the strongest options: ML-KEM-1024, ML-DSA-87, LMS/XMSS for firmware and AES-256 [^konfirmity]. New national-security systems must comply from 1 January 2027 [^konfirmity].\n\nCNSA 2.0 does not invent new maths: the NSA chose its algorithms from those NIST selected, then picked the strongest settings [^cnsa-faq]. See the side-by-side comparison in the Solutions and controls section.",
-   "bank": "Many vendors build to it, so it shapes what products banks can buy.",
-   "deep": "Interim baselines where full PQC is not ready: RSA-3072 or P-384 [^konfirmity].",
+   "short": "The NSA's rulebook for US national-security systems: the strongest post-quantum settings, with hard deadlines.",
+   "plain": "CNSA 2.0 (Commercial National Security Algorithm Suite 2.0) is the [[nsa|NSA]]'s list of approved cryptography for US national-security systems [^cnsa-faq]. It does not invent new maths: the NSA picked from algorithms [[nist|NIST]] selected, then chose the strongest settings [^cnsa-faq].\n\n**The menu is short.** [[ml-kem|ML-KEM-1024]] to agree keys; [[ml-dsa|ML-DSA-87]] for signatures; [[hash-sigs|LMS or XMSS]] for signing software and firmware; [[symmetric|AES-256]] to encrypt data; SHA-384 or SHA-512 for [[hash-functions|fingerprints]] [^cnsa-faq].\n\n**The dates are firm.** New purchases must comply from 1 January 2027 [^cnsa-faq]. Equipment that cannot support CNSA 2.0 must be phased out by 31 December 2030, and CNSA 2.0 is mandated by 31 December 2031 [^cnsa-faq]. The aim is for all national-security systems to be quantum-resistant by 2035 [^cnsa-faq].",
+   "bank": "It does not bind most banks: the NSA says it is \"not a requirement beyond\" national-security systems [^cnsa-faq]. It still matters in three ways.\n\nFirst, many technology vendors build to it, so it shapes the products banks can buy and when. Second, it is a useful gold standard for a bank's most sensitive systems. Third, it can apply directly where a bank provides systems or services to US national-security customers.\n\nOn 2 December 2026 the NSA told buyers to \"specify CNSA 2.0 requirements in acquisitions\" and to prefer validated products [^nsa-pr]. A bank's procurement team can ask vendors the same questions.",
+   "deep": "**Timeline by type of system.** The NSA's 2022 announcement set dates to support and prefer CNSA 2.0, then to use it exclusively [^entrust-cnsa]:\n\nSoftware and firmware signing: prefer by 2025, exclusively by 2030. Web browsers, servers and cloud services: 2025, then 2033. Traditional networking equipment such as VPNs and routers: 2026, then 2030. Operating systems: 2027, then 2033 [^entrust-cnsa].\n\n**Signing comes first** because firmware and hardware roots of trust are hard to change once a device ships [^ec-advisory]. The NSA expected LMS or XMSS signing to begin in 2025, before validated ML-DSA is widely available [^cnsa-faq].\n\n**Hybrids.** The NSA \"will not require\" hybrid products, but allows them where products or interoperability need them [^cnsa-faq]. The common web hybrid uses ML-KEM-768, so it is not full CNSA 2.0 compliance [^konfirmity].\n\n**Until the switch,** commercial equipment follows the older CNSA 1.0 suite, which uses RSA-3072 and [[p-384|P-384]] [^cnsa-faq] [^konfirmity]. Bigger RSA or elliptic-curve keys are not a fix for the quantum threat [^cnsa-faq].\n\n**The December 2026 advisory** (\"Immediate Actions to Push Toward Post-Quantum\") set no new deadline [^ec-advisory]. It asks for a cryptographic [[inventory|inventory]], TLS 1.3 with hybrid key exchange, post-quantum certificate authorities, re-signed firmware, vendor updates and isolation of systems that cannot be upgraded [^ec-advisory].\n\nWhether a system counts as a national-security system is decided under NIST SP 800-59 [^cnsa-faq].",
    "related": [
     "nist",
+    "nsa",
     "ml-kem",
     "ml-dsa",
-    "nsa"
+    "hash-sigs",
+    "hybrid",
+    "validation"
    ],
    "aliases": [
     "CNSA 2.0",
@@ -2479,7 +2487,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "id": "cnsa-faq",
    "pub": "NSA",
    "title": "The Commercial National Security Algorithm Suite 2.0 and quantum computing FAQ",
-   "date": "Dec 2024",
+   "date": "Dec 2024 (v2.1)",
    "url": "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF",
    "tag": "Primary"
   },
@@ -2649,6 +2657,30 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "title": "Banks grow weary over cost of AI-powered threat protections",
    "date": "6 Dec 2026",
    "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "nsa-pr",
+   "pub": "NSA",
+   "title": "NSA advises immediate transition to post-quantum cryptography to protect national security systems",
+   "date": "2 Dec 2026",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+   "tag": "Primary"
+  },
+  {
+   "id": "entrust-cnsa",
+   "pub": "Entrust",
+   "title": "NSA announces new post-quantum resistant algorithm suite 2.0 and transition timetable",
+   "date": "7 Oct 2022",
+   "url": "https://www.entrust.com/blog/2022/10/nsa-announces-new-post-quantum-resistant-algorithm-suite-2-0-and-transition-timetable",
+   "tag": "Secondary"
+  },
+  {
+   "id": "ec-advisory",
+   "pub": "Encryption Consulting",
+   "title": "NSA's PQC advisory and the 2027 CNSA 2.0 deadline",
+   "date": "3 Dec 2026",
+   "url": "https://www.encryptionconsulting.com/nsa-pqc-advisory-cnsa-2-0-2027-deadline/",
    "tag": "Secondary"
   }
  ],
@@ -2936,6 +2968,18 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://cisa.gov/resources-tools/resources/quantum-readiness-migration-post-quantum-cryptography",
       "Official",
       "Includes what to ask technology vendors."
+     ],
+     [
+      "NSA: advises immediate transition to post-quantum cryptography (2 Dec 2026)",
+      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+      "Official",
+      "Tells buyers to write CNSA 2.0 into purchases and prefer validated products."
+     ],
+     [
+      "NSA: CNSA 2.0 and quantum computing FAQ",
+      "https://media.defense.gov/2022/Sep/07/2003071836/-1/-1/0/CSI_CNSA_2.0_FAQ_.PDF",
+      "Official",
+      "The algorithm list, deadlines and stance on hybrids, in question-and-answer form."
      ],
      [
       "CISA Post-Quantum Cryptography Initiative",
@@ -3428,17 +3472,27 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    [
     "Choice",
     "Several algorithms, each at several strength levels",
-    "Fewer options, strongest settings only: ML-KEM-1024, ML-DSA-87, LMS/XMSS for firmware, AES-256 [^konfirmity]"
+    "Fewer options, strongest settings only: ML-KEM-1024, ML-DSA-87, LMS/XMSS for firmware, AES-256, SHA-384 or SHA-512 [^cnsa-faq]"
    ],
    [
     "Hybrid modes",
     "Allowed during the transition",
-    "Stricter: the common web hybrid is not full CNSA 2.0 compliance [^konfirmity]"
+    "Not required; allowed where products need it [^cnsa-faq]. The common web hybrid uses ML-KEM-768, so it is not full CNSA 2.0 compliance [^konfirmity]"
    ],
    [
     "Key dates",
     "Plans to deprecate RSA and elliptic curves after 2030 [^cyble]; a more aggressive timetable is due soon [^nist-stmt]",
-    "New national-security purchases must comply from 1 January 2027 [^konfirmity]"
+    "New purchases comply from 1 Jan 2027; non-compliant equipment phased out by 31 Dec 2030; mandatory by 31 Dec 2031; all national-security systems quantum-resistant by 2035 [^cnsa-faq]"
+   ],
+   [
+    "Order of work",
+    "Left to each organisation; NIST asks for high-risk and critical systems first [^nist-stmt]",
+    "Set by system type: software and firmware signing and network equipment exclusively by 2030; browsers, servers, cloud and operating systems by 2033 [^entrust-cnsa]"
+   ],
+   [
+    "Until the switch",
+    "RSA and elliptic curves remain allowed while being phased out [^cyble]",
+    "The older CNSA 1.0 suite: RSA-3072 and P-384 [^cnsa-faq] [^konfirmity]"
    ]
   ],
   "bank": "**For a bank:** build to NIST, which regulators and auditors will expect. CNSA 2.0 matters indirectly: many vendors build to it, it is a useful gold standard for the most sensitive systems, and it can apply directly if the bank serves US government clients."
