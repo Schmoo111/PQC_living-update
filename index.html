@@ -431,15 +431,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-07T13:32:00Z",
-  "lastMaterial": "2026-12-07T10:41:00Z",
-  "update": 8,
+  "updated": "2026-12-07T15:44:00Z",
+  "lastMaterial": "2026-12-07T15:44:00Z",
+  "update": 9,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-07",
+   "title": "Microsoft follows Chrome on P-256; Windows cut-off is 23 February",
+   "body": "Updated the Chrome card into a Chrome and Microsoft card: Edge and WebView2 distrust P-256 certificate issuers from 15 March 2027 and Windows drops P-256 roots on 23 February 2027, with certificate-tracker counts. Updated bottom line, known/unknown, clock, actions, watchlist, solutions, the P-256 explainer and the infrastructure team. Added the UK regulators' joint effective-practices paper to the Bank of England card, the UK rules row and the board and risk team links."
+  },
   {
    "date": "2026-12-07",
    "title": "NIST to bring forward its retirement timetable",
@@ -491,7 +496,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. NIST says a more aggressive timetable is coming [^nist-stmt]; some browser changes bite in March 2027 [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -567,8 +572,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "items": [
      {
       "type": "pin",
-      "at": 2027.2,
-      "label": "Chrome P-256 cut-off",
+      "at": 2027.15,
+      "label": "Windows, Chrome, Edge P-256 cut-offs",
       "warm": true
      },
      {
@@ -603,6 +608,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "3–7 Dec 2026",
+   "cls": "crit",
+   "label": "Confirmed",
+   "topic": "Browsers",
+   "title": "Chrome, Edge and Windows will stop trusting P-256 certificate issuers from February 2027",
+   "text": "Google says Chrome will stop trusting [[certificates|certificate authority]] keys that use [[p-256|ECDSA P-256]] from 15 March 2027; affected websites need a replacement certificate [^google-chrome]. Google has not said whether this is linked to the undisclosed discovery [^bleeping].\n\nMicrosoft is following. Its Edge browser, and apps built on WebView2 (Microsoft's embedded browser), will apply the same rule from 15 March 2027 [^ctlogs] [^securityweek-ms]. Windows itself will remove trust in P-256 root certificates earlier, on 23 February 2027 [^ctlogs]. Microsoft has not yet said how it will treat some certificate chains [^ctlogs].\n\nA certificate-tracking service counts 3.36 million certificates from Chrome-trusted P-256 issuers still valid after 15 March, across about 225,000 registered domains [^ctlogs]. Amazon's certificate authority issued 98.5% of them [^ctlogs]. In November, 27.5% of new web certificates came from P-256 issuers [^ctlogs].",
+   "so": "**So what:** the first hard date is now 23 February 2027 for anything relying on the Windows certificate store, then 15 March for Chrome and Edge. Check every public and partner-facing certificate chain, including those issued through cloud providers."
+  },
   {
    "date": "3 Dec 2026",
    "cls": "high",
@@ -650,15 +664,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "3 Dec 2026",
-   "cls": "crit",
-   "label": "Confirmed",
-   "topic": "Browsers",
-   "title": "Chrome will stop trusting certificates from P-256 issuers on 15 March 2027",
-   "text": "Google says Chrome will stop trusting [[certificates|certificate authority]] keys that use [[p-256|ECDSA P-256]] from 15 March 2027; affected websites need a replacement certificate [^google-chrome]. About 27.5% of new web certificates issued in November came from issuers with P-256 keys [^sqmag]. Google has not said whether this is linked to the undisclosed discovery [^bleeping].",
-   "so": "**So what:** a hard date for every customer-facing website and app domain. Unchecked chains will show a full-page warning."
-  },
-  {
-   "date": "3 Dec 2026",
    "cls": "high",
    "label": "Confirmed",
    "topic": "Industry",
@@ -672,7 +677,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "label": "Reported",
    "topic": "Regulators",
    "title": "Bank of England tells bank chiefs to move to post-quantum cryptography as soon as possible",
-   "text": "At the first meeting of its new Systemic Resilience Council, which focuses on AI-enabled cyber threats, the Bank of England reportedly told chief executives of banks and market infrastructure firms to move to [[pqc|post-quantum cryptography]] as soon as possible [^pymnts-boe]. This comes from Reuters, citing unnamed sources; no deadline was reported [^pymnts-boe].\n\nThe same day, Prudential Regulation Authority chief Katharine Braddick told Parliament's Treasury Committee she was \"very concerned\" about cryptography weaknesses [^insjournal]. She said supervisors had thought decryption was a quantum computing risk [^insjournal].\n\nThe Bank's November Financial Stability Report (confirmed) said firms should prepare by \"identifying where cryptography is used\", and pointed to the NCSC dates [^boe-fsr].",
+   "text": "At the first meeting of its new Systemic Resilience Council, which focuses on AI-enabled cyber threats, the Bank of England reportedly told chief executives of banks and market infrastructure firms to move to [[pqc|post-quantum cryptography]] as soon as possible [^pymnts-boe]. This comes from Reuters, citing unnamed sources; no deadline was reported [^pymnts-boe].\n\nThe same day, Prudential Regulation Authority chief Katharine Braddick told Parliament's Treasury Committee she was \"very concerned\" about cryptography weaknesses [^insjournal]. She said supervisors had thought decryption was a quantum computing risk [^insjournal].\n\nThe Bank's November Financial Stability Report (confirmed) said firms should prepare by \"identifying where cryptography is used\", and pointed to the NCSC dates [^boe-fsr].\n\nOn 19 November the PRA, FCA and Bank of England jointly published \"effective practices\" for managing quantum risk [^boe-effective]. They cover a board-approved multi-year plan, a [[inventory|cryptographic inventory]], supplier readiness checks, phased migration and testing [^boe-effective]. They are not formal rules and set no deadlines [^boe-effective].",
    "so": "**So what:** the UK central bank has moved from long-term planning to \"as soon as possible\". Expect supervisors to ask UK-regulated firms for their plan."
   },
   {
@@ -710,7 +715,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "Officials and the companies say there is no immediate, widespread threat [^konfirmity] [^thn-confirm].",
    "NIST's post-quantum standards are untouched by these findings, per the companies and NIST itself [^thn-confirm] [^nist-stmt].",
    "NIST will soon publish a more aggressive timetable for retiring RSA and elliptic curves; no date yet [^nist-stmt].",
-   "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome].",
+   "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome]; Microsoft Edge follows on the same date and Windows drops P-256 roots on 23 February 2027 [^ctlogs] [^securityweek-ms].",
    "Anthropic's lattice result is theoretical and far from practical, per CIRG [^techzine]."
   ],
   "no": [
@@ -779,7 +784,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "United Kingdom",
-    "NCSC migration timelines [^ncsc]; NCSC says current dates are sufficient but move sooner if possible [^pymnts]; Bank of England reportedly told bank chiefs on 2 Dec to move as soon as possible [^pymnts-boe]; FCA expects firms not to wait for the milestones [^fca-blog]",
+    "NCSC migration timelines [^ncsc]; NCSC says current dates are sufficient but move sooner if possible [^pymnts]; Bank of England reportedly told bank chiefs on 2 Dec to move as soon as possible [^pymnts-boe]; FCA expects firms not to wait for the milestones [^fca-blog]; PRA, FCA and Bank of England joint effective practices on quantum risk, 19 Nov 2026 (not formal rules) [^boe-effective]",
     "Plan by 2028; priority systems by 2031; all by 2035 [^ncsc]"
    ],
    [
@@ -821,7 +826,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "items": [
     "Name one accountable executive; put PQC on the risk register and board agenda.",
     "Switch on [[hybrid|hybrid]] key exchange wherever products already support it; browsers already do [^konfirmity].",
-    "Check every public website's certificate chain for P-256 issuers before 15 March 2027 [^google-chrome].",
+    "Check every public website's certificate chain for P-256 issuers before 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge) [^ctlogs] [^google-chrome].",
     "Warn staff and customers about fake \"quantum-safe upgrade\" requests [^cyble]."
    ]
   },
@@ -888,8 +893,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "Let's Encrypt starts quantum-resistant certificates [^thn-confirm]."
   },
   {
+   "date": "23 Feb 2027",
+   "text": "Windows removes trust in P-256 root certificates [^ctlogs]."
+  },
+  {
    "date": "15 Mar 2027",
-   "text": "Chrome stops trusting P-256 certificate issuers [^google-chrome]."
+   "text": "Chrome and Microsoft Edge stop trusting P-256 certificate issuers [^google-chrome] [^ctlogs]."
   },
   {
    "date": "H1 2027",
@@ -1052,9 +1061,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "group": "threat",
    "title": "P-256",
    "short": "The most common elliptic-curve lock on the web, and the main suspect after December's warnings.",
-   "plain": "P-256 is a specific elliptic curve standardised by NIST. Many certificate issuers sign certificates with P-256 keys.\n\nGoogle will make Chrome stop trusting certificate issuers that use P-256 keys from 15 March 2027 [^google-chrome]. Google has not said this is linked to the AI discovery [^bleeping].",
+   "plain": "P-256 is a specific elliptic curve standardised by NIST. Many certificate issuers sign certificates with P-256 keys.\n\nGoogle will make Chrome stop trusting certificate issuers that use P-256 keys from 15 March 2027 [^google-chrome]. Microsoft Edge follows on the same date, and Windows drops P-256 root certificates on 23 February 2027 [^ctlogs]. Google has not said this is linked to the AI discovery [^bleeping].",
    "bank": "Every public domain, login page and subdomain must be checked, including ones a CDN or hosting provider manages. Unfixed sites get a full-page browser warning.",
-   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].",
+   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag]. On 5 December about 3.36 million certificates from Chrome-trusted P-256 issuers were still valid past 15 March 2027, 98.5% of them issued by Amazon Trust Services [^ctlogs].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].",
    "related": [
     "certificates",
     "ecc",
@@ -2609,6 +2618,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "2025",
    "url": "https://www.encryptionconsulting.com/education-center/fn-dsa-fips-206/",
    "tag": "Secondary"
+  },
+  {
+   "id": "securityweek-ms",
+   "pub": "SecurityWeek",
+   "title": "OpenAI, Anthropic confirm cryptographic flaws as browsers move away from P-256",
+   "date": "7 Dec 2026",
+   "url": "https://www.securityweek.com/openai-anthropic-confirm-cryptographic-flaws-as-browsers-move-away-from-p-256/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "ctlogs",
+   "pub": "ctlogs.dev",
+   "title": "Chrome will stop trusting P-256 CAs: 64 CAs signed 27.5% of November's certificates",
+   "date": "3 Dec 2026, updated 7 Dec",
+   "url": "https://ctlogs.dev/blog/post-quantum-tls-certificates",
+   "tag": "Secondary"
+  },
+  {
+   "id": "boe-effective",
+   "pub": "Bank of England (PRA, FCA and Bank of England)",
+   "title": "Effective practices: cyber risk and resilience management relating to quantum computing",
+   "date": "19 Nov 2026",
+   "url": "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing",
+   "tag": "Primary"
+  },
+  {
+   "id": "pymnts-weary",
+   "pub": "PYMNTS (citing the FT)",
+   "title": "Banks grow weary over cost of AI-powered threat protections",
+   "date": "6 Dec 2026",
+   "url": "https://www.pymnts.com/news/banking/2026/banks-grow-weary-over-cost-of-ai-powered-threat-protections/",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -2631,6 +2672,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.gov.uk/government/publications/advancing-a-coordinated-roadmap-for-the-transition-to-post-quantum-cryptography-in-the-financial-sector/g7-cyber-expert-group-statement-on-advancing-a-coordinated-roadmap-for-the-transition-to-post-quantum-cryptography-in-the-financial-sector-january-20",
       "Official",
       "The shared frame regulators use for banks."
+     ],
+     [
+      "PRA, FCA and Bank of England: effective practices on quantum risk",
+      "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing",
+      "Official",
+      "Board oversight, a multi-year plan and regular reporting."
      ],
      [
       "Bank of England: Financial Stability Report, November 2026",
@@ -2680,6 +2727,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
       "Official",
       "Standards hold; migration should speed up; a tighter retirement timetable is coming."
+     ],
+     [
+      "PRA, FCA and Bank of England: effective practices on quantum risk",
+      "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing",
+      "Official",
+      "What UK supervisors look for: governance, inventory, suppliers, testing."
      ],
      [
       "EU coordinated implementation roadmap",
@@ -2792,7 +2845,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "name": "Infrastructure, PKI and certificates",
     "who": "Runs networks, certificates, key vaults and edge services.",
     "steps": [
-     "Check every public certificate chain for [[p-256|P-256]] issuers before 15 March 2027.",
+     "Check every public certificate chain for [[p-256|P-256]] issuers before 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge).",
      "Turn on hybrid key exchange at load balancers, CDNs and VPNs; move to [[tls|TLS 1.3]].",
      "Ask [[hsm|HSM]] vendors which models get post-quantum firmware.",
      "Plan internal CA moves to P-384, RSA-3072 or ML-DSA."
@@ -2803,6 +2856,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://blog.google/security/keeping-https-connections-safe-in-chrome/",
       "Official",
       "The 15 March 2027 certificate rule."
+     ],
+     [
+      "ctlogs.dev: P-256 certificate tracker",
+      "https://ctlogs.dev/blog/post-quantum-tls-certificates",
+      "Industry",
+      "Counts of certificates and issuers hit by the Windows, Chrome and Edge cut-offs."
      ],
      [
       "Cloudflare: state of the post-quantum internet",
@@ -2968,7 +3027,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "Public website certificates",
     "Wait for post-quantum public certificates; move off P-256 issuers now",
     "Not yet",
-    "Chrome's 15 March 2027 P-256 cut-off [^google-chrome]"
+    "Windows drops P-256 roots on 23 Feb 2027; Chrome and Edge cut off P-256 issuers on 15 Mar 2027 [^ctlogs] [^google-chrome]"
    ],
    [
     "Payment HSMs, cards and terminals",
@@ -3234,7 +3293,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      ],
      [
       "Move off P-256 certificate issuers",
-      "Required for Chrome from 15 March 2027 [^google-chrome].",
+      "Required for Windows from 23 February 2027, and for Chrome and Edge from 15 March 2027 [^ctlogs] [^google-chrome].",
       "Now"
      ],
      [
@@ -3284,24 +3343,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-07T08:16:00Z",
+   "from": "2026-12-07T10:41:00Z",
    "items": [
     {
-     "tag": "Official",
-     "text": "NIST, the US standards body, says it will soon publish a \"revised and more aggressive\" timetable for retiring today's [[public-key|public-key]] algorithms [^nist-stmt]. Its current plan retires them after 2030 and bans them by 2035 [^cyble]."
+     "tag": "Confirmed",
+     "text": "Microsoft is following Google: Edge and apps built on WebView2 will stop trusting [[p-256|P-256]] certificate issuers from 15 March 2027 [^securityweek-ms] [^ctlogs]. Windows drops trust in P-256 root certificates earlier, on 23 February 2027 [^ctlogs]."
+    },
+    {
+     "tag": "Analysis",
+     "text": "A certificate tracker counts 3.36 million certificates from P-256 issuers still valid after 15 March 2027, across about 225,000 domains [^ctlogs]. Amazon's certificate authority issued 98.5% of them [^ctlogs]."
     },
     {
      "tag": "Official",
-     "text": "NIST says it reviewed the research reported by Anthropic and \"remains confident\" in its [[pqc|post-quantum]] standards [^nist-stmt]. It urges organisations to speed up migration, high-risk and critical systems first [^nist-stmt]."
+     "text": "The PRA, FCA and Bank of England's joint \"effective practices\" paper of 19 November sets out what UK supervisors look for: a board-approved plan, an inventory, supplier checks and phased migration [^boe-effective]. It sets no deadlines [^boe-effective]."
     },
     {
      "tag": "Reported",
-     "text": "Switzerland's regulator, FINMA, said on 3 December that \"action is required at a number of institutions\" [^finma-reuters]. Its survey of 60 firms found many still lack concrete migration plans [^finma-reuters]."
+     "text": "The FT reports bank chiefs are frustrated at paying AI firms for cyber defence; JPMorgan's Jamie Dimon likened it to buying a fire extinguisher \"from the arsonists\" [^pymnts-weary]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "7 Dec, 09:35 UTC",
+     "tag": "Confirmed",
+     "text": "SecurityWeek: Microsoft plans to remove trust in P-256 root certificates from Windows in February 2027, and Edge will warn on P-256 issuer chains by March [^securityweek-ms]."
+    },
+    {
+     "when": "7 Dec",
+     "tag": "Analysis",
+     "text": "ctlogs.dev updated its count: about 3.36 million certificates from P-256 issuers remain valid past the 15 March cut-off [^ctlogs]."
+    },
     {
      "when": "7 Dec, 06:00 UTC",
      "tag": "Reported",
@@ -3310,29 +3383,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     {
      "when": "7 Dec",
      "tag": "Reported",
-     "text": "Bulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms; its national CERT published recommendations [^novinite]."
+     "text": "CoinDesk adds timing to the research pauses: Anthropic since October, Google since November, and OpenAI first reported on 30 November [^coindesk-nsa]. None of the three commented [^coindesk-nsa]."
     },
     {
      "when": "7 Dec",
      "tag": "Reported",
-     "text": "CoinDesk adds timing to the research pauses: Anthropic since October, Google since November, and OpenAI first reported on 30 November [^coindesk-nsa]. None of the three commented [^coindesk-nsa]."
+     "text": "Bulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms; its national CERT published recommendations [^novinite]."
     },
     {
      "when": "6 Dec, evening UTC",
      "tag": "Reported",
      "text": "Reuters: the NSA is weighing broad restrictions on AI-powered cryptography research by AI companies, including clearances and early NSA access to findings [^theblock-nsa]. The NSA and the companies did not immediately comment [^theblock-nsa]."
-    },
-    {
-     "when": "6 Dec",
-     "tag": "Reported",
-     "text": "The Ethereum Foundation said the BN254 curve should now be treated as insecure; it says ordinary Ethereum wallets are not affected [^ct-bn254]. BN254 is not one of the mainstream web or payment curves."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-07T11:14:00Z",
-   "update": 8,
-   "v": "8b",
+   "recorded": "2026-12-07T15:44:00Z",
+   "update": 9,
+   "v": "9-1544",
    "voices": [
     "emma",
     "boss"
