@@ -125,6 +125,7 @@ header .stamp b{color:var(--on-brand)}
 .listen .vs button small{font-weight:400;opacity:.8;margin-left:4px}
 .listen audio{flex:1 1 260px;min-width:0;height:40px}
 .listen .rec{flex-basis:100%;font-size:12.5px;color:var(--muted)}
+.refresh{font:600 13px var(--body);margin-left:8px;padding:4px 12px;min-height:32px;border-radius:999px;border:1px solid currentColor;background:transparent;color:inherit;cursor:pointer;opacity:.9;vertical-align:middle}.refresh:disabled{opacity:.5}
 .latest{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--warm);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
 .log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
 .log li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 14px}
@@ -3388,7 +3389,8 @@ const fmtDate=iso=>{const d=new Date(iso);return isNaN(d)?esc(iso):d.toLocaleStr
 const M=D.meta;
 $('headline').textContent=M.headline;
 $('deck').textContent=M.deck;
-$('stamp').innerHTML=`Last updated <b>${fmtDate(M.updated)}</b> · Update ${esc(M.update)}`;
+$('stamp').innerHTML=`Last updated <b>${fmtDate(M.updated)}</b> · Update ${esc(M.update)} <button type="button" class="refresh" id="refresh" aria-label="Refresh for the latest update">↻ Refresh</button>`;
+$('refresh').addEventListener('click',()=>{const b=$('refresh');b.textContent='Refreshing…';b.disabled=true;const u=new URL(location.href);u.searchParams.set('r',Date.now());u.hash='';location.replace(u.toString())});
 $('status').innerHTML=`<div class="lvl"><small>Status</small>${esc(M.level)}</div><p>${inl(M.statusLine)}</p><p class="sub">${esc(M.levelNote)}. ${esc(M.statusSub)}</p>`;
 
 /* what's new: top talking points since the last update and in the last 24 hours */
