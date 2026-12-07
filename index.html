@@ -463,15 +463,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-07T15:44:00Z",
-  "lastMaterial": "2026-12-07T15:44:00Z",
-  "update": 9,
+  "updated": "2026-12-07T17:47:00Z",
+  "lastMaterial": "2026-12-07T17:47:00Z",
+  "update": 10,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-07",
+   "title": "New York and Singapore guidance; Italy; Bitcoin plan",
+   "body": "New event card on the NYDFS industry letter (3 Dec) and the Singapore Cyber Security Agency advisory (4 Dec). Added Italy to the regional card. Updated the US, Singapore and EU rows of the deadlines table, the watchlist, the risk, programme and digital-assets teams, the crypto-assets explainer and the peers table. New explainers on NYDFS and Singapore's Cyber Security Agency."
+  },
   {
    "date": "2026-12-07",
    "title": "New sections: protect first, escalation triggers, other banks; more regulators; payments and digital assets",
@@ -651,6 +656,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "events": [
   {
+   "date": "3–4 Dec 2026",
+   "cls": "high",
+   "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "New York's financial regulator and Singapore's cyber agency tell firms to speed up",
+   "text": "New York's Department of Financial Services ([[nydfs|NYDFS]]), which supervises many banks with New York operations, issued an industry letter on 3 December [^sidley-nydfs]. It asks regulated firms to review the NSA's 2 December advisory and use their existing asset inventories to speed up a [[inventory|cryptographic inventory]] [^sidley-nydfs]. It \"strongly recommends\" reflecting the findings in risk assessments and asks firms to consider what their suppliers are doing [^sidley-nydfs]. The letter is guidance and sets no deadline [^sidley-nydfs].\n\nThe [[csa-sg|Cyber Security Agency of Singapore]] said on 4 December that Anthropic's lattice research is theoretical and \"does not currently pose a practical threat\" to the post-quantum standards [^csa-sg]. It still called for faster migration: critical information infrastructure by end-2031, and other organisations by 2035, earlier where feasible [^csa-sg].",
+   "so": "**So what:** the first US bank supervisor has written to firms since the warnings. Banks with New York operations should expect examiners and annual certifications to ask about the inventory and supplier readiness."
+  },
+  {
    "date": "3–7 Dec 2026",
    "cls": "crit",
    "label": "Confirmed",
@@ -682,8 +696,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "cls": "med",
    "label": "Reported",
    "topic": "Regulators",
-   "title": "India, Spain, Switzerland and Bulgaria join the push to move faster",
-   "text": "India's national cyber agency, CERT-In, issued a \"critical\" advisory on 4 December [^varindia]. It asks organisations to build a cryptographic [[inventory|inventory]], move to TLS 1.3, phase out ECDSA [[p-256|P-256]] keys and switch on [[hybrid|hybrid]] key exchange [^varindia]. India is reportedly weighing bringing forward its 2030 deadline and has alerted payments infrastructure operators [^inc42].\n\nThe Bank of Spain's financial stability report warned that a quantum-related disruption could interrupt payments and \"spread across the financial system\" [^star-spain]. It is coordinating a move to [[pqc|post-quantum cryptography]] with Portugal's central bank; no timeline was given [^star-spain].\n\nBulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms [^novinite].\n\nSwitzerland's FINMA said on 3 December that \"action is required at a number of institutions\" [^finma-reuters]. A survey of 60 Swiss firms found many lack concrete migration plans [^finma-reuters].",
+   "title": "India, Spain, Switzerland, Italy and Bulgaria join the push to move faster",
+   "text": "India's national cyber agency, CERT-In, issued a \"critical\" advisory on 4 December [^varindia]. It asks organisations to build a cryptographic [[inventory|inventory]], move to TLS 1.3, phase out ECDSA [[p-256|P-256]] keys and switch on [[hybrid|hybrid]] key exchange [^varindia]. India is reportedly weighing bringing forward its 2030 deadline and has alerted payments infrastructure operators [^inc42].\n\nThe Bank of Spain's financial stability report warned that a quantum-related disruption could interrupt payments and \"spread across the financial system\" [^star-spain]. It is coordinating a move to [[pqc|post-quantum cryptography]] with Portugal's central bank; no timeline was given [^star-spain].\n\nItaly is finishing its national post-quantum strategy to meet the EU's end-2026 milestone; an official told Reuters, anonymously, that the timeline will probably need to speed up [^reuters-italy].\n\nBulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms [^novinite].\n\nSwitzerland's FINMA said on 3 December that \"action is required at a number of institutions\" [^finma-reuters]. A survey of 60 Swiss firms found many lack concrete migration plans [^finma-reuters].",
    "so": "**So what:** the push is now global, not only US and UK. Banks operating in several markets should expect more supervisors to ask for a plan."
   },
   {
@@ -821,8 +835,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "United States",
-    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]",
-    "Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]"
+    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]",
+    "Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs]"
    ],
    [
     "US national security",
@@ -836,7 +850,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "European Union",
-    "EU coordinated roadmap [^a-team]; ECB reportedly writing to largest eurozone banks to speed up [^pymnts]",
+    "EU coordinated roadmap [^a-team]; ECB reportedly writing to largest eurozone banks to speed up [^pymnts]; Italy finishing its national strategy, timeline may speed up (reported) [^reuters-italy]",
     "Start by end-2026; high-risk 2030; medium-risk 2035 [^a-team]"
    ],
    [
@@ -846,8 +860,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Singapore",
-    "MAS proposal for systemically important banks [^mas]",
-    "Migration plans by 30 Jun 2027 [^mas]"
+    "MAS proposal for systemically important banks [^mas]; [[csa-sg|Cyber Security Agency of Singapore]] advisory, 4 Dec 2026 [^csa-sg]",
+    "MAS: migration plans by 30 Jun 2027 [^mas]. Critical infrastructure by end-2031; others encouraged by 2035 [^csa-sg]"
    ],
    [
     "Hong Kong",
@@ -970,6 +984,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "NSA CNSA 2.0 applies to new national-security system purchases [^konfirmity]."
   },
   {
+   "date": "End Jan 2027",
+   "text": "Bitcoin developers' target for draft post-quantum signature proposals [^btcmag-bsc]."
+  },
+  {
    "date": "Early Feb 2027",
    "text": "Let's Encrypt starts quantum-resistant certificates [^thn-confirm]."
   },
@@ -980,6 +998,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "15 Mar 2027",
    "text": "Chrome and Microsoft Edge stop trusting P-256 certificate issuers [^google-chrome] [^ctlogs]."
+  },
+  {
+   "date": "Apr 2027",
+   "text": "NYDFS annual cybersecurity certifications, where post-quantum readiness may first be tested (law-firm analysis) [^sidley-nydfs]."
   },
   {
    "date": "H1 2027",
@@ -1007,7 +1029,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "2031",
-   "text": "South Korea's reported target for critical systems [^kr-eweek]; Canada's federal high-priority systems [^ca-cccs-roadmap]."
+   "text": "South Korea's reported target for critical systems [^kr-eweek]; Canada's federal high-priority systems [^ca-cccs-roadmap]; Singapore's critical infrastructure (end-2031) [^csa-sg]."
   },
   {
    "date": "2035",
@@ -1988,7 +2010,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "Blockchains rely on elliptic-curve signatures, which a quantum computer could forge.",
    "plain": "Bitcoin and Ethereum sign transactions with an elliptic curve called secp256k1, which Shor's algorithm would break [^visa-stablecoin]. Changing it is hard because the cryptography is built into the network's core design and needs everyone to agree [^iosco].\n\nBitcoin developers have proposed a first step, BIP-360, but it adds no post-quantum signatures yet [^bip360-list]. Coins stay exposed until their owners move them [^ct-bip360].",
    "bank": "Banks that hold digital assets for clients, or run tokenised deposits or stablecoin platforms, should check whether their key vaults and custody providers can switch to post-quantum signatures [^anchorage]. One report says some key-splitting custody designs may not support them yet (unverified) [^coingape].",
-   "deep": "The Ethereum Foundation said on 6 December 2026 that the [[bn254|BN254]] curve should be treated as insecure even against ordinary computers; ordinary wallets are not affected [^ef-bn254]. Visa notes that stablecoin issuers' few, well-known addresses are concentrated targets [^visa-stablecoin].",
+   "deep": "The Ethereum Foundation said on 6 December 2026 that the [[bn254|BN254]] curve should be treated as insecure even against ordinary computers; ordinary wallets are not affected [^ef-bn254]. Visa notes that stablecoin issuers' few, well-known addresses are concentrated targets [^visa-stablecoin]. On 7 December 2026 the Bitcoin Security Consortium, whose members include BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said it will help fund, review and test developers' post-quantum proposals [^btcmag-bsc]. The developers target drafts by the end of January 2027; past Bitcoin upgrades took about two years to activate [^btcmag-bsc].",
    "related": [
     "ecc",
     "shor",
@@ -2003,6 +2025,42 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "tokenised deposits",
     "stablecoins",
     "stablecoin"
+   ]
+  },
+  "nydfs": {
+   "group": "events",
+   "title": "NYDFS (New York Department of Financial Services)",
+   "short": "New York State's financial regulator. Its cyber rule, Part 500, covers many banks and insurers that operate in New York.",
+   "plain": "NYDFS licenses and supervises banks, insurers and other financial firms in New York State. Its cybersecurity regulation, known as Part 500, requires covered firms to run a cyber programme, keep an asset inventory, assess risk and certify compliance each year [^sidley-nydfs].",
+   "bank": "Many international banks have New York branches or subsidiaries, so NYDFS expectations reach well beyond US-headquartered firms.",
+   "deep": "On 3 December 2026 NYDFS issued an industry letter, \"Cybersecurity Advisory: Transitioning to Post-Quantum Cryptography\" [^sidley-nydfs]. It points firms to the NSA's 2 December advisory and asks them to use their Part 500 asset inventories to speed up a [[inventory|cryptographic inventory]] [^sidley-nydfs]. It strongly recommends reflecting the new findings in risk assessments, and asks firms to consider what their service providers are doing [^sidley-nydfs]. The letter is guidance: it does not change Part 500 and sets no deadline [^sidley-nydfs]. A law-firm analysis expects readiness to be tested first through annual certifications, including April 2027, and the next risk assessment cycle [^sidley-nydfs].",
+   "related": [
+    "inventory",
+    "nsa",
+    "cisa"
+   ],
+   "aliases": [
+    "NYDFS",
+    "Part 500",
+    "New York Department of Financial Services"
+   ]
+  },
+  "csa-sg": {
+   "group": "events",
+   "title": "Cyber Security Agency of Singapore",
+   "short": "Singapore's national cyber agency. It sets the quantum-safe migration dates for the country's critical infrastructure.",
+   "plain": "The agency regulates critical information infrastructure in Singapore, such as key banking and payment systems, and publishes advice for all organisations [^csa-sg].",
+   "bank": "Banks running critical systems in Singapore must finish migrating them by the end of 2031; the central bank (MAS) has its own expectations on top [^csa-sg] [^mas].",
+   "deep": "Its 4 December 2026 advisory said Anthropic's lattice research \"does not currently pose a practical threat\" to the post-quantum standards [^csa-sg]. It kept its dates: critical information infrastructure owners must complete migration by end-2031, and other organisations are encouraged to finish by 2035, earlier where feasible [^csa-sg]. It asks for a risk-based order: critical systems, long-lived sensitive data, internet-facing systems and long-life equipment first, using [[ml-kem|ML-KEM]] and [[ml-dsa|ML-DSA]] and building [[crypto-agility|crypto-agility]] [^csa-sg].",
+   "related": [
+    "ml-kem",
+    "ml-dsa",
+    "crypto-agility",
+    "nist"
+   ],
+   "aliases": [
+    "Cyber Security Agency of Singapore",
+    "Singapore's Cyber Security Agency"
    ]
   }
  },
@@ -3230,6 +3288,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "Dec 2024",
    "url": "https://globalriskinstitute.org/mp-files/quantum-threat-timeline-report-2024-executive-summary.pdf",
    "tag": "Primary"
+  },
+  {
+   "id": "sidley-nydfs",
+   "pub": "Sidley Austin (Data Matters)",
+   "title": "New York Department of Financial Services issues cybersecurity advisory on transitioning to post-quantum cryptography",
+   "date": "7 Dec 2026",
+   "url": "https://datamatters.sidley.com/2026/12/07/new-york-department-of-financial-services-issues-cybersecurity-advisory-on-transitioning-to-post-quantum-cryptography/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "csa-sg",
+   "pub": "Cyber Security Agency of Singapore",
+   "title": "Recent post-quantum cryptography research findings emphasise need to accelerate quantum-safe migration (AD-2026-020)",
+   "date": "4 Dec 2026",
+   "url": "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020",
+   "tag": "Primary"
+  },
+  {
+   "id": "reuters-italy",
+   "pub": "Internazionale (Reuters)",
+   "title": "Italy working to meet year-end deadline for quantum-safe migration strategy, sources say",
+   "date": "4 Dec 2026",
+   "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/04/italy-working-to-meet-year-end-deadline-for-quantum-safe-migration-strategy-sources-say",
+   "tag": "Secondary"
+  },
+  {
+   "id": "btcmag-bsc",
+   "pub": "Bitcoin Magazine",
+   "title": "BlackRock, Coinbase, Strategy back developer push for post-quantum Bitcoin signatures",
+   "date": "7 Dec 2026",
+   "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -3292,7 +3382,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "steps": [
      "Add PQC to the risk taxonomy, with data shelf-life as the key factor (the [[mosca|Mosca test]]).",
      "Map each market's expectations: deadlines table above.",
-     "Track supervisor surveys and letters (EBA, ECB, Bank of England and PRA, FINMA, HKMA, MAS).",
+     "Track supervisor surveys and letters (EBA, ECB, Bank of England and PRA, FINMA, HKMA, MAS, NYDFS) [^sidley-nydfs].",
      "Set audit tests for inventory completeness and vendor roadmaps."
     ],
     "links": [
@@ -3374,6 +3464,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://pages.nist.gov/nccoe-migration-post-quantum-cryptography/FAQ/",
       "Official",
       "Practical answers from NIST's applied lab."
+     ],
+     [
+      "Cyber Security Agency of Singapore: advisory AD-2026-020",
+      "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020",
+      "Official",
+      "A short, risk-based order of work and the 2031 and 2035 dates."
      ]
     ]
    },
@@ -3600,7 +3696,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Map which keys are exposed, including reused addresses, and tighten key management [^visa-stablecoin] [^ct-bip360].",
      "Ask custody and key-vault providers whether their designs can switch to post-quantum signatures [^anchorage].",
      "Check now for any dependence on [[bn254|BN254]]-based proofs or bridges [^ef-bn254].",
-     "Track blockchain upgrade proposals such as BIP-360 [^bip360-list]."
+     "Track blockchain upgrade proposals such as BIP-360, and Bitcoin developers' target of draft post-quantum signatures by end of January 2027 [^bip360-list] [^btcmag-bsc]."
     ],
     "links": [
      [
@@ -4002,28 +4098,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-07T10:41:00Z",
+   "from": "2026-12-07T15:44:00Z",
    "items": [
     {
-     "tag": "Confirmed",
-     "text": "Microsoft is following Google: Edge and apps built on WebView2 will stop trusting [[p-256|P-256]] certificate issuers from 15 March 2027 [^securityweek-ms] [^ctlogs]. Windows drops trust in P-256 root certificates earlier, on 23 February 2027 [^ctlogs]."
-    },
-    {
-     "tag": "Analysis",
-     "text": "A certificate tracker counts 3.36 million certificates from P-256 issuers still valid after 15 March 2027, across about 225,000 domains [^ctlogs]. Amazon's certificate authority issued 98.5% of them [^ctlogs]."
+     "tag": "Official",
+     "text": "New York's financial regulator, [[nydfs|NYDFS]], issued an industry letter on 3 December asking regulated firms to speed up a cryptographic inventory and reflect the new findings in risk assessments and supplier oversight [^sidley-nydfs]. It sets no deadline [^sidley-nydfs]."
     },
     {
      "tag": "Official",
-     "text": "The PRA, FCA and Bank of England's joint \"effective practices\" paper of 19 November sets out what UK supervisors look for: a board-approved plan, an inventory, supplier checks and phased migration [^boe-effective]. It sets no deadlines [^boe-effective]."
+     "text": "The [[csa-sg|Cyber Security Agency of Singapore]] said on 4 December that recent research is no practical threat to the post-quantum standards, but strengthens the case to migrate [^csa-sg]. Critical infrastructure must finish by end-2031; others are encouraged to finish by 2035 or earlier [^csa-sg]."
     },
     {
      "tag": "Reported",
-     "text": "The FT reports bank chiefs are frustrated at paying AI firms for cyber defence; JPMorgan's Jamie Dimon likened it to buying a fire extinguisher \"from the arsonists\" [^pymnts-weary]."
+     "text": "Italy is finishing its national post-quantum strategy to meet the EU's end-2026 milestone; one official told Reuters the timeline will probably need to speed up [^reuters-italy]."
+    },
+    {
+     "tag": "Reported",
+     "text": "The Bitcoin Security Consortium, whose members include BlackRock, Coinbase and Fidelity Digital Assets, backed developers' plan for draft post-quantum signature proposals by the end of January 2027 [^btcmag-bsc]. These are drafts, not a network upgrade [^btcmag-bsc]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "7 Dec",
+     "tag": "Analysis",
+     "text": "Law firm Sidley says the NYDFS letter is guidance that changes no rules; it expects readiness to be tested first in annual certifications, including April 2027 [^sidley-nydfs]."
+    },
+    {
+     "when": "7 Dec",
+     "tag": "Reported",
+     "text": "Bitcoin Magazine: a consortium of large crypto-asset holders will help fund, review and test post-quantum proposals for Bitcoin, without backing any specific design [^btcmag-bsc]."
+    },
     {
      "when": "7 Dec, 09:35 UTC",
      "tag": "Confirmed",
@@ -4043,23 +4149,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "7 Dec",
      "tag": "Reported",
      "text": "CoinDesk adds timing to the research pauses: Anthropic since October, Google since November, and OpenAI first reported on 30 November [^coindesk-nsa]. None of the three commented [^coindesk-nsa]."
-    },
-    {
-     "when": "7 Dec",
-     "tag": "Reported",
-     "text": "Bulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms; its national CERT published recommendations [^novinite]."
-    },
-    {
-     "when": "6 Dec, evening UTC",
-     "tag": "Reported",
-     "text": "Reuters: the NSA is weighing broad restrictions on AI-powered cryptography research by AI companies, including clearances and early NSA access to findings [^theblock-nsa]. The NSA and the companies did not immediately comment [^theblock-nsa]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-07T15:44:00Z",
-   "update": 9,
-   "v": "9-1544",
+   "recorded": "2026-12-07T17:49:00Z",
+   "update": 10,
+   "v": "10-1749",
    "voices": [
     "emma",
     "boss"
@@ -4277,6 +4373,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    [
     "Anchorage Digital (crypto custodian)",
     "Adding post-quantum cryptography to its key vaults; says clients need take no immediate action [^anchorage].",
+    "Dec 2026"
+   ],
+   [
+    "Bitcoin Security Consortium (members include BlackRock, Coinbase, Fidelity Digital Assets)",
+    "Backs Bitcoin developers' plan for draft post-quantum signature proposals by end of January 2027; will help fund, review and test them, without backing a specific design [^btcmag-bsc].",
     "Dec 2026"
    ],
    [
