@@ -118,7 +118,7 @@ header .deck.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:v
 </header>
 <nav class="jump" aria-label="Sections">
   <details id="jumpmenu"><summary><span class="lbl">Sections</span><span class="cur" id="jumpcur">Jump to a section</span></summary><div class="grid">
-  <a href="#latest">What's new</a><a href="#bottom-line">Bottom line</a><a href="#clock">The clock</a><a href="#events">What happened</a><a href="#known">Known vs unknown</a><a href="#bank">For a bank</a><a href="#rules">Deadlines</a><a href="#actions">What to do</a><a href="#solutions">Solutions</a><a href="#teams">By team</a><a href="#watch">Watchlist</a><a href="#library">Explainers</a><a href="#sources">Sources</a>
+  <a href="#latest">What's new</a><a href="#bottom-line">Bottom line</a><a href="#clock">The clock</a><a href="#events">What happened</a><a href="#known">Known vs unknown</a><a href="#triggers">Escalation triggers</a><a href="#bank">For a bank</a><a href="#shelf">Protect first</a><a href="#rules">Deadlines</a><a href="#peers">Other banks</a><a href="#actions">What to do</a><a href="#solutions">Solutions</a><a href="#teams">By team</a><a href="#watch">Watchlist</a><a href="#library">Explainers</a><a href="#sources">Sources</a>
   </div></details>
 </nav>
 <p class="howto">Underlined terms open an explainer: a one-line answer, a plain-English version, then a deep dive. Numbers in brackets open the source.</p>
@@ -253,10 +253,26 @@ td.nw{white-space:nowrap;font-weight:600}
 li::marker{color:var(--warm)}
 @media(max-width:600px){table{font-size:13.5px}.stack thead{display:none}.stack tr{display:grid;padding:10px 4px;border-bottom:1px solid var(--line)}.stack td{border:0;padding:3px 10px}.stack td::before{content:attr(data-l);display:block;font:500 10.5px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}td.nw{white-space:normal}}
 </style>
+<style>
+.trig{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:12px}
+.trig div{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--sev);border-radius:12px;padding:12px 14px;font-size:14.5px;display:flex;flex-direction:column;gap:6px;box-shadow:var(--shadow)}
+.trig b{font-family:var(--display);font-size:16px;line-height:1.3}
+.trig .lv{align-self:flex-start;font:600 10.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:var(--sevbg);color:var(--sev)}
+.prio{font:600 10.5px var(--mono);letter-spacing:.05em;text-transform:uppercase;padding:3px 8px;border-radius:999px;white-space:nowrap;background:var(--sevbg);color:var(--sev)}
+.secnote{font-size:13.5px;color:var(--muted);margin-top:10px}
+</style>
 <section id="known">
   <h2>What is confirmed, and what is not</h2>
   <div class="kv" id="kv"></div>
 </section>
+
+<section id="triggers">
+  <h2>What would make this more urgent</h2>
+  <p class="lead" style="margin-bottom:14px" id="triglead"></p>
+  <div class="trig" id="trigs"></div>
+  <p class="secnote" id="trignote"></p>
+</section>
+
 
 <section id="bank">
   <h2>What it means for a global bank</h2>
@@ -265,11 +281,27 @@ li::marker{color:var(--warm)}
   <ul class="bl" style="margin-top:14px" id="bankpts"></ul>
 </section>
 
+<section id="shelf">
+  <h2>What to protect first: how long data must stay secret</h2>
+  <p class="lead" style="margin-bottom:14px" id="shelflead"></p>
+  <div class="tablewrap"><table class="stack"><thead><tr><th>Data</th><th>Must stay secret for</th><th>Priority</th></tr></thead><tbody id="shelfrows"></tbody></table></div>
+  <p class="oneline" id="shelfnote"></p>
+</section>
+
+
 <section id="rules">
   <h2>Regulator and government deadlines</h2>
   <p class="lead" style="margin-bottom:14px" id="ruleslead"></p>
   <div class="tablewrap"><table class="stack"><thead><tr><th>Where</th><th>Who and what</th><th>Key dates</th></tr></thead><tbody id="rulesrows"></tbody></table></div>
 </section>
+
+<section id="peers">
+  <h2>What other banks and networks have said publicly</h2>
+  <p class="lead" style="margin-bottom:14px" id="peerslead"></p>
+  <div class="tablewrap"><table class="stack"><thead><tr><th>Who</th><th>What they said or did</th><th>When</th></tr></thead><tbody id="peerrows"></tbody></table></div>
+  <p class="secnote" id="peernote"></p>
+</section>
+
 
 <style>
 .acts{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
@@ -440,6 +472,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-07",
+   "title": "New sections: protect first, escalation triggers, other banks; more regulators; payments and digital assets",
+   "body": "Added three sections: what to protect first (data shelf-life), what would make this more urgent, and what other banks and networks have said publicly. Added Canada, Australia, Japan, South Korea, the UAE and Saudi Arabia to the deadlines table and watchlist. Expanded the payments team, added a Digital assets team, explainers on chip cards and crypto-assets, and a digital-assets row in the bank table."
+  },
   {
    "date": "2026-12-07",
    "title": "More detail on CNSA 2.0",
@@ -756,6 +793,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "Long hardware lifecycles; firmware must support new algorithms [[hsm|More]]"
    ],
    [
+    "Digital assets and tokenised platforms",
+    "Theft through forged signatures",
+    "Signatures are built into the blockchain itself; changing them needs the whole network to agree [^iosco]"
+   ],
+   [
     "Stored data and backups",
     "Mostly safe",
     "[[symmetric|Shared-key]] encryption at 256 bits holds [^encon]; but keys are often wrapped with public-key locks"
@@ -821,6 +863,36 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "Spain and Portugal",
     "Bank of Spain financial stability warning; coordinated move with Portugal's central bank [^star-spain]",
     "No timeline published [^star-spain]"
+   ],
+   [
+    "Canada",
+    "Canadian Centre for Cyber Security roadmap for federal departments [^ca-cccs-roadmap]. OSFI sets out five readiness phases banks \"can consider\", with no deadline of its own [^ca-osfi-bulletin]",
+    "Federal: high-priority systems by end 2031; all by end 2035 [^ca-cccs-roadmap]"
+   ],
+   [
+    "Australia",
+    "ASD's security manual recommends ceasing today's public-key cryptography by end 2030 [^au-asd-planning]. APRA has begun engaging some institutions on readiness [^au-apra-sro]",
+    "Refined plan end 2026; transition started end 2028; completed end 2030 [^au-asd-planning] [^au-asd-news]"
+   ],
+   [
+    "Japan",
+    "Government draft: agencies migrate around 2035; private firms \"must consider\" it [^jp-nco-interim]. The FSA asks banks for clear ownership, priorities and an inventory [^jp-fsa-ronten]",
+    "Agencies around 2035 (draft) [^jp-nco-interim]; bank priority systems ready by the mid-2030s [^jp-fsa-report]"
+   ],
+   [
+    "South Korea",
+    "The National Intelligence Service has reportedly brought forward its target for critical systems (unverified) [^kr-eweek]",
+    "Critical systems by 2031, from 2035 (reported) [^kr-eweek]"
+   ],
+   [
+    "United Arab Emirates",
+    "National Encryption Policy covers post-quantum requirements [^ae-uportal]; government bodies need approved transition plans (reported) [^ae-gulftoday]",
+    "No published dates found"
+   ],
+   [
+    "Saudi Arabia",
+    "SAMA circular reportedly requires a quantum risk assessment, an inventory and migration plans; not yet verified on SAMA's rulebook [^sa-pqcom]. NCA standards include a post-quantum appendix [^sa-nca-ncs]",
+    "Reported: inventory by 31 Dec 2026; risk assessment by end Q1 2027 (unverified) [^sa-pqcom]"
    ]
   ]
  },
@@ -890,6 +962,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "US House Homeland Security subcommittee hearing on frontier AI and encryption risks [^house-hearing]."
   },
   {
+   "date": "31 Dec 2026",
+   "text": "Saudi Arabia: reported SAMA deadline for banks' cryptographic inventory (unverified) [^sa-pqcom]; Australia: ASD milestone for a refined migration plan [^au-asd-planning]."
+  },
+  {
    "date": "1 Jan 2027",
    "text": "NSA CNSA 2.0 applies to new national-security system purchases [^konfirmity]."
   },
@@ -928,6 +1004,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "2030–2031",
    "text": "US federal deadlines; EU high-risk systems; UK priority systems [^konfirmity] [^a-team] [^ncsc]."
+  },
+  {
+   "date": "2031",
+   "text": "South Korea's reported target for critical systems [^kr-eweek]; Canada's federal high-priority systems [^ca-cccs-roadmap]."
   },
   {
    "date": "2035",
@@ -1880,6 +1960,50 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "IETF",
     "CFRG"
    ]
+  },
+  "emv": {
+   "group": "bank",
+   "title": "Chip cards (EMV)",
+   "short": "The global standard for chip payment cards. Some of its checks use today's public-key locks.",
+   "plain": "EMV is the chip-card standard, run by EMVCo, an industry body owned by the card schemes. Offline card checks use [[rsa|RSA]] or [[ecc|elliptic curves]], which a quantum computer could break [^emvco-threat]. The codes that approve online payments use [[symmetric|shared-key]] encryption, which EMVCo calls quantum resistant [^emvco-threat].",
+   "bank": "Cards, terminals, ATMs and [[hsm|HSMs]] have long lives. EMVCo does not expect a practical quantum threat to EMV before 2040 [^emvco-2026], but the December findings may not need a quantum computer [^thn-confirm]. Ask schemes for written timelines.",
+   "deep": "A chip platform able to run post-quantum algorithms has reportedly received EMVCo certification [^tqi-idemia]. FS-ISAC's payment-card paper covers card issuing, card-present and online payments, and ATMs and point-of-sale terminals [^fsisac-cards]. PCI's council stresses [[crypto-agility|crypto-agility]] and aligning upgrades with hardware refresh cycles [^pci-blog].",
+   "related": [
+    "rsa",
+    "ecc",
+    "symmetric",
+    "hsm",
+    "crypto-agility"
+   ],
+   "aliases": [
+    "EMVCo",
+    "EMV",
+    "chip cards",
+    "chip card"
+   ]
+  },
+  "crypto-assets": {
+   "group": "bank",
+   "title": "Crypto-assets and tokenisation",
+   "short": "Blockchains rely on elliptic-curve signatures, which a quantum computer could forge.",
+   "plain": "Bitcoin and Ethereum sign transactions with an elliptic curve called secp256k1, which Shor's algorithm would break [^visa-stablecoin]. Changing it is hard because the cryptography is built into the network's core design and needs everyone to agree [^iosco].\n\nBitcoin developers have proposed a first step, BIP-360, but it adds no post-quantum signatures yet [^bip360-list]. Coins stay exposed until their owners move them [^ct-bip360].",
+   "bank": "Banks that hold digital assets for clients, or run tokenised deposits or stablecoin platforms, should check whether their key vaults and custody providers can switch to post-quantum signatures [^anchorage]. One report says some key-splitting custody designs may not support them yet (unverified) [^coingape].",
+   "deep": "The Ethereum Foundation said on 6 December 2026 that the [[bn254|BN254]] curve should be treated as insecure even against ordinary computers; ordinary wallets are not affected [^ef-bn254]. Visa notes that stablecoin issuers' few, well-known addresses are concentrated targets [^visa-stablecoin].",
+   "related": [
+    "ecc",
+    "shor",
+    "bn254",
+    "signatures",
+    "hsm"
+   ],
+   "aliases": [
+    "secp256k1",
+    "BIP-360",
+    "crypto-assets",
+    "tokenised deposits",
+    "stablecoins",
+    "stablecoin"
+   ]
   }
  },
  "sources": [
@@ -2682,6 +2806,430 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "3 Dec 2026",
    "url": "https://www.encryptionconsulting.com/nsa-pqc-advisory-cnsa-2-0-2027-deadline/",
    "tag": "Secondary"
+  },
+  {
+   "id": "ca-cccs-roadmap",
+   "pub": "Canadian Centre for Cyber Security",
+   "title": "Roadmap for the migration to post-quantum cryptography for the Government of Canada (ITSM.40.001)",
+   "date": "23 Jun 2025",
+   "url": "https://www.cyber.gc.ca/en/guidance/roadmap-migration-post-quantum-cryptography-government-canada-itsm40001",
+   "tag": "Primary"
+  },
+  {
+   "id": "ca-osfi-bulletin",
+   "pub": "OSFI",
+   "title": "Quantum readiness phases and timelines (Technology Risk Bulletin)",
+   "date": "2026",
+   "url": "https://www.osfi-bsif.gc.ca/index%2ephp/en/risks/technology-cyber-risk-management/technology-risk-bulletin/quantum-readiness-phases-timelines",
+   "tag": "Primary"
+  },
+  {
+   "id": "au-asd-planning",
+   "pub": "Australian Signals Directorate",
+   "title": "Planning for post-quantum cryptography",
+   "date": "2022, updated",
+   "url": "https://www.cyber.gov.au/business-government/secure-design/planning-post-quantum-cryptography",
+   "tag": "Primary"
+  },
+  {
+   "id": "au-asd-news",
+   "pub": "Australian Signals Directorate",
+   "title": "Stay ahead of the quantum threat with post-quantum cryptography",
+   "date": "22 Sep 2025",
+   "url": "https://www.cyber.gov.au/about-us/view-all-content/news/stay-ahead-of-the-quantum-threat-with-post-quantum-cryptography",
+   "tag": "Primary"
+  },
+  {
+   "id": "au-apra-sro",
+   "pub": "APRA",
+   "title": "APRA's System Risk Outlook, November 2026",
+   "date": "12 Nov 2026",
+   "url": "https://www.apra.gov.au/news-and-publications/apras-system-risk-outlook-november-2026",
+   "tag": "Primary"
+  },
+  {
+   "id": "jp-nco-interim",
+   "pub": "National Cybersecurity Office, Japan (Cabinet Secretariat)",
+   "title": "Interim summary (draft) on post-quantum migration of government agencies",
+   "date": "Nov 2025",
+   "url": "https://www.cas.go.jp/jp/seisaku/pqc/dai2/shiryo1.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "jp-fsa-report",
+   "pub": "Financial Services Agency, Japan",
+   "title": "Study group report on post-quantum cryptography for deposit-taking institutions",
+   "date": "26 Nov 2024",
+   "url": "https://www.fsa.go.jp/singi/pqc/houkokusyo.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "jp-fsa-ronten",
+   "pub": "Financial Services Agency, Japan",
+   "title": "Main issues raised in exchange meetings with industry groups",
+   "date": "5 Feb 2026",
+   "url": "https://www.fsa.go.jp/common/ronten/202602/01.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "ae-uportal",
+   "pub": "UAE Government portal (Cyber Security Council)",
+   "title": "National Encryption Policy",
+   "date": "updated 2 Jul 2026",
+   "url": "https://u.ae/en/about-the-uae/strategies-initiatives-and-awards/policies/cyber-activities/National-Encryption-Policy",
+   "tag": "Primary"
+  },
+  {
+   "id": "ae-gulftoday",
+   "pub": "Gulf Today (citing WAM)",
+   "title": "UAE announces approval of National Encryption Policy",
+   "date": "27 Nov 2025",
+   "url": "https://www.gulftoday.ae/business/2025/11/27/uae-announces-approval-of-national-encryption-policy-issuance-of-executive-regulation",
+   "tag": "Secondary"
+  },
+  {
+   "id": "sa-pqcom",
+   "pub": "PostQuantum.com",
+   "title": "SAMA makes quantum risk a standing item",
+   "date": "18 Sep 2026",
+   "url": "https://postquantum.com/security-pqc/sama-quantum-circular-inventory/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "sa-nca-ncs",
+   "pub": "National Cybersecurity Authority, Saudi Arabia",
+   "title": "The National Cryptographic Standards",
+   "date": "updated 16 May 2025",
+   "url": "https://nca.gov.sa/en/pages/ncs.html",
+   "tag": "Primary"
+  },
+  {
+   "id": "kr-eweek",
+   "pub": "eWeek",
+   "title": "South Korea moves quantum-safe encryption deadline up to 2031",
+   "date": "20 Nov 2026",
+   "url": "https://www.eweek.com/news/south-korea-post-quantum-cryptography-2031-apac/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "emvco-threat",
+   "pub": "EMVCo",
+   "title": "Quantum computing and EMV chip: what's the threat",
+   "date": "undated",
+   "url": "https://www.emvco.com/knowledge-hub/quantum-computing-and-emv-chip-whats-the-threat/",
+   "tag": "Primary"
+  },
+  {
+   "id": "emvco-2026",
+   "pub": "EMVCo",
+   "title": "Enabling seamless and secure payments in 2026",
+   "date": "2025",
+   "url": "https://www.emvco.com/knowledge-hub/enabling-seamless-and-secure-payments-in-2026/",
+   "tag": "Primary"
+  },
+  {
+   "id": "tqi-idemia",
+   "pub": "The Quantum Insider",
+   "title": "IDEMIA Secure Transactions receives EMVCo certification for post-quantum payment cards",
+   "date": "2 Nov 2026",
+   "url": "https://thequantuminsider.com/2026/11/02/idemia-payment-cards-post-quantum-transition/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "mc-press",
+   "pub": "Mastercard",
+   "title": "It's time to prepare for a post-quantum future today",
+   "date": "18 Nov 2026",
+   "url": "https://www.mastercard.com/us/en/news-and-trends/press/2026/november/quantum-readiness-post-quantum-cybersecurity.html",
+   "tag": "Primary"
+  },
+  {
+   "id": "mc-paper",
+   "pub": "Mastercard",
+   "title": "Quantum computing and financial services: a position paper",
+   "date": "Nov 2026",
+   "url": "https://www.mastercard.com/content/dam/mccom/shared/news-and-trends/insights/2026/quantum-whitepaper/Quantum-readiness-whitepaper.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "visa-2026",
+   "pub": "Visa",
+   "title": "The quantum unlock: and five more pillars shaping payments in 2026",
+   "date": "30 Dec 2025",
+   "url": "https://www.visa.com.au/about-visa/newsroom/press-releases/the-quantum-unlock-and-five-more-pillars-shaping-payments-in-2026.html",
+   "tag": "Primary"
+  },
+  {
+   "id": "visa-stablecoin",
+   "pub": "Visa",
+   "title": "Preparing for the quantum era: assessing quantum computing risks to blockchain security",
+   "date": "Jan 2026",
+   "url": "https://corporate.visa.com/content/dam/VCOM/corporate/solutions/documents/preparing-stablecoins-for-quantum-era.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "swift",
+   "pub": "Swift",
+   "title": "Securing trust in the quantum era",
+   "date": "24 Nov 2026",
+   "url": "https://www.swift.com/insights/perspectives/securing-trust-quantum-era-why-financial-industry-must-prepare-together",
+   "tag": "Primary"
+  },
+  {
+   "id": "pci-blog",
+   "pub": "PCI Security Standards Council",
+   "title": "The quantum leap: preparing for post-quantum cryptography (featuring Futurex)",
+   "date": "9 Sep 2026",
+   "url": "https://blog.pcisecuritystandards.org/the-quantum-leap-preparing-for-post-quantum-cryptography-featuring-futurex",
+   "tag": "Primary"
+  },
+  {
+   "id": "fsisac-cards",
+   "pub": "FS-ISAC",
+   "title": "Guidance to help the payment card industry mitigate risks of quantum computing",
+   "date": "13 Feb 2025",
+   "url": "https://fsisac.com/newsroom/fsisac-releases-guidance-to-help-the-payment-card-industry-mitigate-risks-of-quantum-computing",
+   "tag": "Primary"
+  },
+  {
+   "id": "x9",
+   "pub": "ANSI (ASC X9)",
+   "title": "New X9 report: guidance on migrating to post-quantum cryptography",
+   "date": "14 Aug 2025",
+   "url": "https://www.ansi.org/standards-news/member-updates/8-14-25-new-x9-report-guidance-on-migrating-to-post-quantum-cryptography",
+   "tag": "Primary"
+  },
+  {
+   "id": "bis-leap2",
+   "pub": "BIS",
+   "title": "Project Leap phase 2: quantum-proofing payment systems",
+   "date": "11 Dec 2025",
+   "url": "https://www.bis.org/publ/othp107.htm",
+   "tag": "Primary"
+  },
+  {
+   "id": "ef-bn254",
+   "pub": "Ethereum Foundation",
+   "title": "A security warning about the BN254 curve",
+   "date": "6 Dec 2026",
+   "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+   "tag": "Primary"
+  },
+  {
+   "id": "bip360-list",
+   "pub": "bitcoindev mailing list",
+   "title": "Major BIP 360 update",
+   "date": "20 Dec 2025",
+   "url": "https://groups.google.com/g/bitcoindev/c/3JWQwnMUetg",
+   "tag": "Primary"
+  },
+  {
+   "id": "ct-bip360",
+   "pub": "Cointelegraph",
+   "title": "Bitcoin's quantum upgrade path: what BIP-360 changes and what it does not",
+   "date": "10 Mar 2026",
+   "url": "https://cointelegraph.com/news/bitcoin-s-quantum-upgrade-path-what-bip-360-changes-and-what-it-does-not",
+   "tag": "Secondary"
+  },
+  {
+   "id": "bis-158",
+   "pub": "BIS",
+   "title": "Quantum-readiness for the financial system: a roadmap (BIS Paper 158)",
+   "date": "7 Jul 2025",
+   "url": "https://www.bis.org/publ/bppdf/bispap158.htm",
+   "tag": "Primary"
+  },
+  {
+   "id": "iosco",
+   "pub": "IOSCO",
+   "title": "Implications of quantum computing on financial markets (FR/07/26)",
+   "date": "Nov 2026",
+   "url": "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD833.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "anchorage",
+   "pub": "Anchorage Digital",
+   "title": "Post-quantum compute preparedness strategy",
+   "date": "3 Dec 2026",
+   "url": "https://www.anchorage.com/insights/anchorage-digital-outlines-industry-leading-post-quantum-compute-preparedness-strategy",
+   "tag": "Primary"
+  },
+  {
+   "id": "coingape",
+   "pub": "CoinGape",
+   "title": "Coinbase preps post-quantum custody",
+   "date": "23 Sep 2026",
+   "url": "https://coingape.com/coinbase-preps-post-quantum-custody-for-250b-held-for-blackrock-after-lindell-flags-mpc-blind-spot/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "hsbc-fx-2023",
+   "pub": "HSBC",
+   "title": "HSBC pioneers quantum protection for AI-powered FX trading",
+   "date": "6 Dec 2023",
+   "url": "https://www.hsbc.com/news-and-views/news/media-releases/2023/hsbc-pioneers-quantum-protection-for-ai-powered-fx-trading",
+   "tag": "Primary"
+  },
+  {
+   "id": "hsbc-gold-2024",
+   "pub": "HSBC",
+   "title": "HSBC pilots quantum-safe technology for tokenised gold",
+   "date": "19 Sep 2024",
+   "url": "https://www.hsbc.com/news-and-views/news/media-releases/2024/hsbc-pilots-quantum-safe-technology-for-tokenised-gold",
+   "tag": "Primary"
+  },
+  {
+   "id": "hsbc-blog-2025",
+   "pub": "HSBC",
+   "title": "The time is now to build quantum defences",
+   "date": "2 Apr 2025",
+   "url": "https://www.hsbc.com/news-and-views/views/hsbc-views/the-time-is-now-to-build-quantum-defences",
+   "tag": "Primary"
+  },
+  {
+   "id": "jpm-qcan-2024",
+   "pub": "JPMorgan Chase",
+   "title": "Firm establishes quantum-secured crypto-agile network",
+   "date": "8 May 2024",
+   "url": "https://www.jpmorgan.com/technology/news/firm-establishes-quantum-secured-crypto-agile-network",
+   "tag": "Primary"
+  },
+  {
+   "id": "santander-2025",
+   "pub": "Banco Santander",
+   "title": "Santander commitment to cybersecurity in a post-quantum cryptography world",
+   "date": "12 Feb 2025",
+   "url": "https://www.santander.com/en/press-room/press-releases/2025/02/santander-commitment-to-cybersecurity-in-a-post-quantum-cryptography-world",
+   "tag": "Primary"
+  },
+  {
+   "id": "bbva-2024",
+   "pub": "BBVA",
+   "title": "BBVA joins the international alliance to shield financial systems against quantum cybercrime",
+   "date": "22 Apr 2024",
+   "url": "https://bbva.com/en/innovation/bbva-joins-the-international-alliance-to-shield-financial-systems-against-quantum-cybercrime",
+   "tag": "Primary"
+  },
+  {
+   "id": "citi-2026",
+   "pub": "Citi Institute",
+   "title": "The trillion-dollar security race is on",
+   "date": "Jan 2026",
+   "url": "https://www.citigroup.com/rcs/citigpa/storage/public/Citi_Institute_Quantum_Threat.pdf?",
+   "tag": "Primary"
+  },
+  {
+   "id": "mas-2025",
+   "pub": "MAS",
+   "title": "MAS and industry partners publish technical report on proof-of-concept sandbox",
+   "date": "29 Sep 2025",
+   "url": "https://www.mas.gov.sg/news/media-releases/2025/mas-and-industry-partners-publish-technical-report-on-proof-of-concept-sandbox",
+   "tag": "Primary"
+  },
+  {
+   "id": "cityam-2026",
+   "pub": "City AM",
+   "title": "UK banks brace for cyber security shift after tech giants sound alarm",
+   "date": "3 Dec 2026",
+   "url": "https://www.cityam.com/?p=2486577",
+   "tag": "Secondary"
+  },
+  {
+   "id": "cfatf-r11",
+   "pub": "CFATF (FATF text)",
+   "title": "FATF Recommendation 11: record keeping",
+   "date": "n.d.",
+   "url": "https://cfatf-gafic.org/documents/fatf-40r/377-fatf-recommendation-11-record-keeping",
+   "tag": "Primary"
+  },
+  {
+   "id": "amld-art40",
+   "pub": "legislation.gov.uk",
+   "title": "Directive (EU) 2015/849, Article 40",
+   "date": "2015",
+   "url": "https://www.legislation.gov.uk/eudr/2015/849/article/40/data.htm",
+   "tag": "Primary"
+  },
+  {
+   "id": "ecfr-1010430",
+   "pub": "eCFR",
+   "title": "31 CFR 1010.430: nature of records and retention period",
+   "date": "current",
+   "url": "https://www.ecfr.gov/current/title-31/subtitle-B/chapter-X/part-1010/subpart-D/section-1010.430",
+   "tag": "Primary"
+  },
+  {
+   "id": "sec-17a4",
+   "pub": "Cornell LII",
+   "title": "17 CFR 240.17a-4: records to be preserved by certain exchange members, brokers and dealers",
+   "date": "current",
+   "url": "https://www.law.cornell.edu/cfr/text/17/240.17a-4",
+   "tag": "Primary"
+  },
+  {
+   "id": "esma-qa",
+   "pub": "ESMA",
+   "title": "Q&A on MiFID II Article 16(7) recording of communications",
+   "date": "n.d.",
+   "url": "https://www.esma.europa.eu/node/204124",
+   "tag": "Primary"
+  },
+  {
+   "id": "fca-mortgage-2019",
+   "pub": "FCA",
+   "title": "The mortgage market today",
+   "date": "7 Feb 2019",
+   "url": "https://www.fca.org.uk/insight/mortgage-market-today-fca-analysis-evolving-sector",
+   "tag": "Primary"
+  },
+  {
+   "id": "hmrc-payroll",
+   "pub": "GOV.UK",
+   "title": "PAYE and payroll for employers: keeping records",
+   "date": "current",
+   "url": "https://www.gov.uk/paye-for-employers/keeping-records",
+   "tag": "Primary"
+  },
+  {
+   "id": "tpr-code",
+   "pub": "The Pensions Regulator",
+   "title": "General Code: record-keeping",
+   "date": "28 Mar 2024",
+   "url": "https://www.thepensionsregulator.gov.uk/document-library/code-of-practice/administration/information-handling/record-keeping",
+   "tag": "Primary"
+  },
+  {
+   "id": "ico-biometric",
+   "pub": "ICO",
+   "title": "How do we keep biometric data secure?",
+   "date": "19 Nov 2024",
+   "url": "https://ico.org.uk/for-organisations/uk-gdpr-guidance-and-resources/lawful-basis/biometric-data-guidance-biometric-recognition/how-do-we-keep-biometric-data-secure/",
+   "tag": "Primary"
+  },
+  {
+   "id": "pci-1533",
+   "pub": "PCI Security Standards Council",
+   "title": "FAQ 1533: storing sensitive authentication data after authorisation",
+   "date": "Jul 2021",
+   "url": "https://www.pcisecuritystandards.org/faqs/1533/",
+   "tag": "Primary"
+  },
+  {
+   "id": "dora-rts-art12",
+   "pub": "SpringLex (Official Journal text)",
+   "title": "Delegated Regulation (EU) 2024/1774, Article 12: logging",
+   "date": "25 Jun 2024",
+   "url": "https://www.springlex.eu/en/packages/dora/rts-rmf-regulation/article-12/",
+   "tag": "Primary"
+  },
+  {
+   "id": "gri-2024",
+   "pub": "Global Risk Institute",
+   "title": "Quantum Threat Timeline Report 2024: executive summary",
+   "date": "Dec 2024",
+   "url": "https://globalriskinstitute.org/mp-files/quantum-threat-timeline-report-2024-executive-summary.pdf",
+   "tag": "Primary"
   }
  ],
  "teams": {
@@ -3000,12 +3548,36 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "name": "Payments and cards",
     "who": "Owns card, ATM, terminal and payment-network cryptography.",
     "steps": [
-     "List card, PIN, ATM and terminal estates with their hardware lifecycles.",
-     "Ask schemes and networks for their PQC timelines.",
-     "Plan hardware replacements in normal refresh cycles where possible.",
-     "Protect high-value payment links first."
+     "Ask each card scheme, Swift and EMVCo for written post-quantum timelines; published material gives few dates [^mc-paper] [^emvco-2026] [^swift].",
+     "Include card issuing, ATMs, terminals, [[hsm|HSMs]] and payment partners in the inventory [^fsisac-cards] [^x9].",
+     "Ask vendors whether post-quantum support means a firmware update or new hardware, and align with refresh cycles [^pci-blog].",
+     "Plan for slower post-quantum signatures and joint testing with payment-system operators [^bis-leap2]."
     ],
     "links": [
+     [
+      "BIS Project Leap phase 2: quantum-proofing payment systems",
+      "https://www.bis.org/publ/othp107.htm",
+      "Official",
+      "Central banks and Swift tested post-quantum signatures in a live payment system."
+     ],
+     [
+      "EMVCo: quantum computing and EMV chip",
+      "https://www.emvco.com/knowledge-hub/quantum-computing-and-emv-chip-whats-the-threat/",
+      "Industry",
+      "Which chip-card checks are exposed and which are not."
+     ],
+     [
+      "Swift: securing trust in the quantum era",
+      "https://www.swift.com/insights/perspectives/securing-trust-quantum-era-why-financial-industry-must-prepare-together",
+      "Industry",
+      "Swift's migration approach for its core services."
+     ],
+     [
+      "ASC X9: guidance on migrating to post-quantum cryptography",
+      "https://www.ansi.org/standards-news/member-updates/8-14-25-new-x9-report-guidance-on-migrating-to-post-quantum-cryptography",
+      "Industry",
+      "Financial-industry standards body's migration report."
+     ],
      [
       "FS-ISAC: impact of quantum computing on the payment card industry",
       "https://fsisac.com/hubfs/Knowledge/PQC/TheImpactOfQuantumComputingOnThePaymentCardIndustry.pdf",
@@ -3017,6 +3589,49 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.europol.europa.eu/cms/sites/default/files/documents/Post-quantum-cryptography-report.pdf",
       "Official",
       "Covers hardware-heavy payment use cases."
+     ]
+    ]
+   },
+   {
+    "id": "assets",
+    "name": "Digital assets",
+    "who": "Runs custody, tokenised deposits, stablecoin or blockchain platforms.",
+    "steps": [
+     "Map which keys are exposed, including reused addresses, and tighten key management [^visa-stablecoin] [^ct-bip360].",
+     "Ask custody and key-vault providers whether their designs can switch to post-quantum signatures [^anchorage].",
+     "Check now for any dependence on [[bn254|BN254]]-based proofs or bridges [^ef-bn254].",
+     "Track blockchain upgrade proposals such as BIP-360 [^bip360-list]."
+    ],
+    "links": [
+     [
+      "IOSCO: implications of quantum computing on financial markets",
+      "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD833.pdf",
+      "Official",
+      "Securities regulators on why blockchains are hard to migrate."
+     ],
+     [
+      "BIS Paper 158: quantum-readiness roadmap",
+      "https://www.bis.org/publ/bppdf/bispap158.htm",
+      "Official",
+      "Central banks' roadmap for the financial system."
+     ],
+     [
+      "Ethereum Foundation: BN254 security warning",
+      "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+      "Open source",
+      "Which Ethereum systems are affected, and which are not."
+     ],
+     [
+      "Visa: quantum risks to blockchain security",
+      "https://corporate.visa.com/content/dam/VCOM/corporate/solutions/documents/preparing-stablecoins-for-quantum-era.pdf",
+      "Industry",
+      "Exposure of Bitcoin, Ethereum and stablecoins."
+     ],
+     [
+      "BIP-360 update (bitcoindev mailing list)",
+      "https://groups.google.com/g/bitcoindev/c/3JWQwnMUetg",
+      "Open source",
+      "Bitcoin's proposed first step towards quantum resistance."
      ]
     ]
    }
@@ -3496,6 +4111,181 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   ],
   "bank": "**For a bank:** build to NIST, which regulators and auditors will expect. CNSA 2.0 matters indirectly: many vendors build to it, it is a useful gold standard for the most sensitive systems, and it can apply directly if the bank serves US government clients."
+ },
+ "triggers": {
+  "lead": "The page's status is **Accelerate**: move faster, but nothing is broken in practice. These are the signals that would change that, and what each would mean for a bank.",
+  "items": [
+   {
+    "level": "Would mean: Act now",
+    "cls": "crit",
+    "title": "The algorithm is named and shown to be practical",
+    "text": "An official body names the affected algorithm and says it can be broken with ordinary computers at realistic cost. Today neither the algorithm nor the cost has been disclosed [^thn-confirm]. Watch NIST, the NSA and the [[cirg|CIRG]]."
+   },
+   {
+    "level": "Would mean: Act now",
+    "cls": "crit",
+    "title": "Evidence of real attacks",
+    "text": "Any credible report that criminals or states are using the weakness against live systems. Officials currently say there is no immediate, widespread threat [^konfirmity]."
+   },
+   {
+    "level": "Would mean: Act now",
+    "cls": "crit",
+    "title": "A deadline inside 12 months",
+    "text": "A regulator in a market where the bank operates sets a short, binding date. Saudi Arabia's central bank has reportedly asked banks for a cryptographic inventory by 31 December 2026, which is not yet verified [^sa-pqcom]."
+   },
+   {
+    "level": "Would mean: Act now",
+    "cls": "high",
+    "title": "Tech platforms bring dates forward",
+    "text": "Browsers, operating systems or cloud providers distrust an algorithm sooner than planned. Windows will drop P-256 root certificates on 23 February 2027, weeks before Chrome [^ctlogs]."
+   },
+   {
+    "level": "Keeps: Accelerate",
+    "cls": "med",
+    "title": "More reports without detail",
+    "text": "Further unofficial claims, research papers or quantum hardware steps that do not name a practical attack. These shift timelines but not today's plan [^gri]."
+   },
+   {
+    "level": "Could ease",
+    "cls": "low",
+    "title": "The weakness proves narrow",
+    "text": "Official confirmation that the findings affect only niche systems. For example, the BN254 curve warning concerns specialised blockchain proofs, not mainstream web or payment curves [^ef-bn254]."
+   }
+  ],
+  "note": "Status changes on this page follow official statements only; they are not an official rating."
+ },
+ "shelf": {
+  "lead": "The [[mosca|Mosca test]] sets the order: if the years data must stay secret, plus the years needed to migrate, exceed the years until a code-breaking machine exists, that data is already at risk [^gri-2024]. Legal record-keeping periods are a useful floor for how long data must stay secret.",
+  "rows": [
+   [
+    "Mortgages and other long-term loans",
+    "The whole loan term, often 25 to 30 years or more [^fca-mortgage-2019]",
+    "Protect first",
+    "crit"
+   ],
+   [
+    "Pension member records",
+    "As long as the information is relevant, often decades [^tpr-code]",
+    "Protect first",
+    "crit"
+   ],
+   [
+    "Customer biometrics (face, voice, fingerprint)",
+    "Indefinitely in practice: they cannot be changed if exposed [^ico-biometric]",
+    "Protect first",
+    "crit"
+   ],
+   [
+    "Customer identity and transaction records",
+    "The whole relationship plus at least 5 years [^cfatf-r11]; up to 10 years in the EU [^amld-art40]",
+    "High",
+    "high"
+   ],
+   [
+    "US broker-dealer account records",
+    "6 years after the account closes [^sec-17a4]",
+    "High",
+    "high"
+   ],
+   [
+    "Strategy, M&A and board papers",
+    "No fixed rule; set by the business, often many years",
+    "High",
+    "high"
+   ],
+   [
+    "US Bank Secrecy Act records",
+    "5 years [^ecfr-1010430]",
+    "Medium",
+    "med"
+   ],
+   [
+    "Trading calls and messages (MiFID II)",
+    "5 years, up to 7 if the regulator asks [^esma-qa]",
+    "Medium",
+    "med"
+   ],
+   [
+    "Security and IT logs",
+    "No fixed period; each firm sets its own [^dora-rts-art12]",
+    "Medium",
+    "med"
+   ],
+   [
+    "Payroll records",
+    "3 years after the tax year (UK) [^hmrc-payroll]",
+    "Medium",
+    "med"
+   ],
+   [
+    "Card security codes and PIN data",
+    "Must not be stored after the payment is approved [^pci-1533]",
+    "Lower",
+    "low"
+   ]
+  ],
+  "note": "**For a bank:** start the migration with the systems that carry data in the top rows, especially where it crosses networks. Periods are legal minimums from example jurisdictions; check local law and your own retention policy."
+ },
+ "peers": {
+  "lead": "Public statements show where the industry is. Few banks have published dates; most public work is pilots, research and industry groups.",
+  "rows": [
+   [
+    "HSBC",
+    "Used [[qkd|quantum key distribution]] to protect a €30m currency trade [^hsbc-fx-2023]. Piloted post-quantum cryptography for tokenised gold [^hsbc-gold-2024]. Says protect data still valuable in 5–10 years first [^hsbc-blog-2025].",
+    "Dec 2023 – Apr 2025"
+   ],
+   [
+    "JPMorgan Chase",
+    "Built Q-CAN, a network secured by quantum key distribution between two data centres [^jpm-qcan-2024]. In December 2026 its chief executive reportedly criticised paying AI firms for cyber defence [^pymnts-weary].",
+    "May 2024; Dec 2026 (reported)"
+   ],
+   [
+    "Banco Santander and BBVA",
+    "Founding members of Europol's Quantum Safe Financial Forum [^bbva-2024] [^santander-2025]. Santander expects quantum threats within 10–15 years [^santander-2025].",
+    "Apr 2024 – Feb 2025"
+   ],
+   [
+    "Citi",
+    "A Citi Institute report calls harvest now, decrypt later an immediate threat [^citi-2026].",
+    "Jan 2026"
+   ],
+   [
+    "DBS, OCBC, UOB and HSBC (Singapore)",
+    "Took part in a central-bank sandbox testing quantum key distribution [^mas-2025].",
+    "Sep 2025"
+   ],
+   [
+    "Banque de France, Bundesbank, Banca d'Italia",
+    "With the BIS and Swift, tested post-quantum signatures in a live payment system; found large performance differences [^bis-leap2].",
+    "Dec 2025"
+   ],
+   [
+    "Mastercard",
+    "Launched a quantum advisory service; calls quantum \"a present-day risk management\" issue [^mc-press]. Its paper cites 2029–2030 as a planning horizon [^mc-paper].",
+    "Nov 2026"
+   ],
+   [
+    "Visa",
+    "Says harvest now, decrypt later is the most immediate risk [^visa-2026].",
+    "Dec 2025"
+   ],
+   [
+    "Swift",
+    "Says initial post-quantum work on its core services is under way [^swift].",
+    "Nov 2026"
+   ],
+   [
+    "Anchorage Digital (crypto custodian)",
+    "Adding post-quantum cryptography to its key vaults; says clients need take no immediate action [^anchorage].",
+    "Dec 2026"
+   ],
+   [
+    "UK banks (unnamed)",
+    "Several told City AM they were reviewing their programmes after the December warnings [^cityam-2026].",
+    "Dec 2026 (reported)"
+   ]
+  ],
+  "note": "Examples from public sources, not endorsements or a ranking. Absence from this list says nothing about a firm's readiness."
  }
 }
 </script>
@@ -3640,6 +4430,17 @@ if(SO){$('sollead').textContent=SO.lead;$('ctrllead').textContent=SO.ctrlLead;$(
  $('cats').innerHTML=SO.cats.map(c=>`<details class="cat ${RC[c.ready]||'med'}"><summary><b>${esc(c.name)}</b><span class="rd">${esc(c.ready)}</span><span class="one">${inl(c.one)}</span></summary><div class="body"><div><h4>What it does</h4>${inl(c.what)}</div><div><h4>Use it for</h4>${inl(c.for)}</div><div><h4>Watch out for</h4>${inl(c.watch)}</div><div class="ex"><h4>Examples</h4><ul>${c.ex.map(e=>`<li>${inl(e[0])}</li>`).join('')}</ul></div></div></details>`).join('');
  $('ctrls').innerHTML=SO.controls.map(g=>`<div class="cgroup"><h4>${esc(g.name)}</h4><ul>${g.items.map(([t,w,when])=>`<li><b><span>${esc(t)}</span><span class="when">${esc(when)}</span></b><span>${inl(w)}</span></li>`).join('')}</ul></div>`).join('');
 }
+
+
+/* escalation triggers, data shelf-life, peer statements */
+if(D.triggers){$('triglead').innerHTML=inl(D.triggers.lead);$('trignote').innerHTML=inl(D.triggers.note||'');
+ $('trigs').innerHTML=D.triggers.items.map(t=>`<div class="${esc(t.cls)}"><span class="lv">${esc(t.level)}</span><b>${esc(t.title)}</b><span>${inl(t.text)}</span></div>`).join('');}
+if(D.shelf){$('shelflead').innerHTML=inl(D.shelf.lead);$('shelfnote').innerHTML=inl(D.shelf.note||'');
+ const sh2=['Data','Must stay secret for','Priority'];
+ $('shelfrows').innerHTML=D.shelf.rows.map(r=>`<tr><td data-l="${sh2[0]}" style="font-weight:600">${inl(r[0])}</td><td data-l="${sh2[1]}">${inl(r[1])}</td><td data-l="${sh2[2]}"><span class="prio ${esc(r[3])}">${esc(r[2])}</span></td></tr>`).join('');}
+if(D.peers){$('peerslead').innerHTML=inl(D.peers.lead);$('peernote').innerHTML=inl(D.peers.note||'');
+ const ph=['Who','What they said or did','When'];
+ $('peerrows').innerHTML=D.peers.rows.map(r=>`<tr>${r.map((c,i)=>`<td data-l="${ph[i]}"${i===0?' style="font-weight:600;min-width:9em"':i===2?' style="white-space:nowrap"':''}>${inl(c)}</td>`).join('')}</tr>`).join('');}
 
 /* teams */
 const TM=D.teams;
