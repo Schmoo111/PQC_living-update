@@ -402,14 +402,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "meta": {
 "headline": "PQC Today",
 "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-"updated": "2026-12-07T08:16:00Z",
-"update": 7,
+"updated": "2026-12-07T09:40:00Z",
+"update": 8,
 "level": "Accelerate",
 "levelNote": "No live break",
 "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
 "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
 },
 "log": [
+{
+"date": "2026-12-07",
+"title": "NIST to bring forward its retirement timetable",
+"body": "New event card on NIST's 3 December statement: it remains confident in its post-quantum standards and will soon publish a more aggressive deprecation timeline. Added FINMA's 3 December warning to the regulators card and rules table. Updated bottom line, known/unknown, watchlist, the NIST explainer and the risk and architecture team links. Folded the June–October 2026 background cards into one."
+},
 {
 "date": "2026-12-07",
 "title": "RSA reportedly unaffected; India and Spain act",
@@ -456,7 +461,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
 "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. See [[ai-cryptanalysis|AI-found weaknesses]].",
 "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist].",
-"**Deadlines are converging.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]; some browser and vendor changes bite as early as March 2027 [^google-chrome]."
+"**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. NIST says a more aggressive timetable is coming [^nist-stmt]; some browser changes bite in March 2027 [^google-chrome]."
 ],
 "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
 "clock": {
@@ -569,6 +574,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 },
 "events": [
 {
+"date": "3 Dec 2026",
+"cls": "high",
+"label": "Confirmed",
+"topic": "Standards",
+"title": "NIST says its new standards hold, and it will bring forward the retirement of today's locks",
+"text": "NIST, the US body that sets the [[nist|post-quantum standards]], said it had assessed the recent research reported by Anthropic [^nist-stmt]. It \"remains confident\" in the security of its [[pqc|post-quantum]] standards [^nist-stmt].\n\nIt asked organisations to speed up their planned migration, starting with high-risk and critical systems [^nist-stmt]. It also said it will soon release a \"revised and more aggressive\" timetable for retiring current [[public-key|public-key]] algorithms such as [[rsa|RSA]] and [[ecc|elliptic curves]] [^nist-stmt]. The current plan retires them after 2030 and disallows them by 2035 [^cyble].\n\nNIST did not give a date for the new timetable or name the algorithm behind the US warning [^nist-stmt].",
+"so": "**So what:** the 2030 and 2035 dates that many bank plans are built on are likely to move earlier. Plan for the earlier end of every range."
+},
+{
 "date": "7 Dec 2026",
 "cls": "high",
 "label": "Reported",
@@ -582,8 +596,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "cls": "med",
 "label": "Reported",
 "topic": "Regulators",
-"title": "India, Spain and Bulgaria join the push to move faster",
-"text": "India's national cyber agency, CERT-In, issued a \"critical\" advisory on 4 December [^varindia]. It asks organisations to build a cryptographic [[inventory|inventory]], move to TLS 1.3, phase out ECDSA [[p-256|P-256]] keys and switch on [[hybrid|hybrid]] key exchange [^varindia]. India is reportedly weighing bringing forward its 2030 deadline and has alerted payments infrastructure operators [^inc42].\n\nThe Bank of Spain's financial stability report warned that a quantum-related disruption could interrupt payments and \"spread across the financial system\" [^star-spain]. It is coordinating a move to [[pqc|post-quantum cryptography]] with Portugal's central bank; no timeline was given [^star-spain].\n\nBulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms [^novinite].",
+"title": "India, Spain, Switzerland and Bulgaria join the push to move faster",
+"text": "India's national cyber agency, CERT-In, issued a \"critical\" advisory on 4 December [^varindia]. It asks organisations to build a cryptographic [[inventory|inventory]], move to TLS 1.3, phase out ECDSA [[p-256|P-256]] keys and switch on [[hybrid|hybrid]] key exchange [^varindia]. India is reportedly weighing bringing forward its 2030 deadline and has alerted payments infrastructure operators [^inc42].\n\nThe Bank of Spain's financial stability report warned that a quantum-related disruption could interrupt payments and \"spread across the financial system\" [^star-spain]. It is coordinating a move to [[pqc|post-quantum cryptography]] with Portugal's central bank; no timeline was given [^star-spain].\n\nBulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms [^novinite].\n\nSwitzerland's FINMA said on 3 December that \"action is required at a number of institutions\" [^finma-reuters]. A survey of 60 Swiss firms found many lack concrete migration plans [^finma-reuters].",
 "so": "**So what:** the push is now global, not only US and UK. Banks operating in several markets should expect more supervisors to ask for a plan."
 },
 {
@@ -650,22 +664,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "so": "**So what:** the new locks still stand, but even they may need changing one day. Build to swap."
 },
 {
-"date": "Oct 2026",
-"cls": "med",
-"label": "Research",
-"topic": "Quantum",
-"title": "Cost of a code-breaking quantum computer keeps falling",
-"text": "Alice & Bob, a French quantum hardware firm, estimated [[rsa|RSA-2048]] could be broken with 22,593 specialised qubits in about 3 days [^alicebob]; Iceberg Quantum estimated 72,000 conventional qubits in 3.7 days [^pinnacle]. In 2019 the consensus was 20 million [^pinnacle].",
-"so": "**So what:** the target is shrinking faster than machines are growing, which pulls [[q-day|Q-Day]] estimates forward."
-},
-{
-"date": "Jun–Jul 2026",
+"date": "Jun–Oct 2026",
 "cls": "low",
 "label": "Confirmed",
-"topic": "Government and regulators",
-"title": "US sets federal deadlines; Swiss and Hong Kong supervisors find banks unready",
-"text": "Executive Order 14412 requires US federal agencies to move key exchange by 31 December 2030 and signatures by 31 December 2031; it does not bind private banks [^konfirmity] [^csis]. FINMA found only 8% of Swiss firms had a roadmap [^techtarget] [^cms]; the HKMA scored readiness at 2.3 out of 10 [^techtarget].",
-"so": "**So what:** these are the benchmarks supervisors and auditors point to, and the sector is behind."
+"topic": "Background",
+"title": "Federal deadlines set, supervisors find banks unready, quantum costs fall",
+"text": "Executive Order 14412 requires US federal agencies to move key exchange by 31 December 2030 and signatures by 31 December 2031; it does not bind private banks [^konfirmity] [^csis]. FINMA found only 8% of Swiss firms had a roadmap [^techtarget] [^cms]; the HKMA scored readiness at 2.3 out of 10 [^techtarget].\n\nIn October, new research estimated [[rsa|RSA-2048]] could be broken with 22,593 specialised qubits [^alicebob] or 72,000 conventional ones [^pinnacle], down from 20 million in 2019 [^pinnacle].",
+"so": "**So what:** these are the benchmarks supervisors point to; the sector is behind, and [[q-day|Q-Day]] estimates keep moving closer."
 }
 ],
 "known": {
@@ -673,7 +678,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "AI labs found weaknesses affecting \"some cryptography currently in use\" and told the US government [^konfirmity].",
 "OpenAI and Anthropic each found weaknesses; they say they are in the maths and have always existed [^thn-confirm].",
 "Officials and the companies say there is no immediate, widespread threat [^konfirmity] [^thn-confirm].",
-"NIST's post-quantum standards are untouched by these findings, per the companies [^thn-confirm].",
+"NIST's post-quantum standards are untouched by these findings, per the companies and NIST itself [^thn-confirm] [^nist-stmt].",
+"NIST will soon publish a more aggressive timetable for retiring RSA and elliptic curves; no date yet [^nist-stmt].",
 "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome].",
 "Anthropic's lattice result is theoretical and far from practical, per CIRG [^techzine]."
 ],
@@ -733,7 +739,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 ],
 [
 "United States",
-"Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]",
+"Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]",
 "Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]"
 ],
 [
@@ -753,7 +759,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 ],
 [
 "Switzerland",
-"FINMA Guidance 05/2026, 9 Jul 2026 [^cms]",
+"FINMA Guidance 05/2026, 9 Jul 2026 [^cms]; 3 Dec 2026: action required at a number of institutions [^finma-reuters]",
 "Expectations by mid-2027 [^deloitte]"
 ],
 [
@@ -813,6 +819,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "Open",
 "open": true,
 "text": "Disclosure of which algorithm the AI labs' findings affect, and whether an attack needs a quantum computer."
+},
+{
+"date": "Open",
+"open": true,
+"text": "NIST's revised, more aggressive timetable for retiring RSA and elliptic curves [^nist-stmt]."
 },
 {
 "date": "Open",
@@ -1138,7 +1149,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "short": "The US standards body whose post-quantum standards the world is adopting.",
 "plain": "NIST ran a public, ten-year competition [^gsma] and published its first three post-quantum standards in 2024 [^nist]. Governments and Big Tech say: adopt them as soon as possible [^ibt].",
 "bank": "Buy and build to these standards; they are what supervisors and auditors will expect.",
-"deep": "FIPS 203 = [[ml-kem|ML-KEM]] (key exchange); FIPS 204 = [[ml-dsa|ML-DSA]] (signatures); FIPS 205 = [[hash-sigs|SLH-DSA]] (hash-based signatures). NIST's transition plan (IR 8547) deprecates RSA and elliptic-curve algorithms after 2030 [^cyble] and disallows them by 2035.",
+"deep": "FIPS 203 = [[ml-kem|ML-KEM]] (key exchange); FIPS 204 = [[ml-dsa|ML-DSA]] (signatures); FIPS 205 = [[hash-sigs|SLH-DSA]] (hash-based signatures). NIST's transition plan (IR 8547) deprecates RSA and elliptic-curve algorithms after 2030 [^cyble] and disallows them by 2035. On 3 December 2026 NIST said it remains confident in its post-quantum standards after reviewing research reported by Anthropic, and that it will soon publish a revised, more aggressive deprecation timeline [^nist-stmt].",
 "related": [
 "ml-kem",
 "ml-dsa",
@@ -2031,6 +2042,22 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "7 Dec 2026",
 "url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
 "tag": "Secondary"
+},
+{
+"id": "nist-stmt",
+"pub": "NIST",
+"title": "NIST statement on implications of recent research on cryptographic security",
+"date": "3 Dec 2026",
+"url": "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+"tag": "Primary"
+},
+{
+"id": "finma-reuters",
+"pub": "Insurance Journal (Reuters)",
+"title": "Swiss financial regulator urges action on quantum-safe encryption",
+"date": "3 Dec 2026",
+"url": "https://www.insurancejournal.com/news/international/2026/12/03/894391.htm",
+"tag": "Secondary"
 }
 ],
 "teams": {
@@ -2096,6 +2123,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "https://csrc.nist.gov/news/2026/transition-to-pqc-standards-nist-ir-8547",
 "Official",
 "Which algorithms are deprecated and when."
+],
+[
+"NIST statement on recent cryptographic research (3 Dec 2026)",
+"https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+"Official",
+"Standards hold; migration should speed up; a tighter retirement timetable is coming."
 ],
 [
 "EU coordinated implementation roadmap",
@@ -2171,6 +2204,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "Watch the [[cirg|CIRG]] and NIST for changes after the December findings."
 ],
 "links": [
+[
+"NIST statement on recent cryptographic research (3 Dec 2026)",
+"https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
+"Official",
+"Standards hold; migration should speed up; a tighter retirement timetable is coming."
+],
 [
 "NIST post-quantum cryptography project",
 "https://nist.gov/pqc/",
@@ -2694,27 +2733,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 },
 "whatsnew": {
 "since": {
-"from": "2026-12-07T07:34:00Z",
+"from": "2026-12-07T08:16:00Z",
 "items": [
 {
-"tag": "Reported",
-"text": "The Financial Times, citing two people, reported that the AI labs' findings did not break [[rsa|RSA-2048]] [^decrypt-rsa]. Reuters repeated this on 7 December; no official body has named the affected algorithm [^claims-reuters]."
+"tag": "Official",
+"text": "NIST, the US standards body, says it will soon publish a \"revised and more aggressive\" timetable for retiring today's [[public-key|public-key]] algorithms [^nist-stmt]. Its current plan retires them after 2030 and bans them by 2035 [^cyble]."
+},
+{
+"tag": "Official",
+"text": "NIST says it reviewed the research reported by Anthropic and \"remains confident\" in its [[pqc|post-quantum]] standards [^nist-stmt]. It urges organisations to speed up migration, high-risk and critical systems first [^nist-stmt]."
 },
 {
 "tag": "Reported",
-"text": "The UK NCSC's technical chief, Ollie Whitehouse, told the FT the discovery is \"valid\" and involves \"other algorithms currently in use\", with \"no immediate threat\" [^decrypt-rsa]."
-},
-{
-"tag": "Reported",
-"text": "India's national cyber agency, CERT-In, issued a \"critical\" advisory on 4 December. It urges inventories, hybrid key exchange and phasing out [[p-256|P-256]] keys [^varindia]. India is reportedly weighing an earlier deadline than 2030 [^inc42]."
-},
-{
-"tag": "Reported",
-"text": "The Bank of Spain warned that a quantum-related disruption could interrupt payments; it is coordinating a move to [[pqc|post-quantum cryptography]] with Portugal's central bank [^star-spain]."
-},
-{
-"tag": "Reported",
-"text": "The Financial Stability Board's Martin Moloney said regulators are struggling to keep pace with cyber and quantum threats [^claims-reuters]."
+"text": "Switzerland's regulator, FINMA, said on 3 December that \"action is required at a number of institutions\" [^finma-reuters]. Its survey of 60 firms found many still lack concrete migration plans [^finma-reuters]."
 }
 ]
 },
@@ -2778,7 +2809,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 ],
 [
 "Key dates",
-"Plans to deprecate RSA and elliptic curves after 2030 [^cyble]",
+"Plans to deprecate RSA and elliptic curves after 2030 [^cyble]; a more aggressive timetable is due soon [^nist-stmt]",
 "New national-security purchases must comply from 1 January 2027 [^konfirmity]"
 ]
 ],
