@@ -463,15 +463,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-07T17:47:00Z",
-  "lastMaterial": "2026-12-07T17:47:00Z",
-  "update": 10,
+  "updated": "2026-12-07T19:38:00Z",
+  "lastMaterial": "2026-12-07T19:38:00Z",
+  "update": 11,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-07",
+   "title": "Germany's BaFin sets dated post-quantum expectations",
+   "body": "New event card on BaFin Supervisory Notice 11/2026 (7 Dec). Added a Germany row to the deadlines table, BaFin dates to the clock, watchlist and known/unknown, BaFin to the bottom line and the risk and procurement teams, and new explainers on BaFin and DORA. Added IBM's 7 Dec announcement to What's new."
+  },
   {
    "date": "2026-12-07",
    "title": "New York and Singapore guidance; Italy; Bitcoin plan",
@@ -543,7 +548,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. Germany's supervisor has now set dated milestones for banks [^bafin-am]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -598,7 +603,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      {
       "type": "pin",
       "at": 2027.5,
-      "label": "Plans due (CH, SG)"
+      "label": "Plans due (CH, SG, DE)"
      },
      {
       "type": "pin",
@@ -655,6 +660,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "7 Dec 2026",
+   "cls": "high",
+   "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "Germany's financial supervisor puts dates on post-quantum expectations",
+   "text": "Germany's financial supervisor, [[bafin|BaFin]], published Supervisory Notice 11/2026 on 7 December [^bafin-pr]. It sets out what BaFin expects of banks, insurers and other firms covered by the EU's [[dora|DORA]] rules as they move to post-quantum cryptography [^bafin-am]. It is not new law: it explains how BaFin reads existing DORA duties and will apply them in supervision [^bafin-am].\n\nThe milestones are: a first roadmap approved by the management body by 30 June 2027; board oversight and resources in place by end-2027; a complete [[inventory|cryptographic inventory]] and contractual migration commitments from critical suppliers by end-2028 [^bafin-am]. A full risk assessment and detailed plan follow by end-2029, critical systems and long-lived sensitive data by end-2030, and everything else by end-2035 [^bafin-am].\n\nBaFin also expects [[crypto-agility|crypto-agility]], no reliance on a single algorithm, emergency plans if an algorithm fails, and a policy for responding to new code-breaking results, including AI-assisted ones [^bafin-am]. It says the dates may move earlier [^bafin-am].",
+   "so": "**So what:** BaFin is among the first EU bank supervisors to attach dates to these expectations. Banks supervised in Germany need a board-approved roadmap in about seven months, and supplier contracts that commit to migration by end-2028."
+  },
   {
    "date": "3–4 Dec 2026",
    "cls": "high",
@@ -772,7 +786,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "NIST's post-quantum standards are untouched by these findings, per the companies and NIST itself [^thn-confirm] [^nist-stmt].",
    "NIST will soon publish a more aggressive timetable for retiring RSA and elliptic curves; no date yet [^nist-stmt].",
    "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome]; Microsoft Edge follows on the same date and Windows drops P-256 roots on 23 February 2027 [^ctlogs] [^securityweek-ms].",
-   "Anthropic's lattice result is theoretical and far from practical, per CIRG [^techzine]."
+   "Anthropic's lattice result is theoretical and far from practical, per CIRG [^techzine].",
+   "Germany's BaFin has set dated expectations for supervised firms, starting with a board-approved roadmap by 30 June 2027 [^bafin-am]."
   ],
   "no": [
    "**Which algorithm is affected.** Not named by the NSA or the companies [^thn-confirm].",
@@ -852,6 +867,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "European Union",
     "EU coordinated roadmap [^a-team]; ECB reportedly writing to largest eurozone banks to speed up [^pymnts]; Italy finishing its national strategy, timeline may speed up (reported) [^reuters-italy]",
     "Start by end-2026; high-risk 2030; medium-risk 2035 [^a-team]"
+   ],
+   [
+    "Germany",
+    "[[bafin|BaFin]] Supervisory Notice 11/2026, 7 Dec 2026: expectations under [[dora|DORA]] for banks, insurers and other firms; not new law [^bafin-am]",
+    "Board-approved roadmap 30 Jun 2027; inventory and supplier commitments end-2028; risk assessment and detailed plan end-2029; critical systems end-2030; all end-2035 [^bafin-am]"
    ],
    [
     "Switzerland",
@@ -1009,7 +1029,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "Mid-2027",
-   "text": "FINMA expectations for Swiss firms [^deloitte]; MAS plans due 30 June [^mas]."
+   "text": "FINMA expectations for Swiss firms [^deloitte]; MAS plans due 30 June [^mas]; BaFin board-approved roadmaps due 30 June [^bafin-am]."
   },
   {
    "date": "2027",
@@ -1017,7 +1037,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "2028",
-   "text": "UK NCSC: discovery and migration plan complete [^ncsc]."
+   "text": "UK NCSC: discovery and migration plan complete [^ncsc]. Germany: BaFin expects a full cryptographic inventory and contractual supplier commitments by end-2028 [^bafin-am]."
   },
   {
    "date": "2029",
@@ -1025,7 +1045,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "2030–2031",
-   "text": "US federal deadlines; EU high-risk systems; UK priority systems [^konfirmity] [^a-team] [^ncsc]."
+   "text": "US federal deadlines; EU high-risk systems; UK priority systems; BaFin critical systems by end-2030 [^konfirmity] [^a-team] [^ncsc] [^bafin-am]."
   },
   {
    "date": "2031",
@@ -2061,6 +2081,40 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "Cyber Security Agency of Singapore",
     "Singapore's Cyber Security Agency"
+   ]
+  },
+  "bafin": {
+   "group": "events",
+   "title": "BaFin (Germany's financial supervisor)",
+   "short": "Germany's federal financial supervisor. It oversees banks, insurers and securities firms, working alongside the ECB for the largest banks.",
+   "plain": "BaFin is the German Federal Financial Supervisory Authority [^reuters-bafin]. On 7 December 2026 it published Supervisory Notice 11/2026 on the risks quantum computing poses to financial firms' IT [^bafin-pr]. The notice tells firms to prepare now, because moving to quantum-resistant cryptography is complex and takes many years [^bafin-pr].",
+   "bank": "For a bank supervised in Germany, the notice turns general advice into dated expectations that examiners will use [^bafin-am]. The first is a board-approved roadmap by 30 June 2027 [^bafin-am].",
+   "deep": "The notice applies to firms in scope of the EU's [[dora|DORA]] rules on ICT risk, with proportionality for smaller firms [^bafin-am]. It does not create new law; it explains how BaFin reads existing DORA duties, and it is valid until the end of 2028 unless replaced [^bafin-am].\n\nMilestones: a first roadmap approved by the management body by 30 June 2027; board oversight, resources and a coordinating function by end-2027; a complete [[inventory|cryptographic inventory]] and reliable, contractually secured migration plans from critical suppliers by end-2028 [^bafin-am]. Then a documented risk assessment and detailed plan by end-2029, priority migration of critical systems and long-lived sensitive data by end-2030, and all other systems by end-2035 [^bafin-am]. Testing and monitoring run throughout, and firms subject to threat-led penetration tests should add a scenario in which today's cryptography fails [^bafin-am].\n\nBaFin also expects [[crypto-agility|crypto-agility]]: no hard-coded algorithms, strong key management, a policy for responding to new cryptanalysis including AI-assisted work, and emergency plans if an algorithm fails [^bafin-am]. It says powerful AI models could change the risk picture and that the dates may move earlier [^bafin-am].",
+   "related": [
+    "dora",
+    "inventory",
+    "crypto-agility",
+    "hndl"
+   ],
+   "aliases": [
+    "BaFin",
+    "German Federal Financial Supervisory Authority"
+   ]
+  },
+  "dora": {
+   "group": "bank",
+   "title": "DORA (Digital Operational Resilience Act)",
+   "short": "The EU law that sets IT and cyber-resilience duties for banks, insurers and other financial firms.",
+   "plain": "DORA requires EU financial firms to manage IT risk, test their resilience, report incidents and oversee their technology suppliers. Supervisors such as Germany's [[bafin|BaFin]] now read post-quantum preparation as part of these duties [^bafin-am].",
+   "bank": "Because DORA already applies, supervisors can expect post-quantum work without a new law. BaFin's notice shows how: dated milestones tied to existing DORA requirements [^bafin-am].",
+   "deep": "BaFin's Supervisory Notice 11/2026 applies to firms that must meet DORA's ICT risk-management requirements, and asks firms on DORA's simplified framework to apply it where compatible [^bafin-am]. It expects the post-quantum strategy to sit inside the firm's digital operational resilience strategy and ICT risk framework by end-2027 [^bafin-am]. Where services are outsourced, the firm may focus on overseeing suppliers' cryptography and migration plans, but responsibility stays with the firm [^bafin-am].",
+   "related": [
+    "bafin",
+    "inventory"
+   ],
+   "aliases": [
+    "DORA",
+    "Digital Operational Resilience Act"
    ]
   }
  },
@@ -3320,6 +3374,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "7 Dec 2026",
    "url": "https://bitcoinmagazine.com/news/blackrock-coinbase-strategy-back-quantum",
    "tag": "Secondary"
+  },
+  {
+   "id": "bafin-pr",
+   "pub": "BaFin",
+   "title": "BaFin veröffentlicht Aufsichtsmitteilung zu Quantencomputing (press release, in German)",
+   "date": "7 Dec 2026",
+   "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Meldung/2026/meldung_2026_12_07_am_quantencomputing.html",
+   "tag": "Primary"
+  },
+  {
+   "id": "bafin-am",
+   "pub": "BaFin",
+   "title": "Aufsichtsmitteilung 11/2026 (BA): IKT-Risiken aus Quantencomputing in Finanzunternehmen (in German)",
+   "date": "7 Dec 2026",
+   "url": "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html?nn=150446",
+   "tag": "Primary"
+  },
+  {
+   "id": "reuters-bafin",
+   "pub": "Reuters via Global Banking & Finance Review",
+   "title": "German financial watchdog urges financial firms to prepare for quantum computing risks",
+   "date": "7 Dec 2026",
+   "url": "https://www.globalbankingandfinance.com/german-financial-watchdog-urges-financial-firms-prepare/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "ibm-1207",
+   "pub": "IBM",
+   "title": "IBM accelerates efforts to help businesses and governments transition to post-quantum cryptography",
+   "date": "7 Dec 2026",
+   "url": "https://newsroom.ibm.com/2026-12-07-ibm-accelerates-efforts-to-help-businesses-and-governments-transition-to-post-quantum-cryptography",
+   "tag": "Primary"
   }
  ],
  "teams": {
@@ -3382,7 +3468,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "steps": [
      "Add PQC to the risk taxonomy, with data shelf-life as the key factor (the [[mosca|Mosca test]]).",
      "Map each market's expectations: deadlines table above.",
-     "Track supervisor surveys and letters (EBA, ECB, Bank of England and PRA, FINMA, HKMA, MAS, NYDFS) [^sidley-nydfs].",
+     "Track supervisor surveys and letters (EBA, ECB, BaFin, Bank of England and PRA, FINMA, HKMA, MAS, NYDFS) [^sidley-nydfs] [^bafin-am].",
      "Set audit tests for inventory completeness and vendor roadmaps."
     ],
     "links": [
@@ -3405,16 +3491,16 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "What UK supervisors look for: governance, inventory, suppliers, testing."
      ],
      [
+      "BaFin Supervisory Notice 11/2026 on quantum computing (German)",
+      "https://www.bafin.de/SharedDocs/Veroeffentlichungen/DE/Aufsichtsmitteilung/2026/aufsichtsmitteilung_11_2026_ikt-risiken_aus_quantencomputing_in_finanzunternehmen_ba.html?nn=150446",
+      "Official",
+      "Dated supervisory milestones from 2027 to 2035, mapped to DORA."
+     ],
+     [
       "EU coordinated implementation roadmap",
       "https://digital-strategy.ec.europa.eu/en/library/coordinated-implementation-roadmap-transition-post-quantum-cryptography",
       "Official",
       "EU milestones: start 2026, high-risk 2030, all 2035."
-     ],
-     [
-      "Europol and FS-ISAC: prioritising PQC migration in financial services",
-      "https://www.europol.europa.eu/cms/sites/default/files/documents/Post-quantum-cryptography-report.pdf",
-      "Official",
-      "Risk-based way to decide what moves first."
      ],
      [
       "FCA: Act now to be resilient in the quantum future",
@@ -3603,6 +3689,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "steps": [
      "Add PQC questions to vendor due diligence and renewals.",
      "Require dated roadmaps for ML-KEM, ML-DSA and hybrid support.",
+     "Write migration commitments into contracts with critical suppliers; BaFin expects this by end-2028 [^bafin-am].",
      "Prioritise suppliers that hold long-lived data or sign software.",
      "Track answers in the inventory so gaps are visible."
     ],
@@ -4098,37 +4185,42 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-07T15:44:00Z",
+   "from": "2026-12-07T17:47:00Z",
    "items": [
     {
      "tag": "Official",
-     "text": "New York's financial regulator, [[nydfs|NYDFS]], issued an industry letter on 3 December asking regulated firms to speed up a cryptographic inventory and reflect the new findings in risk assessments and supplier oversight [^sidley-nydfs]. It sets no deadline [^sidley-nydfs]."
+     "text": "Germany's financial supervisor, [[bafin|BaFin]], published dated post-quantum expectations for banks, insurers and other firms on 7 December [^bafin-pr] [^bafin-am]. The first milestone is a board-approved roadmap by 30 June 2027 [^bafin-am]."
     },
     {
      "tag": "Official",
-     "text": "The [[csa-sg|Cyber Security Agency of Singapore]] said on 4 December that recent research is no practical threat to the post-quantum standards, but strengthens the case to migrate [^csa-sg]. Critical infrastructure must finish by end-2031; others are encouraged to finish by 2035 or earlier [^csa-sg]."
+     "text": "BaFin's later milestones: a full cryptographic inventory and contractual supplier commitments by end-2028, critical systems migrated by end-2030, and everything else by end-2035 [^bafin-am]. It says the dates may move earlier [^bafin-am]."
     },
     {
-     "tag": "Reported",
-     "text": "Italy is finishing its national post-quantum strategy to meet the EU's end-2026 milestone; one official told Reuters the timeline will probably need to speed up [^reuters-italy]."
+     "tag": "Official",
+     "text": "BaFin says powerful AI models could change the risk picture by finding weaknesses or speeding up code-breaking, including against the new methods [^bafin-am]. It expects firms to have a policy for responding to such advances [^bafin-am]."
     },
     {
-     "tag": "Reported",
-     "text": "The Bitcoin Security Consortium, whose members include BlackRock, Coinbase and Fidelity Digital Assets, backed developers' plan for draft post-quantum signature proposals by the end of January 2027 [^btcmag-bsc]. These are drafts, not a network upgrade [^btcmag-bsc]."
+     "tag": "Confirmed",
+     "text": "IBM said it is stepping up post-quantum migration help, citing existing protections in its mainframe, storage and server lines and a first webinar on 9 December [^ibm-1207]. This is one vendor's announcement, an example rather than an endorsement."
     }
    ]
   },
   "day": {
    "items": [
     {
-     "when": "7 Dec",
-     "tag": "Analysis",
-     "text": "Law firm Sidley says the NYDFS letter is guidance that changes no rules; it expects readiness to be tested first in annual certifications, including April 2027 [^sidley-nydfs]."
+     "when": "7 Dec, 12:52 UTC",
+     "tag": "Official",
+     "text": "[[bafin|BaFin]] tells German banks and insurers to prepare now, saying migration \"takes many years\" (Reuters) [^reuters-bafin]. Its supervisory notice sets milestones from June 2027 to 2035 [^bafin-am]."
     },
     {
      "when": "7 Dec",
-     "tag": "Reported",
-     "text": "Bitcoin Magazine: a consortium of large crypto-asset holders will help fund, review and test post-quantum proposals for Bitcoin, without backing any specific design [^btcmag-bsc]."
+     "tag": "Confirmed",
+     "text": "IBM announces a post-quantum webinar series and points to protections already in its z17 mainframes, Power11 servers and storage [^ibm-1207]."
+    },
+    {
+     "when": "7 Dec",
+     "tag": "Analysis",
+     "text": "Law firm Sidley says the NYDFS letter is guidance that changes no rules; it expects readiness to be tested first in annual certifications, including April 2027 [^sidley-nydfs]."
     },
     {
      "when": "7 Dec, 09:35 UTC",
@@ -4144,18 +4236,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "7 Dec, 06:00 UTC",
      "tag": "Reported",
      "text": "Reuters recap: the FT reported the AI findings did not break [[rsa-2048|RSA-2048]]; no algorithm has been officially named [^claims-reuters] [^decrypt-rsa]. The FSB's Martin Moloney said regulators are struggling to keep pace [^claims-reuters]."
-    },
-    {
-     "when": "7 Dec",
-     "tag": "Reported",
-     "text": "CoinDesk adds timing to the research pauses: Anthropic since October, Google since November, and OpenAI first reported on 30 November [^coindesk-nsa]. None of the three commented [^coindesk-nsa]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-07T17:49:00Z",
-   "update": 10,
-   "v": "10-1749",
+   "recorded": "2026-12-07T19:38:00Z",
+   "update": 11,
+   "v": "11-1938",
    "voices": [
     "emma",
     "boss"
