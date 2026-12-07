@@ -402,14 +402,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "meta": {
 "headline": "PQC Today",
 "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-"updated": "2026-12-07T07:34:00Z",
-"update": 6,
+"updated": "2026-12-07T08:16:00Z",
+"update": 7,
 "level": "Accelerate",
 "levelNote": "No live break",
 "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
 "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
 },
 "log": [
+{
+"date": "2026-12-07",
+"title": "RSA reportedly unaffected; India and Spain act",
+"body": "New event cards on the FT report that the AI findings did not break RSA-2048 (with the NCSC CTO's comments), and on India's CERT-In advisory, the Bank of Spain's warning and Bulgaria. Folded the June and July 2026 cards. Added India and Spain to the rules table, an India watch item, a known/unknown line on RSA, and updated the RSA, P-256 and AI-found weaknesses explainers."
+},
 {
 "date": "2026-12-07",
 "title": "NSA reportedly weighs curbs on AI code-breaking research",
@@ -564,6 +569,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 },
 "events": [
 {
+"date": "7 Dec 2026",
+"cls": "high",
+"label": "Reported",
+"topic": "Threat",
+"title": "Reports say the AI-found weaknesses do not break RSA",
+"text": "The Financial Times, citing two people familiar with the matter, reported that the AI labs' discoveries \"did not break RSA-2048\" [^decrypt-rsa]. Reuters repeated the report on 7 December [^claims-reuters]. [[rsa|RSA]] is one of the two main families of [[public-key|public-key]] locks; the other is [[ecc|elliptic curves]].\n\nOllie Whitehouse, chief technical officer of the UK's National Cyber Security Centre, told the FT the discovery is \"valid\" and involves \"other algorithms currently in use\" [^decrypt-rsa]. He said it poses \"no immediate threat\" and did not mention RSA [^decrypt-rsa]. No official body has named the affected algorithm [^claims-reuters].\n\nThe Financial Stability Board's Martin Moloney said regulators are struggling to keep pace with cyber and quantum threats [^claims-reuters].",
+"so": "**So what:** this narrows the field but is unconfirmed. RSA still falls to a future [[quantum-computer|quantum computer]], so migration plans do not change; elliptic-curve uses such as [[p-256|P-256]] deserve early attention."
+},
+{
+"date": "3–7 Dec 2026",
+"cls": "med",
+"label": "Reported",
+"topic": "Regulators",
+"title": "India, Spain and Bulgaria join the push to move faster",
+"text": "India's national cyber agency, CERT-In, issued a \"critical\" advisory on 4 December [^varindia]. It asks organisations to build a cryptographic [[inventory|inventory]], move to TLS 1.3, phase out ECDSA [[p-256|P-256]] keys and switch on [[hybrid|hybrid]] key exchange [^varindia]. India is reportedly weighing bringing forward its 2030 deadline and has alerted payments infrastructure operators [^inc42].\n\nThe Bank of Spain's financial stability report warned that a quantum-related disruption could interrupt payments and \"spread across the financial system\" [^star-spain]. It is coordinating a move to [[pqc|post-quantum cryptography]] with Portugal's central bank; no timeline was given [^star-spain].\n\nBulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms [^novinite].",
+"so": "**So what:** the push is now global, not only US and UK. Banks operating in several markets should expect more supervisors to ask for a plan."
+},
+{
 "date": "6 Dec 2026",
 "cls": "high",
 "label": "Reported",
@@ -636,22 +659,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "so": "**So what:** the target is shrinking faster than machines are growing, which pulls [[q-day|Q-Day]] estimates forward."
 },
 {
-"date": "Jul 2026",
+"date": "Jun–Jul 2026",
 "cls": "low",
 "label": "Confirmed",
-"topic": "Regulators",
-"title": "Swiss and Hong Kong supervisors find banks unready",
-"text": "Switzerland's FINMA published guidance on quantum risk; its survey found only 8% of firms had a specific roadmap and 72% had done nothing [^techtarget] [^cms]. Hong Kong's HKMA scored bank readiness at 2.3 out of 10 [^techtarget].",
-"so": "**So what:** supervisors are measuring readiness, and the sector is behind."
-},
-{
-"date": "Jun 2026",
-"cls": "low",
-"label": "Confirmed",
-"topic": "Government",
-"title": "US executive order sets federal deadlines",
-"text": "Executive Order 14412 requires US federal agencies to move key exchange on high-value systems by 31 December 2030 and digital signatures by 31 December 2031 [^konfirmity] [^keyfactor]. It does not bind private banks [^csis].",
-"so": "**So what:** the de facto benchmark regulators and auditors will point to."
+"topic": "Government and regulators",
+"title": "US sets federal deadlines; Swiss and Hong Kong supervisors find banks unready",
+"text": "Executive Order 14412 requires US federal agencies to move key exchange by 31 December 2030 and signatures by 31 December 2031; it does not bind private banks [^konfirmity] [^csis]. FINMA found only 8% of Swiss firms had a roadmap [^techtarget] [^cms]; the HKMA scored readiness at 2.3 out of 10 [^techtarget].",
+"so": "**So what:** these are the benchmarks supervisors and auditors point to, and the sector is behind."
 }
 ],
 "known": {
@@ -665,6 +679,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 ],
 "no": [
 "**Which algorithm is affected.** Not named by the NSA or the companies [^thn-confirm].",
+"**Whether RSA is affected.** The FT, citing two people, reported the findings did not break RSA-2048 [^decrypt-rsa]; this is not officially confirmed [^claims-reuters].",
 "**Whether it is P-256 and X25519.** That is cryptographer Filippo Valsorda's reading of the NSA's wording, not confirmed [^cyble]. A source told Bruce Schneier \"P-256 was broken\", with no details [^darkreading].",
 "**Whether a quantum computer is needed,** or what an attack would cost [^thn-confirm]. Mozilla's wording points to an advance on ordinary computers [^thn-confirm].",
 "**Whether Chrome's change is linked** to the discovery [^bleeping].",
@@ -750,6 +765,16 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "Hong Kong",
 "HKMA readiness review [^techtarget]",
 "Sector readiness 2.3/10 (Jul 2026)"
+],
+[
+"India",
+"CERT-In \"critical\" advisory, 4 Dec 2026 [^varindia]; government reportedly reviewing its plans [^inc42]",
+"2030 target, reportedly may be brought forward [^inc42]"
+],
+[
+"Spain and Portugal",
+"Bank of Spain financial stability warning; coordinated move with Portugal's central bank [^star-spain]",
+"No timeline published [^star-spain]"
 ]
 ]
 },
@@ -803,6 +828,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "Open",
 "open": true,
 "text": "Whether the NSA formally restricts AI cryptography research, or requires early access to findings [^theblock-nsa]."
+},
+{
+"date": "Open",
+"open": true,
+"text": "India's revised quantum roadmap and any deadline earlier than 2030 [^inc42]."
 },
 {
 "date": "10 Dec 2026",
@@ -920,7 +950,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "short": "The best-known public-key lock, based on how hard it is to split a huge number into its two prime factors.",
 "plain": "Multiplying two big prime numbers is easy; working backwards from the result is extraordinarily hard for ordinary computers. RSA-2048 (keys 2,048 bits long) is the common standard.\n\nA large quantum computer running [[shor|Shor's algorithm]] could do the reverse in days.",
 "bank": "Still everywhere in older systems, HSMs, certificates and partner links. It is not on the NSA's December inventory watch-list, unlike several curve-based methods [^cyble].",
-"deep": "Resource estimates for breaking RSA-2048 have collapsed: about 20 million qubits in 2019; under 1 million in 2025 [^gidney]; about 72,000 in Iceberg Quantum's October 2026 design [^pinnacle]; and 22,593 'cat' qubits in Alice & Bob's October 2026 estimate [^alicebob]. These assume error rates and machine sizes not yet built.\n\nNSA guidance accepts RSA-3072 as an interim baseline where post-quantum is not ready [^konfirmity]. NIST plans to deprecate RSA and elliptic-curve algorithms after 2030 [^cyble].",
+"deep": "Resource estimates for breaking RSA-2048 have collapsed: about 20 million qubits in 2019; under 1 million in 2025 [^gidney]; about 72,000 in Iceberg Quantum's October 2026 design [^pinnacle]; and 22,593 'cat' qubits in Alice & Bob's October 2026 estimate [^alicebob]. These assume error rates and machine sizes not yet built.\n\nNSA guidance accepts RSA-3072 as an interim baseline where post-quantum is not ready [^konfirmity]. NIST plans to deprecate RSA and elliptic-curve algorithms after 2030 [^cyble].\n\nIn December 2026 the FT, citing two people, reported that the AI labs' findings did not break RSA-2048 [^decrypt-rsa]; this has not been officially confirmed [^claims-reuters].",
 "related": [
 "ecc",
 "shor",
@@ -948,7 +978,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "short": "The most common elliptic-curve lock on the web, and the main suspect after December's warnings.",
 "plain": "P-256 is a specific elliptic curve standardised by NIST. Many certificate issuers sign certificates with P-256 keys.\n\nGoogle will make Chrome stop trusting certificate issuers that use P-256 keys from 15 March 2027 [^google-chrome]. Google has not said this is linked to the AI discovery [^bleeping].",
 "bank": "Every public domain, login page and subdomain must be checked, including ones a CDN or hosting provider manages. Unfixed sites get a full-page browser warning.",
-"deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag].",
+"deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].",
 "related": [
 "certificates",
 "ecc",
@@ -1080,7 +1110,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "short": "AI systems finding new flaws in encryption maths: the accelerant of 2026.",
 "plain": "In July 2026 an Anthropic model broke a test version of HAWK, a candidate signature scheme, and sped up an attack on a weakened AES [^thn-confirm]. In December the US government said AI labs had disclosed discoveries affecting cryptography in use [^konfirmity]; OpenAI and Anthropic then confirmed they each found weaknesses while testing unreleased models [^thn-confirm].\n\nThe labs say the weaknesses \"have always existed\" in the maths; they are withholding methods and adding safeguards so their models cannot help build attacks [^thn-confirm].",
 "bank": "The threat may arrive without a quantum computer, and attackers will use AI too. Expect further findings; this is why timelines are compressing.",
-"deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa].",
+"deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa].",
 "related": [
 "cirg",
 "lattices",
@@ -1945,6 +1975,62 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 "date": "7 Dec 2026",
 "url": "https://cointelegraph.com/news/bn254-explained-what-ethereums-warning-means-for-crypto",
 "tag": "Secondary"
+},
+{
+"id": "claims-reuters",
+"pub": "Claims Journal (Reuters)",
+"title": "NSA and Big Tech sound alarm over AI threat to encryption",
+"date": "7 Dec 2026",
+"url": "https://www.claimsjournal.com/news/national/2026/12/07/341672.htm",
+"tag": "Secondary"
+},
+{
+"id": "decrypt-rsa",
+"pub": "Decrypt (citing the FT)",
+"title": "Your coins are fine: OpenAI and Anthropic haven't broken RSA encryption",
+"date": "3 Dec 2026",
+"url": "https://decrypt.co/384540/your-coins-are-fine-openai-and-anthropic-havent-broken-rsa-encryption",
+"tag": "Secondary"
+},
+{
+"id": "varindia",
+"pub": "VARINDIA",
+"title": "CERT-In sounds critical alert on quantum-safe encryption",
+"date": "7 Dec 2026",
+"url": "https://www.varindia.com/news/cert-in-sounds-critical-alert-on-quantum-safe-encryption",
+"tag": "Secondary"
+},
+{
+"id": "inc42",
+"pub": "Inc42",
+"title": "Govt puts Aadhaar, NPCI on cybersecurity alert, pushes for PQC adoption",
+"date": "4 Dec 2026",
+"url": "https://inc42.com/buzz/govt-puts-aadhaar-npci-on-cybersecurity-alert-pushes-for-pqc-adoption/",
+"tag": "Secondary"
+},
+{
+"id": "star-spain",
+"pub": "The Star (Reuters)",
+"title": "Spain, Portugal eye quantum-proof encryption to protect payments",
+"date": "3 Dec 2026",
+"url": "https://www.thestar.com.my/tech/tech-news/2026/12/03/spain-portugal-eye-quantum-proof-encryption-to-protect-payments",
+"tag": "Secondary"
+},
+{
+"id": "novinite",
+"pub": "Novinite",
+"title": "Bulgaria: state institutions begin adopting cryptography designed to resist quantum attacks",
+"date": "7 Dec 2026",
+"url": "https://www.novinite.com/articles/241948/Bulgaria:+State+Institutions+Begin+Adopting+Cryptography+Designed+to+Resist+Quantum+Attacks",
+"tag": "Secondary"
+},
+{
+"id": "coindesk-nsa",
+"pub": "CoinDesk",
+"title": "Google, OpenAI and Anthropic reportedly froze AI encryption research at the NSA's request",
+"date": "7 Dec 2026",
+"url": "https://www.coindesk.com/tech/2026/12/07/google-openai-and-anthropic-reportedly-froze-ai-encryption-research-at-the-nsa-s-request",
+"tag": "Secondary"
 }
 ],
 "teams": {
@@ -2608,32 +2694,47 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 },
 "whatsnew": {
 "since": {
-"from": "2026-12-06T17:52:00Z",
+"from": "2026-12-07T07:34:00Z",
 "items": [
 {
 "tag": "Reported",
-"text": "The NSA is reportedly weighing curbs on AI-powered code-breaking research, including security clearances for AI lab staff and a first look at major findings [^theblock-nsa] [^unite-nsa]. Reuters, citing two unnamed sources, could not say whether these will become formal rules [^theblock-nsa]."
+"text": "The Financial Times, citing two people, reported that the AI labs' findings did not break [[rsa|RSA-2048]] [^decrypt-rsa]. Reuters repeated this on 7 December; no official body has named the affected algorithm [^claims-reuters]."
 },
 {
 "tag": "Reported",
-"text": "Google, OpenAI and Anthropic have reportedly paused AI cryptography research at the NSA's request; Anthropic's work has been on hold since October and Google's since November [^theblock-nsa]."
-},
-{
-"tag": "Analysis",
-"text": "If adopted, these curbs could slow public disclosure of which algorithm is affected. OpenAI and Anthropic say slowing legitimate research will not stop adversaries from making similar discoveries [^theblock-nsa]."
-},
-{
-"tag": "Confirmed",
-"text": "A US House Homeland Security subcommittee will hold a hearing on frontier AI and encryption risks on 10 December [^house-hearing]."
+"text": "The UK NCSC's technical chief, Ollie Whitehouse, told the FT the discovery is \"valid\" and involves \"other algorithms currently in use\", with \"no immediate threat\" [^decrypt-rsa]."
 },
 {
 "tag": "Reported",
-"text": "The Ethereum Foundation said a niche elliptic curve used in some blockchain privacy tools, BN254, should be treated as insecure [^ct-bn254]. No link to the AI labs' findings has been shown, and no method was named [^ct-bn254]."
+"text": "India's national cyber agency, CERT-In, issued a \"critical\" advisory on 4 December. It urges inventories, hybrid key exchange and phasing out [[p-256|P-256]] keys [^varindia]. India is reportedly weighing an earlier deadline than 2030 [^inc42]."
+},
+{
+"tag": "Reported",
+"text": "The Bank of Spain warned that a quantum-related disruption could interrupt payments; it is coordinating a move to [[pqc|post-quantum cryptography]] with Portugal's central bank [^star-spain]."
+},
+{
+"tag": "Reported",
+"text": "The Financial Stability Board's Martin Moloney said regulators are struggling to keep pace with cyber and quantum threats [^claims-reuters]."
 }
 ]
 },
 "day": {
 "items": [
+{
+"when": "7 Dec, 06:00 UTC",
+"tag": "Reported",
+"text": "Reuters recap: the FT reported the AI findings did not break [[rsa|RSA-2048]]; no algorithm has been officially named [^claims-reuters] [^decrypt-rsa]. The FSB's Martin Moloney said regulators are struggling to keep pace [^claims-reuters]."
+},
+{
+"when": "7 Dec",
+"tag": "Reported",
+"text": "Bulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms; its national CERT published recommendations [^novinite]."
+},
+{
+"when": "7 Dec",
+"tag": "Reported",
+"text": "CoinDesk adds timing to the research pauses: Anthropic since October, Google since November, and OpenAI first reported on 30 November [^coindesk-nsa]. None of the three commented [^coindesk-nsa]."
+},
 {
 "when": "6 Dec, evening UTC",
 "tag": "Reported",
@@ -2642,22 +2743,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
 {
 "when": "6 Dec",
 "tag": "Reported",
-"text": "Google, OpenAI and Anthropic have paused AI cryptography research at the NSA's request, according to the same report [^theblock-nsa]. Critics say foreign labs remain free to pursue the work [^unite-nsa]."
-},
-{
-"when": "6 Dec",
-"tag": "Reported",
 "text": "The Ethereum Foundation said the BN254 curve should now be treated as insecure; it says ordinary Ethereum wallets are not affected [^ct-bn254]. BN254 is not one of the mainstream web or payment curves."
-},
-{
-"when": "6 Dec",
-"tag": "Unverified",
-"text": "Speculation still centres on [[p-256|P-256]] after Bruce Schneier relayed a source saying it was 'broken'; he cautions that may mean weaker than expected, not practical to attack [^breachnews]."
-},
-{
-"when": "7 Dec",
-"tag": "Confirmed",
-"text": "Still no algorithm named, and no new regulator statement overnight. The next fixed date is the US House hearing on 10 December [^house-hearing]."
 }
 ]
 }
