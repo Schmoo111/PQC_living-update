@@ -117,6 +117,14 @@ header .stamp b{color:var(--on-brand)}
 <p class="howto">Underlined terms open an explainer: a one-line answer, a plain-English version, then a deep dive. Numbers in brackets open the source.</p>
 
 <style>
+.listen{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:10px 14px;margin:0 0 14px;box-shadow:var(--shadow)}
+.listen .lt{font:600 13px var(--body);text-transform:uppercase;letter-spacing:.05em;color:var(--muted)}
+.listen .vs{display:flex;gap:6px}
+.listen .vs button{font:600 14px var(--body);border:1px solid var(--line);background:transparent;color:inherit;border-radius:999px;padding:6px 14px;cursor:pointer;min-height:36px}
+.listen .vs button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.listen .vs button small{font-weight:400;opacity:.8;margin-left:4px}
+.listen audio{flex:1 1 260px;min-width:0;height:40px}
+.listen .rec{flex-basis:100%;font-size:12.5px;color:var(--muted)}
 .latest{background:var(--surface);border:1px solid var(--line);border-top:3px solid var(--warm);border-radius:14px;padding:16px 18px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:12px}
 .log{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:12px}
 .log li{display:grid;grid-template-columns:max-content minmax(0,1fr);gap:2px 14px}
@@ -140,6 +148,7 @@ header .stamp b{color:var(--on-brand)}
 </style>
 <section id="latest">
   <h2>What's new</h2>
+  <div class="listen" id="listen" hidden></div>
   <div class="wn" id="wn"></div>
 </section>
 
@@ -402,7 +411,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-07T10:35:00Z",
+  "updated": "2026-12-07T10:41:00Z",
   "update": 8,
   "level": "Accelerate",
   "levelNote": "No live break",
@@ -3298,6 +3307,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "text": "The Ethereum Foundation said the BN254 curve should now be treated as insecure; it says ordinary Ethereum wallets are not affected [^ct-bn254]. BN254 is not one of the mainstream web or payment curves."
     }
    ]
+  },
+  "audio": {
+   "recorded": "2026-12-07T10:41:00Z",
+   "update": 8,
+   "v": "8a",
+   "voices": [
+    "emma",
+    "boss"
+   ]
   }
  },
  "standards": {
@@ -3382,6 +3400,18 @@ $('status').innerHTML=`<div class="lvl"><small>Status</small>${esc(M.level)}</di
  const since=W.since||{},day=W.day||{};
  $('wn').innerHTML=`<div class="latest"><h3><span>Since the last update${isNew?'<span class="new">New for you</span>':''}</span><small>${since.from?'since '+fmt(since.from):''}</small></h3>${items(since.items,false)}</div><div class="latest"><h3><span>Last 24 hours</span><small>to ${fmt(M.updated)}</small></h3>${items(day.items,true)}</div>`;
  try{localStorage.setItem('pqc-seen-update',String(M.update))}catch(e){}}
+
+/* listen: Emma and Tony read out What's new */
+{const A=(D.whatsnew||{}).audio;
+ if(A&&A.voices&&A.voices.length){const NM={emma:['Emma','calm read'],boss:['Tony','the boss']};
+  const L=$('listen');let cur='emma';try{const v=localStorage.getItem('pqc-voice');if(A.voices.includes(v))cur=v}catch(e){}
+  if(!A.voices.includes(cur))cur=A.voices[0];
+  const src=v=>'audio/whatsnew'+(v==='emma'?'':'-'+v)+'.mp3?v='+encodeURIComponent(A.v||'');
+  L.innerHTML=`<span class="lt">Listen</span><div class="vs" role="group" aria-label="Choose a voice">${A.voices.filter(v=>NM[v]).map(v=>`<button type="button" data-voice="${v}" aria-pressed="${v===cur}">${NM[v][0]}<small>${NM[v][1]}</small></button>`).join('')}</div><audio controls preload="none" src="${src(cur)}"></audio><span class="rec">Read-out of What's new, recorded ${fmtDate(A.recorded)}${A.update&&+A.update!==+M.update?' (covers update '+esc(A.update)+')':''}.</span>`;
+  L.hidden=false;const au=L.querySelector('audio');
+  L.querySelector('.vs').addEventListener('click',e=>{const b=e.target.closest('[data-voice]');if(!b)return;const play=!au.paused;cur=b.dataset.voice;
+    try{localStorage.setItem('pqc-voice',cur)}catch(x){}
+    L.querySelectorAll('[data-voice]').forEach(x=>x.setAttribute('aria-pressed',x.dataset.voice===cur));au.src=src(cur);if(play)au.play().catch(()=>{})});}}
 
 /* bottom line */
 $('bl').innerHTML=D.bottomLine.map(b=>`<li>${inl(b)}</li>`).join('');
