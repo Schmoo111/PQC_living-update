@@ -476,15 +476,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-08T15:34:44Z",
-  "lastMaterial": "2026-12-08T13:34:40Z",
-  "update": 13,
+  "updated": "2026-12-08T17:44:01Z",
+  "lastMaterial": "2026-12-08T17:44:01Z",
+  "update": 14,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-08",
+   "title": "Microsoft asks for limits on code-breaking AI; EBA survey shows few EU banks are ready",
+   "body": "New top event card on Microsoft's 8 December AI safety paper and the EBA's autumn survey of EU banks' post-quantum readiness; folded the 2 and 3 December US agency and Big Tech cards into one. Updated What's new, bottom line, known/unknown, the EU and South Korea rows of the deadlines table, a bank point, the watchlist, the Microsoft clock milestone, the peers table, the risk team's links, the AI-found weaknesses and crypto-assets explainers. New explainer on the EBA."
+  },
   {
    "date": "2026-12-08",
    "title": "Clickable timeline",
@@ -579,7 +584,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "bottomLine": [
   "**No one can break bank encryption today.** No [[quantum-computer|quantum computer]] big enough exists, and officials say the newly found weaknesses are not an immediate, widespread threat [^konfirmity].",
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
-  "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography [^theblock-ecc]. See [[ai-cryptanalysis|AI-found weaknesses]].",
+  "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography [^theblock-ecc]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
   "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. Germany's supervisor has now set dated milestones for banks [^bafin-am], and Hong Kong wants banks ready by 2030 [^reuters-hkma]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
  ],
@@ -876,6 +881,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
        [
         "30 Jun 2026",
         "Microsoft says its goal is to move its products and services to post-quantum cryptography by 2029 [^ms-2029]."
+       ],
+       [
+        "8 Dec 2026",
+        "Microsoft's president warns AI could bring the encryption-breaking date forward and asks Congress for AI safety laws in the first half of 2027 [^ms-aisafety]."
        ]
       ],
       "text": "In June 2026 Microsoft set 2029 as the goal for its products and services, as it said the risk timeline had shifted [^ms-2029]. Its earlier roadmap aimed to complete by 2033 [^ms-2025]. For a bank running Microsoft software, these dates set the pace for much of the estate. Microsoft is named here as an example, not an endorsement.",
@@ -910,6 +919,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "8 Dec 2026",
+   "cls": "high",
+   "label": "Confirmed",
+   "topic": "Policy and readiness",
+   "title": "Microsoft asks for legal limits on AI built to break encryption; EU survey shows few banks are ready",
+   "text": "Microsoft's president, Brad Smith, published a blog post and white paper on 8 December calling for US AI safety laws [^ms-aisafety]. He wrote that quantum computers might break current encryption by the end of this decade, and that AI advances could bring that date forward [^ms-aisafety]. He called for clear limits on private use of AI applications \"designed to break encryption\" [^ms-aisafety].\n\nHe asked Congress to legislate in the first half of 2027 [^ms-aisafety]. Other proposals include government testing of the most powerful models before release, and know-your-customer checks by cloud providers [^tnw-ms] [^coindesk-ms]. These are a company's proposals, not law.\n\nThe same day, attention returned to the [[eba|European Banking Authority]]'s autumn risk report [^coindesk-eba]. Its survey found 8% of EU banks have an operational post-quantum roadmap, 9% an approved one and 33% a draft; 45% are at the concept stage [^eba-rar]. Two-thirds aim to migrate high-risk uses by 2030 [^eba-rar]. 73% have no documented knowledge of their suppliers' post-quantum plans, and only 34% keep a comprehensive, regularly maintained cryptographic [[inventory|inventory]] [^eba-rar].",
+   "so": "**So what:** a major supplier now expects the encryption timeline to shorten, while most EU banks are still planning. Supplier visibility is the weakest point: ask critical vendors for dated plans now."
+  },
   {
    "date": "1–8 Dec 2026",
    "cls": "med",
@@ -992,13 +1010,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "so": "**So what:** the threat may not depend on quantum hardware, which removes the comfort of a 2030s date. Expect more disclosures."
   },
   {
-   "date": "3 Dec 2026",
-   "cls": "high",
+   "date": "2–3 Dec 2026",
+   "cls": "crit",
    "label": "Confirmed",
-   "topic": "Industry",
-   "title": "Cloudflare, Let's Encrypt and Mozilla move",
-   "text": "Cloudflare, which carries a large share of web traffic, pulled its full post-quantum target from 2029 to 2027 [^thn-confirm]. Let's Encrypt, the largest free certificate issuer, plans quantum-resistant certificates from early February 2027 [^thn-confirm]. Mozilla, maker of Firefox, said it understands there has been a substantial advance against at least one widely used public-key system, without being told what it is [^thn-confirm]. Bitcoin fell as much as 14% on 3 December [^cyble].",
-   "so": "**So what:** suppliers are moving faster than regulators. Ask yours for dates."
+   "topic": "Government and industry",
+   "title": "US security agencies say: immediately accelerate; Big Tech brings its dates forward",
+   "text": "The NSA, CISA and the White House cyber office said AI labs disclosed discoveries that affect \"some cryptography currently in use\" but are not an immediate, widespread threat [^konfirmity]. The NSA told national-security system operators to immediately accelerate their move to post-quantum cryptography [^cyble]. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed moving to NIST standards as soon as possible [^ibt].\n\nCloudflare, which carries a large share of web traffic, pulled its full post-quantum target from 2029 to 2027 [^thn-confirm]. Let's Encrypt, the largest free certificate issuer, plans quantum-resistant certificates from early February 2027 [^thn-confirm]. Mozilla, maker of Firefox, said it understands there has been a substantial advance against at least one widely used public-key system, without being told what it is [^thn-confirm]. Bitcoin fell as much as 14% on 3 December [^cyble].",
+   "so": "**So what:** the first official signal that today's locks may be weaker than assumed, separate from quantum computing. Suppliers are moving faster than regulators; ask yours for dates."
   },
   {
    "date": "2 Dec 2026",
@@ -1008,15 +1026,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "title": "Bank of England tells bank chiefs to move to post-quantum cryptography as soon as possible",
    "text": "At the first meeting of its new Systemic Resilience Council, which focuses on AI-enabled cyber threats, the Bank of England reportedly told chief executives of banks and market infrastructure firms to move to [[pqc|post-quantum cryptography]] as soon as possible [^pymnts-boe]. This comes from Reuters, citing unnamed sources; no deadline was reported [^pymnts-boe].\n\nThe same day, Prudential Regulation Authority chief Katharine Braddick told Parliament's Treasury Committee she was \"very concerned\" about cryptography weaknesses [^insjournal]. She said supervisors had thought decryption was a quantum computing risk [^insjournal].\n\nThe Bank's November Financial Stability Report (confirmed) said firms should prepare by \"identifying where cryptography is used\", and pointed to the NCSC dates [^boe-fsr].\n\nOn 19 November the PRA, FCA and Bank of England jointly published \"effective practices\" for managing quantum risk [^boe-effective]. They cover a board-approved multi-year plan, a [[inventory|cryptographic inventory]], supplier readiness checks, phased migration and testing [^boe-effective]. They are not formal rules and set no deadlines [^boe-effective].",
    "so": "**So what:** the UK central bank has moved from long-term planning to \"as soon as possible\". Expect supervisors to ask UK-regulated firms for their plan."
-  },
-  {
-   "date": "2 Dec 2026",
-   "cls": "crit",
-   "label": "Confirmed",
-   "topic": "Government",
-   "title": "US security agencies say: immediately accelerate",
-   "text": "The NSA, CISA and the White House cyber office said AI labs disclosed discoveries that affect \"some cryptography currently in use\" but are not an immediate, widespread threat [^konfirmity]. The NSA told national-security system operators to immediately accelerate their move to post-quantum cryptography [^cyble]. Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI and Oracle jointly backed moving to NIST standards as soon as possible [^ibt].",
-   "so": "**So what:** the first official signal that today's locks may be weaker than assumed, separate from quantum computing."
   },
   {
    "date": "30 Nov 2026",
@@ -1047,7 +1056,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome]; Microsoft Edge follows on the same date and Windows drops P-256 roots on 23 February 2027 [^ctlogs] [^securityweek-ms].",
    "Anthropic's lattice result is theoretical and far from practical, per CIRG [^techzine].",
    "Germany's BaFin has set dated expectations for supervised firms, starting with a board-approved roadmap by 30 June 2027 [^bafin-am].",
-   "Hong Kong's HKMA expects banks to be fully post-quantum ready by 2030 [^reuters-hkma]; the US FDIC is consulting on how to examine banks' migration plans [^fdic-rfi]."
+   "Hong Kong's HKMA expects banks to be fully post-quantum ready by 2030 [^reuters-hkma]; the US FDIC is consulting on how to examine banks' migration plans [^fdic-rfi].",
+   "Microsoft says AI could bring forward the date when today's encryption can be broken, and wants US limits on AI built to break encryption [^ms-aisafety].",
+   "Only 8% of EU banks surveyed by the EBA have an operational post-quantum roadmap [^eba-rar]."
   ],
   "no": [
    "**Which algorithm is affected.** Not named by the NSA or the companies [^thn-confirm]. The New York Times reports it is elliptic-curve cryptography, citing unnamed people [^theblock-ecc].",
@@ -1093,7 +1104,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   ],
   "points": [
-   "**The industry is behind.** Only 8% of 85 EU banks surveyed by the EBA had a working migration plan [^pymnts].",
+   "**The industry is behind.** In a European Banking Authority survey, only 8% of EU banks had an operational migration roadmap, and 73% had no documented view of their suppliers' plans [^eba-rar].",
    "**Cost is material.** Boston Consulting Group estimates about $12 billion industry-wide for an orderly switch, up to $25 billion if rushed [^pymnts].",
    "**The risk owner is shifting.** The head of the Bank of England's Prudential Regulation Authority said the risk may now arise from frontier AI rather than quantum computing [^pymnts], and told MPs she was \"very concerned\" [^insjournal].",
    "**Suppliers set the pace.** Large banks now ask post-quantum questions in vendor risk reviews [^pqfs]; FINMA expects firms to talk to providers about roadmaps [^deloitte].",
@@ -1125,7 +1136,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "European Union",
-    "EU coordinated roadmap [^a-team]; ECB reportedly writing to largest eurozone banks to speed up [^pymnts]; Italy finishing its national strategy, timeline may speed up (reported) [^reuters-italy]",
+    "EU coordinated roadmap [^a-team]; ECB reportedly writing to largest eurozone banks to speed up [^pymnts]; Italy finishing its national strategy, timeline may speed up (reported) [^reuters-italy]; [[eba|EBA]] survey (Nov 2026): 8% of EU banks have an operational roadmap, two-thirds aim to migrate high-risk uses by 2030 [^eba-rar]",
     "Start by end-2026; high-risk 2030; medium-risk 2035 [^a-team]"
    ],
    [
@@ -1175,8 +1186,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "South Korea",
-    "The National Intelligence Service has reportedly brought forward its target for critical systems (unverified) [^kr-eweek]",
-    "Critical systems by 2031, from 2035 (reported) [^kr-eweek]"
+    "The National Intelligence Service has reportedly brought forward its target for critical systems (unverified) [^kr-eweek]. Government funding pilot projects in five sectors including finance; some banks and payment firms already using or testing post-quantum cryptography (reported) [^joongang-kr]",
+    "Critical systems by 2031, from 2035 (reported) [^kr-eweek] [^joongang-kr]"
    ],
    [
     "United Arab Emirates",
@@ -1289,7 +1300,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "H1 2027",
-   "text": "OpenAI and Anthropic complete their own post-quantum moves, critical systems first [^thn-confirm]."
+   "text": "OpenAI and Anthropic complete their own post-quantum moves, critical systems first [^thn-confirm]. Microsoft's proposed deadline for US AI safety legislation, including limits on encryption-breaking AI (a proposal, not law) [^ms-aisafety]."
   },
   {
    "date": "Mid-2027",
@@ -1672,7 +1683,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "AI systems finding new flaws in encryption maths: the accelerant of 2026.",
    "plain": "In July 2026 an Anthropic model broke a test version of HAWK, a candidate signature scheme, and sped up an attack on a weakened AES [^thn-confirm]. In December the US government said AI labs had disclosed discoveries affecting cryptography in use [^konfirmity]; OpenAI and Anthropic then confirmed they each found weaknesses while testing unreleased models [^thn-confirm].\n\nThe labs say the weaknesses \"have always existed\" in the maths; they are withholding methods and adding safeguards so their models cannot help build attacks [^thn-confirm].",
    "bank": "The threat may arrive without a quantum computer, and attackers will use AI too. Expect further findings; this is why timelines are compressing.",
-   "deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc].",
+   "deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety].",
    "related": [
     "cirg",
     "lattices",
@@ -2328,7 +2339,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "Blockchains rely on elliptic-curve signatures, which a quantum computer could forge.",
    "plain": "Bitcoin and Ethereum sign transactions with an elliptic curve called secp256k1, which Shor's algorithm would break [^visa-stablecoin]. Changing it is hard because the cryptography is built into the network's core design and needs everyone to agree [^iosco].\n\nBitcoin developers have proposed a first step, BIP-360, but it adds no post-quantum signatures yet [^bip360-list]. Coins stay exposed until their owners move them [^ct-bip360].",
    "bank": "Banks that hold digital assets for clients, or run tokenised deposits or stablecoin platforms, should check whether their key vaults and custody providers can switch to post-quantum signatures [^anchorage]. One report says some key-splitting custody designs may not support them yet (unverified) [^coingape].",
-   "deep": "The Ethereum Foundation said on 6 December 2026 that the [[bn254|BN254]] curve should be treated as insecure even against ordinary computers; ordinary wallets are not affected [^ef-bn254]. Visa notes that stablecoin issuers' few, well-known addresses are concentrated targets [^visa-stablecoin]. On 7 December 2026 the Bitcoin Security Consortium, whose members include BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said it will help fund, review and test developers' post-quantum proposals [^btcmag-bsc]. The developers target drafts by the end of January 2027; past Bitcoin upgrades took about two years to activate [^btcmag-bsc].",
+   "deep": "The Ethereum Foundation said on 6 December 2026 that the [[bn254|BN254]] curve should be treated as insecure even against ordinary computers; ordinary wallets are not affected [^ef-bn254]. Visa notes that stablecoin issuers' few, well-known addresses are concentrated targets [^visa-stablecoin]. On 7 December 2026 the Bitcoin Security Consortium, whose members include BlackRock, Coinbase, Fidelity Digital Assets and Strategy, said it will help fund, review and test developers' post-quantum proposals [^btcmag-bsc]. The developers target drafts by the end of January 2027; past Bitcoin upgrades took about two years to activate [^btcmag-bsc]. On 7 December Bitcoin developers published a design for a new output type that skips Bitcoin's current curve, uses a hash-based signature scheme called SHRINCS, and offers an optional P-521 path that a 'tripwire' rule could disable if that curve is broken [^theblock-btc].",
    "related": [
     "ecc",
     "shor",
@@ -2463,6 +2474,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "FDIC",
     "Federal Deposit Insurance Corporation"
+   ]
+  },
+  "eba": {
+   "group": "events",
+   "title": "EBA (European Banking Authority)",
+   "short": "The EU agency that sets common banking rules and checks risks across EU banks.",
+   "plain": "The EBA writes technical rules for EU banks and runs regular risk surveys. Its autumn 2026 risk report included a survey of banks' readiness for [[pqc|post-quantum cryptography]] [^eba-rar].",
+   "bank": "Its survey shows most EU banks are still planning: 8% have an operational roadmap and 45% are at the concept stage [^eba-rar]. Expect supervisors to use these figures as a benchmark.",
+   "deep": "The survey (Box 2 of the Autumn 2026 Risk Assessment Report) found 8% of EU and EEA banks with an operational roadmap, 9% approved, 33% draft and 45% conceptual [^eba-rar]. 66% aim to migrate high-risk use cases by 2030 [^eba-rar]. 73% have no documented knowledge of vendors' post-quantum roadmaps, 22% incomplete knowledge and 5% good visibility [^eba-rar]. 34% have a comprehensive, regularly maintained cryptographic inventory, 35% a basic one and 26% a partial, ad hoc one [^eba-rar]. A news report says 85 banks responded and the survey ran in August and September 2026 [^coindesk-eba].",
+   "related": [
+    "inventory",
+    "dora",
+    "bafin",
+    "pqc"
+   ],
+   "aliases": [
+    "EBA",
+    "European Banking Authority"
    ]
   }
  },
@@ -3914,6 +3943,62 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "20 Aug 2025",
    "url": "https://www.microsoft.com/security/blog/2025/08/20/quantum-safe-security-progress-towards-next-generation-cryptography/",
    "tag": "Primary"
+  },
+  {
+   "id": "ms-aisafety",
+   "pub": "Microsoft (Brad Smith)",
+   "title": "AI safety can't wait",
+   "date": "8 Dec 2026",
+   "url": "https://blogs.microsoft.com/blog/2026/12/08/ai-safety-cant-wait/",
+   "tag": "Primary"
+  },
+  {
+   "id": "coindesk-ms",
+   "pub": "CoinDesk",
+   "title": "Microsoft warns AI could crack encryption ahead of quantum computers, seeks new laws",
+   "date": "8 Dec 2026",
+   "url": "https://www.coindesk.com/markets/2026/12/08/microsoft-warns-ai-could-crack-encryption-ahead-of-quantum-computers-seeks-new-laws",
+   "tag": "Secondary"
+  },
+  {
+   "id": "tnw-ms",
+   "pub": "TNW",
+   "title": "Microsoft asks Congress for power to halt dangerous AI model releases",
+   "date": "8 Dec 2026",
+   "url": "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith",
+   "tag": "Secondary"
+  },
+  {
+   "id": "eba-rar",
+   "pub": "European Banking Authority",
+   "title": "Risk Assessment Report, Autumn 2026 (Box 2: quantum computing)",
+   "date": "Nov 2026",
+   "url": "https://eba.europa.eu/sites/default/files/2026-11/828f300c-6a34-45c0-bbad-82ea626bf8fa/Risk%20Assessment%20Report%20-%20Autumn%202026_0.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "coindesk-eba",
+   "pub": "CoinDesk",
+   "title": "Bitcoin's quantum upgrade takes shape as banks lag on migration",
+   "date": "8 Dec 2026",
+   "url": "https://www.coindesk.com/markets/2026/12/08/while-bitcoin-races-to-address-quantum-risk-only-8-of-european-banks-have-a-plan-in-motion",
+   "tag": "Secondary"
+  },
+  {
+   "id": "joongang-kr",
+   "pub": "Korea JoongAng Daily",
+   "title": "AI and quantum computing raise encryption risks for banks",
+   "date": "8 Dec 2026",
+   "url": "https://www.koreajoongangdaily.com/business/is-your-bank-account-next-ai-raises-codecracking-fears/13011568",
+   "tag": "Secondary"
+  },
+  {
+   "id": "theblock-btc",
+   "pub": "The Block",
+   "title": "Bitcoin developers detail post-quantum upgrade as industry giants pledge support for security efforts",
+   "date": "8 Dec 2026",
+   "url": "https://theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -3997,6 +4082,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://public-inspection.federalregister.gov/2026-24372.pdf",
       "Official",
       "Question 15 asks how examiners should assess post-quantum migration."
+     ],
+     [
+      "EBA Risk Assessment Report, Autumn 2026 (quantum box)",
+      "https://eba.europa.eu/sites/default/files/2026-11/828f300c-6a34-45c0-bbad-82ea626bf8fa/Risk%20Assessment%20Report%20-%20Autumn%202026_0.pdf",
+      "Official",
+      "EU banks' post-quantum readiness, inventory and supplier-visibility figures (pp. 40–42)."
      ],
      [
       "PRA, FCA and Bank of England: effective practices on quantum risk",
@@ -4207,6 +4298,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "name": "Procurement and third-party risk",
     "who": "Makes suppliers part of the plan, not a blocker.",
     "steps": [
+     "Close the visibility gap: 73% of EU banks have no documented knowledge of suppliers' post-quantum plans [^eba-rar].",
      "Add PQC questions to vendor due diligence and renewals.",
      "Require dated roadmaps for ML-KEM, ML-DSA and hybrid support.",
      "Write migration commitments into contracts with critical suppliers; BaFin expects this by end-2028 [^bafin-am].",
@@ -4705,24 +4797,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-08T07:36:26Z",
+   "from": "2026-12-08T13:34:40Z",
    "items": [
     {
-     "tag": "Official",
-     "text": "Hong Kong's banking regulator, the [[hkma|HKMA]], told Reuters it expects to support banks to be fully ready for post-quantum cryptography by 2030 [^reuters-hkma]. It asked banks to assess exposure, build a cryptographic inventory and draft a roadmap [^reuters-hkma]."
+     "tag": "Confirmed",
+     "text": "Microsoft's president, Brad Smith, warned that AI could bring forward the date when today's encryption can be broken, which many expected around the end of this decade [^ms-aisafety]. He asked the US Congress to pass AI safety laws in the first half of 2027, including limits on AI built to break encryption [^ms-aisafety] [^coindesk-ms]."
     },
     {
      "tag": "Official",
-     "text": "The HKMA also said banks' current encryption \"remain[s] secure and effective\" for now [^reuters-hkma]. Its free toolkit, built with a Hong Kong university, offers templates for inventory, suppliers and timelines [^hkma-toolkit]."
+     "text": "A survey by the [[eba|European Banking Authority]] found only 8% of EU banks have an operational post-quantum roadmap; 45% are still at the concept stage [^eba-rar]. 73% have no documented knowledge of their suppliers' plans, and only 34% keep a full, regularly updated cryptographic inventory [^eba-rar]."
     },
     {
-     "tag": "Official",
-     "text": "The US [[fdic|FDIC]] is asking whether its bank IT exams can properly assess post-quantum migration plans [^fdic-rfi]. It is a consultation, not a rule; comments close around mid-January 2027 [^fedscoop-fdic]."
+     "tag": "Reported",
+     "text": "Bitcoin developers published a design that would drop Bitcoin's current curve and use [[hash-sigs|hash-based signatures]], with an optional elliptic-curve path that can be switched off if broken [^theblock-btc]. It is a proposal, not an agreed change."
+    },
+    {
+     "tag": "Reported",
+     "text": "In South Korea, some banks and payment firms have started using or testing post-quantum cryptography, and large banks are sharply raising 2027 security budgets, a Korean newspaper reports [^joongang-kr]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "8 Dec",
+     "tag": "Confirmed",
+     "text": "Microsoft asks the US Congress for AI safety laws by mid-2027, including limits on AI designed to break encryption [^ms-aisafety]."
+    },
+    {
+     "when": "8 Dec",
+     "tag": "Official",
+     "text": "EBA survey figures resurface: 8% of EU banks have an operational post-quantum roadmap; 73% lack documented knowledge of suppliers' plans [^eba-rar] [^coindesk-eba]."
+    },
     {
      "when": "8 Dec",
      "tag": "Official",
@@ -4736,14 +4842,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     {
      "when": "7–8 Dec",
      "tag": "Reported",
+     "text": "Bitcoin developers detail a post-quantum upgrade design that skips Bitcoin's current curve [^theblock-btc]."
+    },
+    {
+     "when": "7–8 Dec",
+     "tag": "Reported",
      "text": "New York Times: the weakness Anthropic and OpenAI found is in elliptic-curve cryptography; some sources say it needs no quantum computer [^theblock-ecc] [^gizmodo-ecc]. Not officially confirmed."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-08T13:37:15Z",
-   "update": 13,
-   "v": "13-1337",
+   "recorded": "2026-12-08T17:47:45Z",
+   "update": 14,
+   "v": "14-1747",
    "voices": [
     "emma",
     "boss"
@@ -4967,6 +5078,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "Bitcoin Security Consortium (members include BlackRock, Coinbase, Fidelity Digital Assets)",
     "Backs Bitcoin developers' plan for draft post-quantum signature proposals by end of January 2027; will help fund, review and test them, without backing a specific design [^btcmag-bsc].",
     "Dec 2026"
+   ],
+   [
+    "South Korean banks and payment firms (including Toss Payments, Naver Pay, Mirae Asset Securities, Suhyup Bank, KB Kookmin Bank)",
+    "Some have introduced post-quantum cryptography in parts of their systems or begun testing it; Suhyup Bank plans it for corporate internet banking. Large banks are raising 2027 security budgets [^joongang-kr].",
+    "Dec 2026 (reported)"
    ],
    [
     "UK banks (unnamed)",
