@@ -209,6 +209,19 @@ header .deck.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:v
 .today{position:absolute;top:22px;bottom:20px;width:0;border-left:2px solid var(--warm);z-index:2}
 .today span{position:absolute;bottom:-20px;left:-4px;font:600 11px var(--mono);color:var(--warm-ink);background:var(--warm-soft);border-radius:4px;padding:0 5px;white-space:nowrap}
 .clocknote{font-size:13.5px;color:var(--muted);margin-top:10px}
+button.bar{font:500 12.5px var(--body);text-align:left;cursor:pointer}
+button.bar:hover{box-shadow:0 0 0 2px var(--accent)}
+button.pin{background:none;border:0;padding:0;margin:0;font:12px/1.25 var(--body);color:inherit;cursor:pointer;text-align:left}
+button.pin.r{text-align:right}
+button.pin span{text-decoration:underline dotted;text-decoration-color:var(--muted);text-underline-offset:2px}
+button.pin:hover span{color:var(--accent);text-decoration-color:var(--accent)}
+.clockhint{font-size:13px;color:var(--muted);margin:0 0 4px}
+.mwhen{font-weight:600}
+.mdates{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
+.mdates li{display:grid;grid-template-columns:7.5em minmax(0,1fr);gap:10px;font-size:15px}
+.mdates time{font:600 12.5px var(--mono);color:var(--accent);padding-top:3px}
+.msee{display:block;text-align:center;text-decoration:none}
+@media (max-width:480px){.mdates li{grid-template-columns:1fr;gap:0}}
 .three{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px;margin-top:14px}
 .three div{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--sev);border-radius:12px;padding:12px 14px;font-size:14.5px;display:flex;flex-direction:column;gap:6px}
 .three b{font-family:var(--display);font-size:16px}
@@ -463,9 +476,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-08T13:34:40Z",
-  "lastMaterial": "2026-12-08T13:34:40Z",
-  "update": 13,
+  "updated": "2026-12-08T14:57:17Z",
+  "lastMaterial": "2026-12-08T07:36:26Z",
+  "update": 12,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
@@ -474,8 +487,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "log": [
   {
    "date": "2026-12-08",
-   "title": "Hong Kong 2030 goal; FDIC consults on post-quantum exams",
-   "body": "New top event card on the HKMA's 8 December statement and the FDIC's 1 December request for information. Updated What's new, the US and Hong Kong rows of the deadlines table, known/unknown, watchlist, risk and programme team links; new explainers on the HKMA and the FDIC."
+   "title": "Clickable timeline",
+   "body": "Every bar and milestone on the clock now opens a panel with exact dates, what it means, related explainers and sources. Added Microsoft's own 2025 and 2026 statements as sources for its 2029 target. Not a news update."
   },
   {
    "date": "2026-12-08",
@@ -563,7 +576,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography [^theblock-ecc]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. Germany's supervisor has now set dated milestones for banks [^bafin-am], and Hong Kong wants banks ready by 2030 [^reuters-hkma]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. Germany's supervisor has now set dated milestones for banks [^bafin-am]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -581,7 +594,28 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "cls": "crit",
       "from": 2024,
       "to": 2036,
-      "label": "Happening now: recorded traffic waits to be unlocked"
+      "label": "Happening now: recorded traffic waits to be unlocked",
+      "id": "hndl-now",
+      "see": "shelf",
+      "title": "Harvest now, decrypt later: already happening",
+      "when": "Now, and for as long as data travels over today's locks",
+      "dates": [
+       [
+        "Today",
+        "Encrypted traffic can be recorded at little cost and stored [^konfirmity]."
+       ],
+       [
+        "Until Q-Day",
+        "Anything recorded can be unlocked once code-breaking becomes possible, whether by a quantum computer or a new weakness [^konfirmity] [^thn-confirm]."
+       ]
+      ],
+      "text": "This is why the threat is a present-day risk, not a 2030s one [^konfirmity]. Moving [[key-exchange|key exchange]] to [[hybrid|hybrid]] ML-KEM protects new traffic straight away; data already captured cannot be re-protected [^konfirmity].\n\nThe [[mosca|Mosca test]] shows which data is already exposed: add how long it must stay secret to how long migration takes, and compare with when code-breaking could arrive [^gri-2024].",
+      "related": [
+       "hndl",
+       "mosca",
+       "hybrid",
+       "key-exchange"
+      ]
      }
     ]
    },
@@ -594,7 +628,39 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "cls": "high",
       "from": 2026.55,
       "to": 2030,
-      "label": "Disclosed Dec 2026"
+      "label": "Disclosed Dec 2026",
+      "id": "ai-weaknesses",
+      "see": "events",
+      "title": "AI-found weaknesses in today's locks",
+      "when": "Disclosed 2 December 2026; details still withheld",
+      "dates": [
+       [
+        "Jul 2026",
+        "An Anthropic model broke a test version of the HAWK signature scheme and sped up an attack on a weakened AES [^thn-confirm]."
+       ],
+       [
+        "2 Dec 2026",
+        "US security agencies say AI labs disclosed discoveries affecting some cryptography in use, with no immediate, widespread threat [^konfirmity]."
+       ],
+       [
+        "5 Dec 2026",
+        "OpenAI and Anthropic confirm they each found weaknesses while testing unreleased models [^thn-confirm]."
+       ],
+       [
+        "7 Dec 2026",
+        "The New York Times reports the weakness is in elliptic-curve cryptography; not officially confirmed [^theblock-ecc]."
+       ],
+       [
+        "H1 2027",
+        "OpenAI and Anthropic aim to finish their own post-quantum moves, critical systems first [^thn-confirm]."
+       ]
+      ],
+      "text": "Which algorithm is affected, and whether an attack needs a quantum computer, have not been officially disclosed [^thn-confirm].\n\nThe bar runs to 2030 because that is roughly when regulators expect critical systems to be migrated. It is the page's marker, not an official date.",
+      "related": [
+       "ai-cryptanalysis",
+       "ecc",
+       "p-256"
+      ]
      }
     ]
    },
@@ -607,7 +673,33 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "cls": "band",
       "from": 2030,
       "to": 2036,
-      "label": "Expert odds: 28–49% within 10 years"
+      "label": "Expert odds: 28–49% within 10 years",
+      "id": "q-day",
+      "see": "known",
+      "title": "When could a code-breaking quantum computer exist?",
+      "when": "No date. Expert odds: 28–49% within 10 years",
+      "dates": [
+       [
+        "Within 10 years",
+        "28–49% chance, according to the Global Risk Institute's expert survey [^gri] [^yellow]."
+       ],
+       [
+        "Within 15 years",
+        "51–70% chance in the same survey [^gri] [^yellow]."
+       ],
+       [
+        "By 2035",
+        "One independent model puts it nearer 1 in 6 [^horizon]."
+       ]
+      ],
+      "text": "None exists today [^encon]. The survey defines one as a machine that can break RSA-2048 in under 24 hours [^gri], and it was taken before 2026's falls in estimated machine size [^yellow].\n\nEstimates for breaking RSA-2048 fell from about 20 million qubits in 2019 to under a million in 2025 [^gidney], and to about 72,000 in one October 2026 design [^pinnacle]. The band is shaded rather than dated because nobody knows when.",
+      "related": [
+       "q-day",
+       "shor",
+       "qubit",
+       "rsa-2048",
+       "mosca"
+      ]
      }
     ]
    },
@@ -618,18 +710,104 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      {
       "type": "pin",
       "at": 2027.5,
-      "label": "Plans due (CH, SG, DE)"
+      "label": "Plans due (CH, SG, DE)",
+      "id": "plans-due",
+      "see": "rules",
+      "title": "Plans due: Switzerland, Singapore and Germany",
+      "when": "Mid-2027 (30 June 2027 in Singapore and Germany)",
+      "dates": [
+       [
+        "Mid-2027",
+        "Switzerland: FINMA expectations for supervised firms [^deloitte], set out in its guidance of 9 July 2026 [^cms]."
+       ],
+       [
+        "30 Jun 2027",
+        "Singapore: MAS proposes that systemically important banks submit migration plans [^mas]."
+       ],
+       [
+        "30 Jun 2027",
+        "Germany: BaFin expects a first roadmap approved by the management body [^bafin-am]."
+       ],
+       [
+        "End 2027",
+        "Germany: board oversight, resources and a coordinating function in place [^bafin-am]."
+       ],
+       [
+        "2028",
+        "UK: discovery and migration plan complete [^ncsc]. Germany (end-2028): full cryptographic inventory and contractual supplier commitments [^bafin-am]."
+       ]
+      ],
+      "text": "These are the earliest dated planning deadlines for financial firms. The MAS date is a proposal for systemically important banks [^mas]. BaFin's notice explains how it reads existing [[dora|DORA]] duties rather than creating new law [^bafin-am].",
+      "related": [
+       "bafin",
+       "dora",
+       "inventory",
+       "crypto-agility"
+      ]
      },
      {
       "type": "pin",
       "at": 2031,
-      "label": "Critical systems"
+      "label": "Critical systems",
+      "id": "critical-systems",
+      "see": "rules",
+      "title": "Critical systems migrated: around 2030–2031",
+      "when": "Between end-2030 and end-2031, depending on the country",
+      "dates": [
+       [
+        "End 2030",
+        "Germany: critical systems and long-lived sensitive data [^bafin-am]. EU: high-risk use cases [^a-team]. Australia: stop using today's public-key cryptography [^au-asd-planning]."
+       ],
+       [
+        "31 Dec 2030",
+        "US federal: key exchange on high-value systems [^konfirmity]."
+       ],
+       [
+        "2031",
+        "UK: priority systems [^ncsc]. South Korea: critical systems, brought forward from 2035 (reported) [^kr-eweek]."
+       ],
+       [
+        "31 Dec 2031",
+        "US federal: digital signatures [^konfirmity]. Canada federal: high-priority systems [^ca-cccs-roadmap]. Singapore: critical infrastructure [^csa-sg]."
+       ]
+      ],
+      "text": "[[key-exchange|Key exchange]] usually comes first, because of harvest now, decrypt later; the US federal dates put [[signatures|signatures]] a year later [^konfirmity]. NIST says a more aggressive retirement timetable is coming, so these dates may move earlier [^nist-stmt].",
+      "related": [
+       "key-exchange",
+       "signatures",
+       "hybrid",
+       "hndl"
+      ]
      },
      {
       "type": "pin",
       "at": 2035,
       "label": "All systems migrated",
-      "right": true
+      "right": true,
+      "id": "all-systems",
+      "see": "rules",
+      "title": "Everything migrated: 2035",
+      "when": "End of 2035 in most roadmaps",
+      "dates": [
+       [
+        "End 2035",
+        "UK: all systems [^ncsc]. EU: medium-risk use cases [^a-team]. Germany: all other systems [^bafin-am]. Canada federal: all systems [^ca-cccs-roadmap]."
+       ],
+       [
+        "2035",
+        "Singapore: other organisations encouraged to finish [^csa-sg]. Japan: government agencies around 2035 (draft) [^jp-nco-interim]."
+       ],
+       [
+        "Mid-2030s",
+        "Japan: bank priority systems ready [^jp-fsa-report]."
+       ]
+      ],
+      "text": "NIST says it will soon publish a more aggressive timetable for retiring RSA and elliptic curves [^nist-stmt], and BaFin says its dates may move earlier [^bafin-am]. Plan for 2035 as the latest date, not the target.",
+      "related": [
+       "pqc",
+       "crypto-agility",
+       "nist"
+      ]
      }
     ]
    },
@@ -641,13 +819,60 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "type": "pin",
       "at": 2027.15,
       "label": "Windows, Chrome, Edge P-256 cut-offs",
-      "warm": true
+      "warm": true,
+      "id": "p256-cutoffs",
+      "see": "actions",
+      "title": "Windows, Chrome and Edge stop trusting P-256 certificate issuers",
+      "when": "23 February 2027 (Windows); 15 March 2027 (Chrome and Edge)",
+      "dates": [
+       [
+        "Early Feb 2027",
+        "Let's Encrypt starts quantum-resistant certificates [^thn-confirm]."
+       ],
+       [
+        "23 Feb 2027",
+        "Windows removes trust in P-256 root certificates [^ctlogs]."
+       ],
+       [
+        "By Mar 2027",
+        "Edge warns on P-256 issuer chains [^securityweek-ms]."
+       ],
+       [
+        "15 Mar 2027",
+        "Chrome and Edge stop trusting P-256 certificate issuers [^google-chrome] [^ctlogs]."
+       ]
+      ],
+      "text": "About 3.36 million certificates from P-256 issuers stay valid past the 15 March cut-off [^ctlogs]. Sites whose [[certificates|certificate]] chain runs through a P-256 issuer will show errors, so check every public website before 23 February 2027 [^ctlogs] [^google-chrome].",
+      "related": [
+       "p-256",
+       "certificates",
+       "ecc"
+      ]
      },
      {
       "type": "pin",
       "at": 2029.5,
       "label": "Microsoft critical products",
-      "warm": true
+      "warm": true,
+      "id": "microsoft-2029",
+      "see": "watch",
+      "title": "Microsoft's target for its products and services",
+      "when": "2029",
+      "dates": [
+       [
+        "Aug 2025",
+        "Microsoft aims for early adoption of quantum-safe capabilities by 2029 and a complete transition by 2033 [^ms-2025]."
+       ],
+       [
+        "30 Jun 2026",
+        "Microsoft says its goal is to move its products and services to post-quantum cryptography by 2029 [^ms-2029]."
+       ]
+      ],
+      "text": "In June 2026 Microsoft set 2029 as the goal for its products and services, as it said the risk timeline had shifted [^ms-2029]. Its earlier roadmap aimed to complete by 2033 [^ms-2025]. For a bank running Microsoft software, these dates set the pace for much of the estate. Microsoft is named here as an example, not an endorsement.",
+      "related": [
+       "pqc",
+       "crypto-agility"
+      ]
      }
     ]
    }
@@ -675,15 +900,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
-  {
-   "date": "1–8 Dec 2026",
-   "cls": "med",
-   "label": "Confirmed",
-   "topic": "Regulators",
-   "title": "Hong Kong sets a 2030 readiness goal; a US bank examiner asks how to test post-quantum plans",
-   "text": "The [[hkma|Hong Kong Monetary Authority]] told Reuters on 8 December that it expects to support banks to be \"fully ready by 2030\" [^reuters-hkma]. It asked banks to assess their quantum exposure, build a cryptographic [[inventory|inventory]] and draft a roadmap [^reuters-hkma]. It said current encryption remains secure and effective [^reuters-hkma]. Its free PQC Toolkit, built with a local university, gives templates for each step [^hkma-toolkit].\n\nIn the US, the [[fdic|FDIC]] published a request for information on 1 December about its bank IT examinations [^fdic-rfi]. One question asks whether its exams can properly assess a bank's post-quantum migration [^fdic-rfi]. It is a consultation, not a new rule; comments are due about mid-January 2027 [^fedscoop-fdic].",
-   "so": "**So what:** a third major banking centre now has a 2030 target, and US examiners are preparing to ask about post-quantum plans. Expect supervisory questions before formal rules."
-  },
   {
    "date": "7–8 Dec 2026",
    "cls": "high",
@@ -811,8 +1027,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "NIST will soon publish a more aggressive timetable for retiring RSA and elliptic curves; no date yet [^nist-stmt].",
    "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome]; Microsoft Edge follows on the same date and Windows drops P-256 roots on 23 February 2027 [^ctlogs] [^securityweek-ms].",
    "Anthropic's lattice result is theoretical and far from practical, per CIRG [^techzine].",
-   "Germany's BaFin has set dated expectations for supervised firms, starting with a board-approved roadmap by 30 June 2027 [^bafin-am].",
-   "Hong Kong's HKMA expects banks to be fully post-quantum ready by 2030 [^reuters-hkma]; the US FDIC is consulting on how to examine banks' migration plans [^fdic-rfi]."
+   "Germany's BaFin has set dated expectations for supervised firms, starting with a board-approved roadmap by 30 June 2027 [^bafin-am]."
   ],
   "no": [
    "**Which algorithm is affected.** Not named by the NSA or the companies [^thn-confirm]. The New York Times reports it is elliptic-curve cryptography, citing unnamed people [^theblock-ecc].",
@@ -875,7 +1090,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "United States",
-    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]; the [[fdic|FDIC]] is consulting on how its IT exams should assess post-quantum migration [^fdic-rfi]",
+    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]",
     "Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs]"
    ],
    [
@@ -910,8 +1125,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Hong Kong",
-    "[[hkma|HKMA]] readiness review [^techtarget]; 8 Dec 2026 call to assess exposure, build an inventory and draft a roadmap [^reuters-hkma]; free PQC Toolkit [^hkma-toolkit]",
-    "Sector readiness 2.3/10 (Jul 2026) [^techtarget]; full readiness by 2030 [^reuters-hkma]"
+    "HKMA readiness review [^techtarget]",
+    "Sector readiness 2.3/10 (Jul 2026)"
    ],
    [
     "India",
@@ -1029,10 +1244,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "NSA CNSA 2.0 applies to new national-security system purchases [^konfirmity]."
   },
   {
-   "date": "Mid-Jan 2027",
-   "text": "Comments due on the FDIC's request for information on IT exams, including post-quantum migration (about 45 days after 1 Dec; date calculated) [^fdic-rfi]."
-  },
-  {
    "date": "End Jan 2027",
    "text": "Bitcoin developers' target for draft post-quantum signature proposals [^btcmag-bsc]."
   },
@@ -1070,11 +1281,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "2029",
-   "text": "Microsoft's target for critical products and services [^thn-label]."
+   "text": "Microsoft's target for moving its products and services [^ms-2029]."
   },
   {
    "date": "2030–2031",
-   "text": "US federal deadlines; EU high-risk systems; UK priority systems; BaFin critical systems by end-2030; Hong Kong banks fully ready by 2030 [^reuters-hkma] [^konfirmity] [^a-team] [^ncsc] [^bafin-am]."
+   "text": "US federal deadlines; EU high-risk systems; UK priority systems; BaFin critical systems by end-2030 [^konfirmity] [^a-team] [^ncsc] [^bafin-am]."
   },
   {
    "date": "2031",
@@ -2194,40 +2405,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "Central Bank of Egypt",
     "CBE"
-   ]
-  },
-  "hkma": {
-   "group": "events",
-   "title": "Hong Kong Monetary Authority (HKMA)",
-   "short": "Hong Kong's central banking institution, which also supervises its banks.",
-   "plain": "The HKMA wants Hong Kong banks to be fully ready for [[pqc|post-quantum cryptography]] by 2030 [^reuters-hkma]. It scored the sector's readiness at 2.3 out of 10 in July 2026 [^techtarget].",
-   "bank": "Banks in Hong Kong are asked to assess their quantum exposure, build a cryptographic [[inventory|inventory]] and draft a transition roadmap [^reuters-hkma]. A free toolkit from the HKMA and a local university helps with each step [^hkma-toolkit].",
-   "deep": "In a statement to Reuters on 8 December 2026, the HKMA said banks' current encryption \"remain[s] secure and effective\" [^reuters-hkma]. It warned that weakened safeguards could disrupt services and undermine trust [^reuters-hkma].\n\nIts PQC Toolkit, launched with the Hong Kong University of Science and Technology on 2 November 2026, covers governance, exposure assessment, supplier engagement and transition timelines [^hkma-toolkit]. It is written for Hong Kong banks but usable by any bank as a checklist.",
-   "related": [
-    "inventory",
-    "crypto-agility",
-    "pqc"
-   ],
-   "aliases": [
-    "HKMA",
-    "Hong Kong Monetary Authority"
-   ]
-  },
-  "fdic": {
-   "group": "events",
-   "title": "FDIC (US Federal Deposit Insurance Corporation)",
-   "short": "The US agency that insures deposits and examines many US banks.",
-   "plain": "The FDIC checks how US banks run their technology. In December 2026 it asked the public whether its IT exams can properly judge a bank's move to [[pqc|post-quantum cryptography]] [^fdic-rfi].",
-   "bank": "It is a consultation, not a rule. It signals that US examiners expect to ask about post-quantum plans and about technology suppliers' plans [^fdic-rfi] [^fedscoop-fdic].",
-   "deep": "The request for information (RIN 3064-ZA56) was dated 27 November and scheduled for publication on 1 December 2026 [^fdic-rfi]. It says quantum computing \"threatens the security of public key cryptography\" used across finance [^fdic-rfi]. Question 15 asks whether exam procedures support assessing a bank's post-quantum migration [^fdic-rfi]. Comments are due 45 days after publication, which works out at about mid-January 2027; that date is calculated here, not stated.",
-   "related": [
-    "pqc",
-    "inventory",
-    "nydfs"
-   ],
-   "aliases": [
-    "FDIC",
-    "Federal Deposit Insurance Corporation"
    ]
   }
  },
@@ -3633,36 +3810,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "tag": "Secondary"
   },
   {
-   "id": "reuters-hkma",
-   "pub": "Reuters (via teiss)",
-   "title": "Hong Kong's banking regulator urges banks to prepare for quantum threats",
-   "date": "8 Dec 2026",
-   "url": "https://www.teiss.co.uk/news/hong-kongs-banking-regulator-urges-banks-to-prepare-for-quantum-threats-18603",
-   "tag": "Secondary"
-  },
-  {
-   "id": "hkma-toolkit",
-   "pub": "Hong Kong Monetary Authority",
-   "title": "HKMA and HKUST launch PQC Toolkit to support banks' quantum preparedness",
-   "date": "2 Nov 2026",
-   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-6/",
+   "id": "ms-2029",
+   "pub": "Microsoft",
+   "title": "Microsoft advances quantum-safe security as the risk timeline shifts",
+   "date": "30 Jun 2026",
+   "url": "https://microsoft.com/en-us/security/blog/2026/06/30/microsoft-advances-quantum-safe-security-as-the-risk-timeline-shifts",
    "tag": "Primary"
   },
   {
-   "id": "fdic-rfi",
-   "pub": "FDIC (Federal Register, public inspection)",
-   "title": "Request for Information and Comment on IT Examinations (RIN 3064-ZA56)",
-   "date": "1 Dec 2026",
-   "url": "https://public-inspection.federalregister.gov/2026-24372.pdf",
+   "id": "ms-2025",
+   "pub": "Microsoft",
+   "title": "Quantum-safe security: progress towards next-generation cryptography",
+   "date": "20 Aug 2025",
+   "url": "https://www.microsoft.com/security/blog/2025/08/20/quantum-safe-security-progress-towards-next-generation-cryptography/",
    "tag": "Primary"
-  },
-  {
-   "id": "fedscoop-fdic",
-   "pub": "FedScoop",
-   "title": "FDIC seeks input on bank IT examinations",
-   "date": "30 Nov 2026",
-   "url": "https://fedscoop.com/fdic-it-examinations-request-for-information/",
-   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -3725,7 +3886,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "steps": [
      "Add PQC to the risk taxonomy, with data shelf-life as the key factor (the [[mosca|Mosca test]]).",
      "Map each market's expectations: deadlines table above.",
-     "Track supervisor surveys and letters (EBA, ECB, BaFin, Bank of England and PRA, FINMA, HKMA, MAS, NYDFS, FDIC) [^sidley-nydfs] [^bafin-am].",
+     "Track supervisor surveys and letters (EBA, ECB, BaFin, Bank of England and PRA, FINMA, HKMA, MAS, NYDFS) [^sidley-nydfs] [^bafin-am].",
      "Set audit tests for inventory completeness and vendor roadmaps."
     ],
     "links": [
@@ -3740,12 +3901,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
       "Official",
       "Standards hold; migration should speed up; a tighter retirement timetable is coming."
-     ],
-     [
-      "FDIC request for information on IT examinations (Dec 2026)",
-      "https://public-inspection.federalregister.gov/2026-24372.pdf",
-      "Official",
-      "Question 15 asks how examiners should assess post-quantum migration."
      ],
      [
       "PRA, FCA and Bank of England: effective practices on quantum risk",
@@ -3819,12 +3974,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020",
       "Official",
       "A short, risk-based order of work and the 2031 and 2035 dates."
-     ],
-     [
-      "HKMA and HKUST PQC Toolkit",
-      "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-6/",
-      "Official",
-      "Templates for inventory, priorities, suppliers and timelines, from Hong Kong's regulator."
      ]
     ]
    },
@@ -4454,45 +4603,64 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-08T07:36:26Z",
+   "from": "2026-12-07T19:38:00Z",
    "items": [
     {
-     "tag": "Official",
-     "text": "Hong Kong's banking regulator, the [[hkma|HKMA]], told Reuters it expects to support banks to be fully ready for post-quantum cryptography by 2030 [^reuters-hkma]. It asked banks to assess exposure, build a cryptographic inventory and draft a roadmap [^reuters-hkma]."
+     "tag": "Reported",
+     "text": "The New York Times reports that the AI-found weakness is in [[ecc|elliptic-curve cryptography]], used widely by websites, apps and banks [^theblock-ecc] [^gizmodo-ecc]. Anthropic found it in October and OpenAI largely reproduced it in November, according to unnamed people [^sbs-ecc]."
     },
     {
-     "tag": "Official",
-     "text": "The HKMA also said banks' current encryption \"remain[s] secure and effective\" for now [^reuters-hkma]. Its free toolkit, built with a Hong Kong university, offers templates for inventory, suppliers and timelines [^hkma-toolkit]."
+     "tag": "Unverified",
+     "text": "How serious it is remains unclear. Some of the paper's sources say an attack would need no [[quantum-computer|quantum computer]]; one says only a weaker version of the standard is affected [^theblock-ecc] [^sbs-ecc]. No specific curve was named, and both companies declined to add detail [^gizmodo-ecc]."
     },
     {
-     "tag": "Official",
-     "text": "The US [[fdic|FDIC]] is asking whether its bank IT exams can properly assess post-quantum migration plans [^fdic-rfi]. It is a consultation, not a rule; comments close around mid-January 2027 [^fedscoop-fdic]."
+     "tag": "Reported",
+     "text": "The NSA asked the two labs to keep the work within small teams and coordinate with it [^sbs-ecc]. A US official said the agency lacks legal power to impose binding curbs [^sbs-ecc]."
+    },
+    {
+     "tag": "Reported",
+     "text": "Egypt's central bank has launched a cybersecurity framework asking banks to map their encryption, plan its replacement and track progress [^enterpriseam-cbe]. Banks get a grace period of unannounced length [^enterpriseam-cbe]."
     }
    ]
   },
   "day": {
    "items": [
     {
-     "when": "8 Dec",
-     "tag": "Official",
-     "text": "The [[hkma|HKMA]] urges Hong Kong banks to prepare for quantum threats and aims for full readiness by 2030 (Reuters) [^reuters-hkma]."
-    },
-    {
-     "when": "8 Dec",
-     "tag": "Reported",
-     "text": "Per the New York Times report, the NSA asked the labs to limit the work to small teams; an official said it cannot impose binding rules [^sbs-ecc]."
-    },
-    {
-     "when": "7–8 Dec",
+     "when": "7 Dec",
      "tag": "Reported",
      "text": "New York Times: the weakness Anthropic and OpenAI found is in elliptic-curve cryptography; some sources say it needs no quantum computer [^theblock-ecc] [^gizmodo-ecc]. Not officially confirmed."
+    },
+    {
+     "when": "8 Dec",
+     "tag": "Reported",
+     "text": "Per the same report, the NSA asked the labs to limit the work to small teams; an official said it cannot impose binding rules [^sbs-ecc]."
+    },
+    {
+     "when": "7 Dec, 12:52 UTC",
+     "tag": "Official",
+     "text": "[[bafin|BaFin]] tells German banks and insurers to prepare now, saying migration \"takes many years\" (Reuters) [^reuters-bafin]. Its supervisory notice sets milestones from June 2027 to 2035 [^bafin-am]."
+    },
+    {
+     "when": "7 Dec",
+     "tag": "Confirmed",
+     "text": "IBM announces a post-quantum webinar series and points to protections already in its z17 mainframes, Power11 servers and storage [^ibm-1207]."
+    },
+    {
+     "when": "7 Dec",
+     "tag": "Analysis",
+     "text": "Law firm Sidley says the NYDFS letter is guidance that changes no rules; it expects readiness to be tested first in annual certifications, including April 2027 [^sidley-nydfs]."
+    },
+    {
+     "when": "7 Dec, 09:35 UTC",
+     "tag": "Confirmed",
+     "text": "SecurityWeek: Microsoft plans to remove trust in P-256 root certificates from Windows in February 2027, and Edge will warn on P-256 issuer chains by March [^securityweek-ms]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-08T13:37:15Z",
-   "update": 13,
-   "v": "13-1337",
+   "recorded": "2026-12-08T07:39:21Z",
+   "update": 12,
+   "v": "12-0739",
    "voices": [
     "emma",
     "boss"
@@ -4813,12 +4981,15 @@ $('oneline').innerHTML=inl(D.oneLine);
 /* the clock */
 const C=D.clock,span=C.to-C.from,x=t=>((t-C.from)/span*100).toFixed(2)+'%';
 let yrs='';for(let y=C.from;y<=C.to;y+=2)yrs+=`<span style="left:${x(y)}${y===C.to?';transform:translateX(-100%)':y===C.from?';transform:none':''}">${y}</span>`;
-const lane=l=>`<div class="lane"><div class="nm">${esc(l.name)}<small>${esc(l.sub)}</small></div><div class="track">${l.items.map(it=>it.type==='bar'
-  ?`<div class="bar ${esc(it.cls)}" style="left:${x(it.from)};width:calc(${x(it.to)} - ${x(it.from)})" title="${esc(it.label)}">${esc(it.label)}</div>`
-  :`<div class="pin${it.right?' r':''}${it.warm?' w':''}" style="left:${x(it.at)}">${esc(it.label)}</div>`).join('')}</div></div>`;
+const MS={};C.lanes.forEach(l=>l.items.forEach(it=>{if(it.id&&it.title)MS[it.id]=it}));
+const mAttr=it=>MS[it.id]?` data-m="${esc(it.id)}" aria-label="${esc(it.title)}: dates and sources"`:'';
+const lane=l=>`<div class="lane"><div class="nm">${esc(l.name)}<small>${esc(l.sub)}</small></div><div class="track">${l.items.map(it=>{const tg=MS[it.id]?'button type="button"':'div',ct=MS[it.id]?'button':'div';return it.type==='bar'
+  ?`<${tg} class="bar ${esc(it.cls)}" style="left:${x(it.from)};width:calc(${x(it.to)} - ${x(it.from)})" title="${esc(it.label)}"${mAttr(it)}>${esc(it.label)}</${ct}>`
+  :`<${tg} class="pin${it.right?' r':''}${it.warm?' w':''}" style="left:${x(it.at)}"${mAttr(it)}><span>${esc(it.label)}</span></${ct}>`}).join('')}</div></div>`;
 $('clockfig').innerHTML=`<div class="years">${yrs}</div>${C.lanes.map(lane).join('')}<div class="today" style="left:calc(150px + (100% - 150px) * ${((C.today-C.from)/span).toFixed(4)})"><span>Today</span></div>`;
 $('clocklead').textContent=C.lead;
 $('clocknote').innerHTML=inl(C.note);
+if(Object.keys(MS).length){const hn=document.createElement('p');hn.className='clockhint';hn.textContent='Tap any bar or milestone for exact dates and sources.';$('clockfig').closest('.clockcard').prepend(hn)}
 $('three').innerHTML=C.three.map(c=>`<div class="${esc(c.cls)}"><span class="when">${esc(c.when)}</span><b>${esc(c.title)}</b><span>${inl(c.text)}</span></div>`).join('');
 
 /* events */
@@ -4907,7 +5078,7 @@ let stack=[],lastFocus=null;
 const usedBy=id=>Object.entries(T).filter(([k,t])=>[t.plain,t.deep,t.bank].join(' ').includes('[^'+id+']')).map(([k])=>k);
 const citesIn=t=>[...new Set([...[t.plain,t.bank,t.deep].join(' ').matchAll(/\[\^([a-z0-9-]+)\]/g)].map(m=>m[1]))].filter(id=>SRC[id]);
 const render=()=>{const cur=stack[stack.length-1];if(!cur)return;
-  $('crumbs').innerHTML=stack.map((s,i)=>{const nm=s.k==='t'?T[s.id].title:'Source '+SRC[s.id].n;return i===stack.length-1?`<span>${esc(nm)}</span>`:`<button type="button" data-i="${i}">${esc(nm)}</button><span>›</span>`}).join('');
+  $('crumbs').innerHTML=stack.map((s,i)=>{const nm=s.k==='t'?T[s.id].title:s.k==='m'?MS[s.id].title:'Source '+SRC[s.id].n;return i===stack.length-1?`<span>${esc(nm)}</span>`:`<button type="button" data-i="${i}">${esc(nm)}</button><span>›</span>`}).join('');
   $('dback').style.visibility=stack.length>1?'visible':'hidden';
   if(cur.k==='t'){const t=T[cur.id],cs=citesIn(t);SELF=cur.id;
     body.innerHTML=`<span class="kind">Explainer</span><h2 id="dtitle" tabindex="-1">${esc(t.title)}</h2><p class="short">${inl(t.short)}</p>
@@ -4916,35 +5087,45 @@ const render=()=>{const cur=stack[stack.length-1];if(!cur)return;
     ${t.deep?`<button type="button" class="deeper" id="deeper" aria-expanded="${cur.deep?'true':'false'}" aria-controls="deep">${cur.deep?'Hide the deep dive':'Go deeper: the detail'}</button><div class="deep" id="deep"${cur.deep?'':' hidden'}><h4>Deep dive</h4><div class="txt">${paras(t.deep)}</div></div>`:''}
     ${t.related?.length?`<div><h4>Related explainers</h4><div class="rel">${t.related.filter(r=>T[r]).map(r=>`<button type="button" data-t="${r}">${esc(T[r].title)}</button>`).join('')}</div></div>`:''}
     ${cs.length?`<div><h4>Sources</h4><ol class="dsrc">${cs.map(id=>`<li value="${SRC[id].n}">${esc(SRC[id].pub)}, <a href="${esc(SRC[id].url)}" target="_blank" rel="noopener">${esc(SRC[id].title)}</a></li>`).join('')}</ol></div>`:''}`;
+  }else if(cur.k==='m'){const m=MS[cur.id],cs=[...new Set([...[m.text||'',...(m.dates||[]).map(d=>d[1])].join(' ').matchAll(/\[\^([a-z0-9-]+)\]/g)].map(x=>x[1]))].filter(id=>SRC[id]);
+    const SEE={rules:'Regulator and government deadlines',shelf:'What to protect first',events:'What happened',actions:'What to do now',watch:'Watchlist',known:'What is confirmed, and what is not'};
+    body.innerHTML=`<span class="kind">On the clock</span><h2 id="dtitle" tabindex="-1">${esc(m.title)}</h2><p class="short mwhen">${inl(m.when||'')}</p>
+    ${m.dates&&m.dates.length?`<div><h4>Key dates</h4><ul class="mdates">${m.dates.map(([d,t])=>`<li><time>${esc(d)}</time><span>${inl(t)}</span></li>`).join('')}</ul></div>`:''}
+    ${m.text?`<div><h4>What it means</h4><div class="txt">${paras(m.text)}</div></div>`:''}
+    ${m.related?.length?`<div><h4>Related explainers</h4><div class="rel">${m.related.filter(r=>T[r]).map(r=>`<button type="button" data-t="${r}">${esc(T[r].title)}</button>`).join('')}</div></div>`:''}
+    ${cs.length?`<div><h4>Sources</h4><ol class="dsrc">${cs.map(id=>`<li value="${SRC[id].n}">${esc(SRC[id].pub)}, <a href="${esc(SRC[id].url)}" target="_blank" rel="noopener">${esc(SRC[id].title)}</a>${SRC[id].date?', '+esc(SRC[id].date):''}</li>`).join('')}</ol></div>`:''}
+    ${m.see&&SEE[m.see]?`<a class="deeper msee" href="#${esc(m.see)}" data-close="1">See the full section: ${esc(SEE[m.see])}</a>`:''}`;
   }else{const s=SRC[cur.id],u=usedBy(cur.id);
     body.innerHTML=`<span class="kind">Source ${s.n} · ${esc(s.tag)}</span><h2 id="dtitle" tabindex="-1">${esc(s.title)}</h2><p class="short">${esc(s.pub)}${s.date?' · '+esc(s.date):''}</p>
     <p class="meta">${s.tag==='Primary'?'Primary source: the organisation that made the announcement or did the research.':'Secondary source: reporting or analysis by a third party. Check the original where it matters.'}</p>
     <a class="deeper" style="text-align:center;text-decoration:none;display:block" href="${esc(s.url)}" target="_blank" rel="noopener">Open the source ↗</a>
     ${u.length?`<div><h4>Explainers that use it</h4><div class="rel">${u.map(r=>`<button type="button" data-t="${r}">${esc(T[r].title)}</button>`).join('')}</div></div>`:''}`}
   SELF=null;body.scrollTop=0;const h=$('dtitle');if(h)h.focus({preventScroll:true})};
-const open=(k,id,push)=>{if((k==='t'&&!T[id])||(k==='s'&&!SRC[id]))return;
+const open=(k,id,push)=>{if((k==='t'&&!T[id])||(k==='s'&&!SRC[id])||(k==='m'&&!MS[id]))return;
   if(!dr.classList.contains('on')){lastFocus=document.activeElement;stack=[]}
   if(push!==false)stack.push({k,id,deep:false});
   dr.classList.add('on');scrim.classList.add('on');dr.setAttribute('aria-hidden','false');document.body.style.overflow='hidden';render();
-  if(k==='t'){try{history.replaceState(null,'','#t-'+id)}catch(e){}}};
+  if(k==='t'||k==='m'){try{history.replaceState(null,'','#'+k+'-'+id)}catch(e){}}};
 const close=()=>{dr.classList.remove('on');scrim.classList.remove('on');dr.setAttribute('aria-hidden','true');document.body.style.overflow='';stack=[];
   try{history.replaceState(null,'',location.pathname+location.search)}catch(e){}
   if(lastFocus&&lastFocus.focus)lastFocus.focus({preventScroll:true})};
 document.addEventListener('click',e=>{
-  const t=e.target.closest('[data-t]'),s=e.target.closest('[data-s]'),cr=e.target.closest('#crumbs [data-i]');
+  const t=e.target.closest('[data-t]'),s=e.target.closest('[data-s]'),mm=e.target.closest('[data-m]'),cr=e.target.closest('#crumbs [data-i]');
   if(cr){stack=stack.slice(0,+cr.dataset.i+1);render();return}
+  if(e.target.closest('[data-close]')){close();return}
+  if(mm){e.preventDefault();open('m',mm.dataset.m);return}
   if(t){e.preventDefault();open('t',t.dataset.t);return}
   if(s){e.preventDefault();open('s',s.dataset.s);return}
   if(e.target.closest('#deeper')){const c=stack[stack.length-1];c.deep=!c.deep;const b=$('deeper'),d=$('deep');b.setAttribute('aria-expanded',c.deep);b.textContent=c.deep?'Hide the deep dive':'Go deeper: the detail';d.hidden=!c.deep;if(c.deep)d.scrollIntoView({block:'nearest',behavior:'smooth'});return}
 });
 $('dclose').addEventListener('click',close);
-$('dcopy').addEventListener('click',()=>{const c=stack[stack.length-1];if(!c)return;const url=location.href.split('#')[0]+(c.k==='t'?'#t-'+c.id:'#sources');const b=$('dcopy');
+$('dcopy').addEventListener('click',()=>{const c=stack[stack.length-1];if(!c)return;const url=location.href.split('#')[0]+(c.k==='t'||c.k==='m'?'#'+c.k+'-'+c.id:'#sources');const b=$('dcopy');
   const done=t=>{b.textContent=t;setTimeout(()=>{b.textContent='Copy link'},1600)};
   try{navigator.clipboard.writeText(url).then(()=>done('Copied'),()=>done('Copy failed'))}catch(e){done('Copy failed')}});
 scrim.addEventListener('click',close);
 $('dback').addEventListener('click',()=>{if(stack.length>1){stack.pop();render()}});
 document.addEventListener('keydown',e=>{if(e.key==='Escape'&&dr.classList.contains('on'))close()});
-const fromHash=()=>{const h=decodeURIComponent(location.hash||'');if(h.startsWith('#t-')){const id=h.slice(3);if(T[id]&&!(stack.length&&stack[stack.length-1].id===id))open('t',id)}};
+const fromHash=()=>{const h=decodeURIComponent(location.hash||'');const k=h.startsWith('#t-')?'t':h.startsWith('#m-')?'m':null;if(k){const id=h.slice(3);if((k==='t'?T[id]:MS[id])&&!(stack.length&&stack[stack.length-1].id===id))open(k,id)}};
 window.addEventListener('hashchange',fromHash);
 fromHash();
 }
