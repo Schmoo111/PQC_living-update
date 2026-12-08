@@ -463,15 +463,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-08T11:38:48Z",
-  "lastMaterial": "2026-12-08T07:36:26Z",
-  "update": 12,
+  "updated": "2026-12-08T13:34:40Z",
+  "lastMaterial": "2026-12-08T13:34:40Z",
+  "update": 13,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-08",
+   "title": "Hong Kong 2030 goal; FDIC consults on post-quantum exams",
+   "body": "New top event card on the HKMA's 8 December statement and the FDIC's 1 December request for information. Updated What's new, the US and Hong Kong rows of the deadlines table, known/unknown, watchlist, risk and programme team links; new explainers on the HKMA and the FDIC."
+  },
   {
    "date": "2026-12-08",
    "title": "New explainer: how the locks work",
@@ -558,7 +563,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography [^theblock-ecc]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. Germany's supervisor has now set dated milestones for banks [^bafin-am]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. Germany's supervisor has now set dated milestones for banks [^bafin-am], and Hong Kong wants banks ready by 2030 [^reuters-hkma]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -670,6 +675,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "1–8 Dec 2026",
+   "cls": "med",
+   "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "Hong Kong sets a 2030 readiness goal; a US bank examiner asks how to test post-quantum plans",
+   "text": "The [[hkma|Hong Kong Monetary Authority]] told Reuters on 8 December that it expects to support banks to be \"fully ready by 2030\" [^reuters-hkma]. It asked banks to assess their quantum exposure, build a cryptographic [[inventory|inventory]] and draft a roadmap [^reuters-hkma]. It said current encryption remains secure and effective [^reuters-hkma]. Its free PQC Toolkit, built with a local university, gives templates for each step [^hkma-toolkit].\n\nIn the US, the [[fdic|FDIC]] published a request for information on 1 December about its bank IT examinations [^fdic-rfi]. One question asks whether its exams can properly assess a bank's post-quantum migration [^fdic-rfi]. It is a consultation, not a new rule; comments are due about mid-January 2027 [^fedscoop-fdic].",
+   "so": "**So what:** a third major banking centre now has a 2030 target, and US examiners are preparing to ask about post-quantum plans. Expect supervisory questions before formal rules."
+  },
   {
    "date": "7–8 Dec 2026",
    "cls": "high",
@@ -797,7 +811,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "NIST will soon publish a more aggressive timetable for retiring RSA and elliptic curves; no date yet [^nist-stmt].",
    "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome]; Microsoft Edge follows on the same date and Windows drops P-256 roots on 23 February 2027 [^ctlogs] [^securityweek-ms].",
    "Anthropic's lattice result is theoretical and far from practical, per CIRG [^techzine].",
-   "Germany's BaFin has set dated expectations for supervised firms, starting with a board-approved roadmap by 30 June 2027 [^bafin-am]."
+   "Germany's BaFin has set dated expectations for supervised firms, starting with a board-approved roadmap by 30 June 2027 [^bafin-am].",
+   "Hong Kong's HKMA expects banks to be fully post-quantum ready by 2030 [^reuters-hkma]; the US FDIC is consulting on how to examine banks' migration plans [^fdic-rfi]."
   ],
   "no": [
    "**Which algorithm is affected.** Not named by the NSA or the companies [^thn-confirm]. The New York Times reports it is elliptic-curve cryptography, citing unnamed people [^theblock-ecc].",
@@ -860,7 +875,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "United States",
-    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]",
+    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]; the [[fdic|FDIC]] is consulting on how its IT exams should assess post-quantum migration [^fdic-rfi]",
     "Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs]"
    ],
    [
@@ -895,8 +910,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Hong Kong",
-    "HKMA readiness review [^techtarget]",
-    "Sector readiness 2.3/10 (Jul 2026)"
+    "[[hkma|HKMA]] readiness review [^techtarget]; 8 Dec 2026 call to assess exposure, build an inventory and draft a roadmap [^reuters-hkma]; free PQC Toolkit [^hkma-toolkit]",
+    "Sector readiness 2.3/10 (Jul 2026) [^techtarget]; full readiness by 2030 [^reuters-hkma]"
    ],
    [
     "India",
@@ -1014,6 +1029,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "NSA CNSA 2.0 applies to new national-security system purchases [^konfirmity]."
   },
   {
+   "date": "Mid-Jan 2027",
+   "text": "Comments due on the FDIC's request for information on IT exams, including post-quantum migration (about 45 days after 1 Dec; date calculated) [^fdic-rfi]."
+  },
+  {
    "date": "End Jan 2027",
    "text": "Bitcoin developers' target for draft post-quantum signature proposals [^btcmag-bsc]."
   },
@@ -1055,7 +1074,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "2030–2031",
-   "text": "US federal deadlines; EU high-risk systems; UK priority systems; BaFin critical systems by end-2030 [^konfirmity] [^a-team] [^ncsc] [^bafin-am]."
+   "text": "US federal deadlines; EU high-risk systems; UK priority systems; BaFin critical systems by end-2030; Hong Kong banks fully ready by 2030 [^reuters-hkma] [^konfirmity] [^a-team] [^ncsc] [^bafin-am]."
   },
   {
    "date": "2031",
@@ -2175,6 +2194,40 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "Central Bank of Egypt",
     "CBE"
+   ]
+  },
+  "hkma": {
+   "group": "events",
+   "title": "Hong Kong Monetary Authority (HKMA)",
+   "short": "Hong Kong's central banking institution, which also supervises its banks.",
+   "plain": "The HKMA wants Hong Kong banks to be fully ready for [[pqc|post-quantum cryptography]] by 2030 [^reuters-hkma]. It scored the sector's readiness at 2.3 out of 10 in July 2026 [^techtarget].",
+   "bank": "Banks in Hong Kong are asked to assess their quantum exposure, build a cryptographic [[inventory|inventory]] and draft a transition roadmap [^reuters-hkma]. A free toolkit from the HKMA and a local university helps with each step [^hkma-toolkit].",
+   "deep": "In a statement to Reuters on 8 December 2026, the HKMA said banks' current encryption \"remain[s] secure and effective\" [^reuters-hkma]. It warned that weakened safeguards could disrupt services and undermine trust [^reuters-hkma].\n\nIts PQC Toolkit, launched with the Hong Kong University of Science and Technology on 2 November 2026, covers governance, exposure assessment, supplier engagement and transition timelines [^hkma-toolkit]. It is written for Hong Kong banks but usable by any bank as a checklist.",
+   "related": [
+    "inventory",
+    "crypto-agility",
+    "pqc"
+   ],
+   "aliases": [
+    "HKMA",
+    "Hong Kong Monetary Authority"
+   ]
+  },
+  "fdic": {
+   "group": "events",
+   "title": "FDIC (US Federal Deposit Insurance Corporation)",
+   "short": "The US agency that insures deposits and examines many US banks.",
+   "plain": "The FDIC checks how US banks run their technology. In December 2026 it asked the public whether its IT exams can properly judge a bank's move to [[pqc|post-quantum cryptography]] [^fdic-rfi].",
+   "bank": "It is a consultation, not a rule. It signals that US examiners expect to ask about post-quantum plans and about technology suppliers' plans [^fdic-rfi] [^fedscoop-fdic].",
+   "deep": "The request for information (RIN 3064-ZA56) was dated 27 November and scheduled for publication on 1 December 2026 [^fdic-rfi]. It says quantum computing \"threatens the security of public key cryptography\" used across finance [^fdic-rfi]. Question 15 asks whether exam procedures support assessing a bank's post-quantum migration [^fdic-rfi]. Comments are due 45 days after publication, which works out at about mid-January 2027; that date is calculated here, not stated.",
+   "related": [
+    "pqc",
+    "inventory",
+    "nydfs"
+   ],
+   "aliases": [
+    "FDIC",
+    "Federal Deposit Insurance Corporation"
    ]
   }
  },
@@ -3578,6 +3631,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "n.d.",
    "url": "https://safecurves.cr.yp.to/rho.html",
    "tag": "Secondary"
+  },
+  {
+   "id": "reuters-hkma",
+   "pub": "Reuters (via teiss)",
+   "title": "Hong Kong's banking regulator urges banks to prepare for quantum threats",
+   "date": "8 Dec 2026",
+   "url": "https://www.teiss.co.uk/news/hong-kongs-banking-regulator-urges-banks-to-prepare-for-quantum-threats-18603",
+   "tag": "Secondary"
+  },
+  {
+   "id": "hkma-toolkit",
+   "pub": "Hong Kong Monetary Authority",
+   "title": "HKMA and HKUST launch PQC Toolkit to support banks' quantum preparedness",
+   "date": "2 Nov 2026",
+   "url": "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-6/",
+   "tag": "Primary"
+  },
+  {
+   "id": "fdic-rfi",
+   "pub": "FDIC (Federal Register, public inspection)",
+   "title": "Request for Information and Comment on IT Examinations (RIN 3064-ZA56)",
+   "date": "1 Dec 2026",
+   "url": "https://public-inspection.federalregister.gov/2026-24372.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "fedscoop-fdic",
+   "pub": "FedScoop",
+   "title": "FDIC seeks input on bank IT examinations",
+   "date": "30 Nov 2026",
+   "url": "https://fedscoop.com/fdic-it-examinations-request-for-information/",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -3640,7 +3725,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "steps": [
      "Add PQC to the risk taxonomy, with data shelf-life as the key factor (the [[mosca|Mosca test]]).",
      "Map each market's expectations: deadlines table above.",
-     "Track supervisor surveys and letters (EBA, ECB, BaFin, Bank of England and PRA, FINMA, HKMA, MAS, NYDFS) [^sidley-nydfs] [^bafin-am].",
+     "Track supervisor surveys and letters (EBA, ECB, BaFin, Bank of England and PRA, FINMA, HKMA, MAS, NYDFS, FDIC) [^sidley-nydfs] [^bafin-am].",
      "Set audit tests for inventory completeness and vendor roadmaps."
     ],
     "links": [
@@ -3655,6 +3740,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
       "Official",
       "Standards hold; migration should speed up; a tighter retirement timetable is coming."
+     ],
+     [
+      "FDIC request for information on IT examinations (Dec 2026)",
+      "https://public-inspection.federalregister.gov/2026-24372.pdf",
+      "Official",
+      "Question 15 asks how examiners should assess post-quantum migration."
      ],
      [
       "PRA, FCA and Bank of England: effective practices on quantum risk",
@@ -3728,6 +3819,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.csa.gov.sg/alerts-and-advisories/advisories/ad-2026-020",
       "Official",
       "A short, risk-based order of work and the 2031 and 2035 dates."
+     ],
+     [
+      "HKMA and HKUST PQC Toolkit",
+      "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-6/",
+      "Official",
+      "Templates for inventory, priorities, suppliers and timelines, from Hong Kong's regulator."
      ]
     ]
    },
@@ -4357,59 +4454,45 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-07T19:38:00Z",
+   "from": "2026-12-08T07:36:26Z",
    "items": [
     {
-     "tag": "Reported",
-     "text": "The New York Times reports that the AI-found weakness is in [[ecc|elliptic-curve cryptography]], used widely by websites, apps and banks [^theblock-ecc] [^gizmodo-ecc]. Anthropic found it in October and OpenAI largely reproduced it in November, according to unnamed people [^sbs-ecc]."
+     "tag": "Official",
+     "text": "Hong Kong's banking regulator, the [[hkma|HKMA]], told Reuters it expects to support banks to be fully ready for post-quantum cryptography by 2030 [^reuters-hkma]. It asked banks to assess exposure, build a cryptographic inventory and draft a roadmap [^reuters-hkma]."
     },
     {
-     "tag": "Unverified",
-     "text": "How serious it is remains unclear. Some of the paper's sources say an attack would need no [[quantum-computer|quantum computer]]; one says only a weaker version of the standard is affected [^theblock-ecc] [^sbs-ecc]. No specific curve was named, and both companies declined to add detail [^gizmodo-ecc]."
+     "tag": "Official",
+     "text": "The HKMA also said banks' current encryption \"remain[s] secure and effective\" for now [^reuters-hkma]. Its free toolkit, built with a Hong Kong university, offers templates for inventory, suppliers and timelines [^hkma-toolkit]."
     },
     {
-     "tag": "Reported",
-     "text": "The NSA asked the two labs to keep the work within small teams and coordinate with it [^sbs-ecc]. A US official said the agency lacks legal power to impose binding curbs [^sbs-ecc]."
-    },
-    {
-     "tag": "Reported",
-     "text": "Egypt's central bank has launched a cybersecurity framework asking banks to map their encryption, plan its replacement and track progress [^enterpriseam-cbe]. Banks get a grace period of unannounced length [^enterpriseam-cbe]."
+     "tag": "Official",
+     "text": "The US [[fdic|FDIC]] is asking whether its bank IT exams can properly assess post-quantum migration plans [^fdic-rfi]. It is a consultation, not a rule; comments close around mid-January 2027 [^fedscoop-fdic]."
     }
    ]
   },
   "day": {
    "items": [
     {
-     "when": "7 Dec",
-     "tag": "Reported",
-     "text": "New York Times: the weakness Anthropic and OpenAI found is in elliptic-curve cryptography; some sources say it needs no quantum computer [^theblock-ecc] [^gizmodo-ecc]. Not officially confirmed."
+     "when": "8 Dec",
+     "tag": "Official",
+     "text": "The [[hkma|HKMA]] urges Hong Kong banks to prepare for quantum threats and aims for full readiness by 2030 (Reuters) [^reuters-hkma]."
     },
     {
      "when": "8 Dec",
      "tag": "Reported",
-     "text": "Per the same report, the NSA asked the labs to limit the work to small teams; an official said it cannot impose binding rules [^sbs-ecc]."
+     "text": "Per the New York Times report, the NSA asked the labs to limit the work to small teams; an official said it cannot impose binding rules [^sbs-ecc]."
     },
     {
-     "when": "7 Dec, 12:52 UTC",
-     "tag": "Official",
-     "text": "[[bafin|BaFin]] tells German banks and insurers to prepare now, saying migration \"takes many years\" (Reuters) [^reuters-bafin]. Its supervisory notice sets milestones from June 2027 to 2035 [^bafin-am]."
-    },
-    {
-     "when": "7 Dec",
-     "tag": "Confirmed",
-     "text": "IBM announces a post-quantum webinar series and points to protections already in its z17 mainframes, Power11 servers and storage [^ibm-1207]."
-    },
-    {
-     "when": "7 Dec",
-     "tag": "Analysis",
-     "text": "Law firm Sidley says the NYDFS letter is guidance that changes no rules; it expects readiness to be tested first in annual certifications, including April 2027 [^sidley-nydfs]."
+     "when": "7–8 Dec",
+     "tag": "Reported",
+     "text": "New York Times: the weakness Anthropic and OpenAI found is in elliptic-curve cryptography; some sources say it needs no quantum computer [^theblock-ecc] [^gizmodo-ecc]. Not officially confirmed."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-08T09:36:59Z",
-   "update": 12,
-   "v": "12-0936",
+   "recorded": "2026-12-08T13:37:15Z",
+   "update": 13,
+   "v": "13-1337",
    "voices": [
     "emma",
     "boss"
