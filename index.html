@@ -478,7 +478,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-08T19:33:48Z",
+  "updated": "2026-12-09T07:13:36Z",
   "lastMaterial": "2026-12-08T17:44:01Z",
   "update": 14,
   "level": "Accelerate",
@@ -487,6 +487,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-09",
+   "title": "How every type of encryption works",
+   "body": "Added step-by-step 'How it works' sections to the ML-KEM, ML-DSA, FN-DSA, hash-based signature, HQC, AES, RSA and Diffie-Hellman explainers. New explainers on authenticated encryption (AES-GCM, ChaCha20-Poly1305), elliptic-curve signatures (ECDSA, EdDSA), code-based cryptography (Classic McEliece) and the broken candidates (SIKE, Rainbow). Added an at-a-glance list of every type to 'How the locks work' and a pointer from the standards section. Not a news update."
+  },
   {
    "date": "2026-12-08",
    "title": "Microsoft asks for limits on code-breaking AI; EBA survey shows few EU banks are ready",
@@ -1396,7 +1401,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "group": "basics",
    "title": "How the locks work: RSA, elliptic curves and the new methods compared",
    "short": "Every public-key lock rests on a maths puzzle that is quick to do and practically impossible to undo. The families differ only in which puzzle they use.",
-   "plain": "All public-key locks use a trapdoor: a calculation that is quick to do but practically impossible to reverse unless you hold a secret [^cf-ecc]. Each family uses a different puzzle as its trapdoor.\n\n**[[rsa|RSA]]: multiplying primes.** Multiply two huge prime numbers and publish the result. Anyone can lock a message with it, but only the holder of the two primes can unlock it. Its safety rests on how hard it is to split the big number back into its primes [^cf-ecc] [^rfc8017].\n\n**[[ecc|Elliptic curves]]: hops around a curve.** Start from a published point on a special curve and hop around it a secret number of times. Everyone can see where you landed. Working out how many hops you took is believed to be infeasible, and that hop count is the private key [^cf-ecc].\n\n**[[lattices|Lattices]] (ML-KEM, ML-DSA): noisy equations.** Take many simple equations and add a little random noise to each answer. Without the noise they are easy to solve; with it, recovering the secret is believed to be hard, even for a quantum computer [^fips203] [^cf-lattice].\n\n**[[hash-sigs|Hash-based signatures]] (SLH-DSA): fingerprints only.** These build signatures purely from one-way fingerprint functions. They are conservative and well understood, but the signatures are large [^fips205].\n\n**Error-correcting codes ([[hqc|HQC]]).** A backup lock built on error-correcting codes, a different maths family that has been used in information security for decades [^nist-hqc].\n\n**[[symmetric|Shared-key encryption]] (AES)** works differently again: one secret key both locks and unlocks, with no public half. It does the bulk of the work and is not significantly affected by quantum computers at suitable key sizes [^ncsc-qsc].",
+   "plain": "All public-key locks use a trapdoor: a calculation that is quick to do but practically impossible to reverse unless you hold a secret [^cf-ecc]. Each family uses a different puzzle as its trapdoor.\n\n**[[rsa|RSA]]: multiplying primes.** Multiply two huge prime numbers and publish the result. Anyone can lock a message with it, but only the holder of the two primes can unlock it. Its safety rests on how hard it is to split the big number back into its primes [^cf-ecc] [^rfc8017].\n\n**[[ecc|Elliptic curves]]: hops around a curve.** Start from a published point on a special curve and hop around it a secret number of times. Everyone can see where you landed. Working out how many hops you took is believed to be infeasible, and that hop count is the private key [^cf-ecc].\n\n**[[lattices|Lattices]] (ML-KEM, ML-DSA): noisy equations.** Take many simple equations and add a little random noise to each answer. Without the noise they are easy to solve; with it, recovering the secret is believed to be hard, even for a quantum computer [^fips203] [^cf-lattice].\n\n**[[hash-sigs|Hash-based signatures]] (SLH-DSA): fingerprints only.** These build signatures purely from one-way fingerprint functions. They are conservative and well understood, but the signatures are large [^fips205].\n\n**Error-correcting codes ([[hqc|HQC]]).** A backup lock built on error-correcting codes, a different maths family that has been used in information security for decades [^nist-hqc].\n\n**[[symmetric|Shared-key encryption]] (AES)** works differently again: one secret key both locks and unlocks, with no public half. It does the bulk of the work and is not significantly affected by quantum computers at suitable key sizes [^ncsc-qsc].\n\n**Every type, at a glance.** Shared-key: [[symmetric|AES]] and [[aead|authenticated encryption]]. Fingerprints: [[hash-functions|hash functions]]. Today's public-key: [[rsa|RSA]], [[diffie-hellman|Diffie-Hellman and X25519]], [[ecdsa|ECDSA and EdDSA]]. New standards: [[ml-kem|ML-KEM]], [[ml-dsa|ML-DSA]], [[fn-dsa|FN-DSA]], [[hash-sigs|SLH-DSA, LMS and XMSS]], [[hqc|HQC]]. Others: [[code-based|Classic McEliece]], [[broken-pqc|the broken candidates SIKE and Rainbow]], and [[qkd|quantum key distribution]], which uses physics rather than maths. Each explainer has a step-by-step 'How it works' in its deep dive.",
    "bank": "**Why the difference matters.** RSA and elliptic curves rest on related puzzles, and a large quantum computer would make both easy to solve [^ncsc-qsc]. The new methods rest on puzzles for which no efficient quantum attack is known [^nist-news].\n\nBecause each family rests on a different puzzle, a breakthrough against one does not automatically break the others. That is why NIST chose backups built on different maths: SLH-DSA behind ML-DSA, and HQC behind ML-KEM [^nist-news] [^nist-hqc]. It is also why a reported elliptic-curve weakness need not affect RSA or the new standards [^theblock-ecc] [^nist-stmt].\n\nThe practical cost of the new locks is size. An ML-KEM public key is about 37 times larger than an X25519 key, and an ML-DSA signature is nearly ten times an RSA-2048 signature [^cf-lattice] [^rfc7748] [^oqs-mldsa] [^rfc8017]. Old devices, cards and network links may struggle.",
    "deep": "**RSA in more detail.** The public key is a modulus n, the product of secret primes, plus an exponent e. Locking computes c = m^e mod n. Unlocking computes m = c^d mod n, and d can only be worked out by someone who knows the primes [^rfc8017].\n\n**Elliptic curves in more detail.** The points satisfy y² = x³ + ax + b, using whole numbers that wrap around at a prime. To 'add' two points, draw a line through them, find where it meets the curve again, and reflect that point [^cf-ecc]. Repeating this k times from a public starting point gives the public key. Recovering k is the elliptic-curve discrete logarithm problem [^cf-ecc]. For well-chosen curves the rho method, the benchmark attack, needs roughly 0.886 times the square root of the number of points [^safecurves-rho].\n\n**Why elliptic-curve keys are shorter.** Per bit, a well-chosen curve is much harder to attack than RSA. NIST rates RSA-2048 alongside a 224–255-bit curve (112 bits of security), and RSA-3072 alongside a 256–383-bit curve (128 bits) [^sp800-57]. Cloudflare's illustration: breaking a 228-bit RSA key takes less energy than boiling a teaspoon of water; a 228-bit curve key, enough to boil all the water on Earth [^cf-ecc].\n\n**Lattices in more detail.** The public key is a random matrix A and t = A·s + e, where s is the secret and e is small noise [^cf-lattice]. Without e, school algebra (Gaussian elimination) would recover s; with it, the task is the Learning With Errors problem [^cf-lattice] [^fips203]. ML-KEM uses a structured 'module' version with polynomials for speed [^fips203] [^cf-lattice]. There is no mathematical proof of hardness; parameters are set so the best known classical and quantum attacks are out of reach [^cf-lattice]. A November 2026 theoretical quantum attack on some structured lattice problems does not threaten the standardised sizes, according to the NCSC [^ncsc-lattice].\n\n**Hash-based signatures in more detail.** SLH-DSA's security relies on the presumed difficulty of finding inputs that produce a given hash output [^fips205]. Public keys are tiny (32 or 64 bytes), but signatures run from 7,856 to 49,856 bytes [^fips205].\n\n**Sizes compared.** ML-KEM-768: public key 1,184 bytes, ciphertext 1,088 bytes [^cf-lattice]; X25519 keys are 32 bytes [^rfc7748]. ML-DSA-44: public key 1,312 bytes, signature 2,420 bytes [^oqs-mldsa]; an RSA-2048 signature is the length of its modulus, 256 bytes [^rfc8017].\n\n**What a quantum computer changes.** Factoring and discrete logarithms \"would be easy to solve\" on a large quantum computer, which breaks RSA and elliptic curves alike [^ncsc-qsc]. Shared-key encryption such as AES is not significantly affected with suitable key sizes [^ncsc-qsc]. The new standards were chosen because their maths problems are believed to stymie both ordinary and quantum computers [^nist-news].",
    "related": [
@@ -1408,7 +1413,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "hqc",
     "symmetric",
     "shor",
-    "kem"
+    "kem",
+    "aead",
+    "ecdsa",
+    "ml-dsa",
+    "fn-dsa",
+    "code-based",
+    "broken-pqc",
+    "diffie-hellman",
+    "hash-functions"
    ],
    "aliases": [
     "discrete logarithm",
@@ -1423,8 +1436,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "One secret key both locks and unlocks. Largely safe if keys are long enough.",
    "plain": "Both sides hold the same key. The standard recipe is AES. It encrypts databases, backups and the bulk of every connection after it starts.\n\nQuantum computers only weaken it modestly: in effect they halve its strength, so 256-bit keys stay safe [^encon].",
    "bank": "Data at rest is mostly fine at AES-256. The catch: the keys for it are often delivered or wrapped using public-key locks, so they are still in scope.",
-   "deep": "Grover's quantum algorithm gives a square-root speed-up on brute-force key search, so 128-bit keys behave more like 64-bit against an ideal quantum attacker; in practice it parallelises poorly. [[cnsa2|CNSA 2.0]] requires AES-256 [^konfirmity].\n\nIn July 2026 an AI-assisted result sped up key recovery for a reduced-round AES (fewer scrambling rounds than real AES uses); Anthropic said it did not affect production systems [^thn-confirm].",
+   "deep": "**How it works, step by step.**\n\nAES scrambles data in fixed blocks of 128 bits. Keys are 128, 192 or 256 bits, with 10, 12 or 14 rounds of scrambling respectively [^fips197].\n\nEach round does four simple steps [^fips197]:\n\n**SubBytes:** swaps every byte for another, using a fixed lookup table.\n\n**ShiftRows:** slides the rows of the 4×4 block of bytes by different amounts.\n\n**MixColumns:** blends the bytes within each column (skipped in the last round).\n\n**AddRoundKey:** mixes in a round key derived from the main key.\n\nRepeating these rounds spreads every bit of the key and data across the whole block. On its own AES only scrambles; in practice it is used in an [[aead|authenticated mode]] such as GCM so tampering is also detected [^sp800-38d].\n\nGrover's quantum algorithm gives a square-root speed-up on brute-force key search, so 128-bit keys behave more like 64-bit against an ideal quantum attacker; in practice it parallelises poorly. [[cnsa2|CNSA 2.0]] requires AES-256 [^konfirmity].\n\nIn July 2026 an AI-assisted result sped up key recovery for a reduced-round AES (fewer scrambling rounds than real AES uses); Anthropic said it did not affect production systems [^thn-confirm].",
    "related": [
+    "aead",
     "how-it-works",
     "encryption",
     "cnsa2",
@@ -1440,13 +1454,34 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "symmetric encryption"
    ]
   },
+  "aead": {
+   "group": "basics",
+   "title": "Authenticated encryption (AES-GCM, ChaCha20-Poly1305)",
+   "short": "Shared-key encryption that both hides data and proves it has not been changed.",
+   "plain": "Scrambling alone is not enough: an attacker could alter encrypted data without reading it. Authenticated encryption adds a short tag, a tamper seal, that the receiver checks before trusting anything [^sp800-38d] [^rfc8439].\n\nThe two common designs are AES-GCM and ChaCha20-Poly1305. Almost every secure connection, including bank websites and apps, uses one of them for the bulk of the data.",
+   "bank": "These are not at risk from quantum computers at proper key sizes; the post-quantum change is in the [[key-exchange|key exchange]] that sets up their keys [^ncsc-qsc]. Check that systems use them, not older modes without a tamper seal.",
+   "deep": "**How it works, step by step.**\n\n**AES-GCM.** GCM is a mode for running a block cipher such as AES that provides confidentiality and authenticity together. Its relative GMAC only produces the seal, for data that is not encrypted [^sp800-38d].\n\n**ChaCha20-Poly1305.** ChaCha20 is a stream cipher with a 256-bit key: it turns the key, a 96-bit one-off number and a counter into a stream of random-looking bytes, mixed with the data using 20 rounds of simple additions, swaps and rotations [^rfc8439]. Poly1305 then computes a 16-byte tag over the encrypted data. A fresh key for the tag is drawn from ChaCha20 for every message [^rfc8439].\n\n**Why two?** ChaCha20 is about three times as fast as AES on devices without AES hardware, and easy to write without timing leaks [^rfc8439].",
+   "related": [
+    "symmetric",
+    "encryption",
+    "tls",
+    "hash-functions"
+   ],
+   "aliases": [
+    "AES-GCM",
+    "ChaCha20-Poly1305",
+    "ChaCha20",
+    "authenticated encryption",
+    "GCM"
+   ]
+  },
   "rsa": {
    "group": "basics",
    "title": "RSA",
    "short": "The best-known public-key lock, based on how hard it is to split a huge number into its two prime factors.",
    "plain": "Multiplying two big prime numbers is easy; working backwards from the result is extraordinarily hard for ordinary computers. RSA-2048 (keys 2,048 bits long) is the common standard.\n\nA large quantum computer running [[shor|Shor's algorithm]] could do the reverse in days.",
    "bank": "Still everywhere in older systems, HSMs, certificates and partner links. It is not on the NSA's December inventory watch-list, unlike several curve-based methods [^cyble].",
-   "deep": "Resource estimates for breaking RSA-2048 have collapsed: about 20 million qubits in 2019; under 1 million in 2025 [^gidney]; about 72,000 in Iceberg Quantum's October 2026 design [^pinnacle]; and 22,593 'cat' qubits in Alice & Bob's October 2026 estimate [^alicebob]. These assume error rates and machine sizes not yet built.\n\nNSA guidance accepts RSA-3072 as an interim baseline where post-quantum is not ready [^konfirmity]. NIST plans to deprecate RSA and elliptic-curve algorithms after 2030 [^cyble].\n\nIn December 2026 the FT, citing two people, reported that the AI labs' findings did not break RSA-2048 [^decrypt-rsa]; this has not been officially confirmed [^claims-reuters].",
+   "deep": "**How it works, step by step.**\n\n**1. Keys.** Pick two large secret primes and multiply them to get the modulus n. Choose a public exponent e; the matching private exponent d can be worked out only by someone who knows the primes [^rfc8017].\n\n**2. Locking.** Turn the message into a number m and compute c = m^e mod n [^rfc8017].\n\n**3. Unlocking.** Compute m = c^d mod n [^rfc8017].\n\n**4. Signing.** Use the operations the other way round: the private key produces a signature as long as the modulus (256 bytes for RSA-2048), and anyone can check it with the public key [^rfc8017]. Real systems wrap the maths in padding schemes, OAEP for encryption and PSS for signatures, defined in the same standard [^rfc8017].\n\nResource estimates for breaking RSA-2048 have collapsed: about 20 million qubits in 2019; under 1 million in 2025 [^gidney]; about 72,000 in Iceberg Quantum's October 2026 design [^pinnacle]; and 22,593 'cat' qubits in Alice & Bob's October 2026 estimate [^alicebob]. These assume error rates and machine sizes not yet built.\n\nNSA guidance accepts RSA-3072 as an interim baseline where post-quantum is not ready [^konfirmity]. NIST plans to deprecate RSA and elliptic-curve algorithms after 2030 [^cyble].\n\nIn December 2026 the FT, citing two people, reported that the AI labs' findings did not break RSA-2048 [^decrypt-rsa]; this has not been officially confirmed [^claims-reuters].",
    "related": [
     "how-it-works",
     "ecc",
@@ -1470,6 +1505,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "bank": "Much modern web, mobile and API traffic uses it. Since December 2026 it is the main focus of the AI-found weaknesses, according to press reports [^theblock-ecc].",
    "deep": "The NSA's December advisory asks organisations to inventory DSA, elliptic curves other than P-384 or P-521, EdDSA, older Diffie-Hellman groups and pairing-based cryptography; RSA is not on that list [^cyble]. Cryptographer Filippo Valsorda reads this as pointing at [[p-256|P-256]] and X25519; that is unconfirmed [^cyble].\n\nInterim advice where post-quantum is unavailable: prefer P-384 over P-256 and X25519, and use [[hybrid|hybrid]] key exchange [^cyble].\n\nOn 7 December the New York Times reported that the AI-found weakness is in elliptic-curve cryptography; some sources said it needs no quantum computer, one that only a weaker version is affected [^theblock-ecc] [^sbs-ecc]. This is unconfirmed by officials or the companies [^gizmodo-ecc].",
    "related": [
+    "ecdsa",
     "how-it-works",
     "p-256",
     "rsa",
@@ -1482,13 +1518,30 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    "aliases": [
     "ECC",
-    "ECDSA",
-    "EdDSA",
-    "Ed25519",
     "elliptic-curve cryptography",
     "elliptic curves",
     "elliptic-curve",
     "elliptic curve"
+   ]
+  },
+  "ecdsa": {
+   "group": "basics",
+   "title": "Elliptic-curve signatures (ECDSA, EdDSA)",
+   "short": "Today's most common digital signatures, built on elliptic curves. The new ML-DSA and SLH-DSA will replace them.",
+   "plain": "ECDSA and EdDSA use elliptic-curve maths to sign messages and certificates. NIST's current signature standard, FIPS 186-5, approves three methods: RSA, ECDSA and EdDSA; the older DSA is kept only to check existing signatures [^fips186-5].\n\nEd25519, the most common EdDSA version, has 32-byte public keys and 64-byte signatures [^rfc8032].",
+   "bank": "They protect website certificates, app sign-in, payments messages and software updates. Like all elliptic-curve methods, a large [[quantum-computer|quantum computer]] would break them, and [[p-256|P-256]] is under particular scrutiny in 2026 [^ncsc-qsc] [^google-chrome].",
+   "deep": "**How it works, step by step.**\n\n**ECDSA.** The private key is a secret number; the public key is the point reached by 'hopping' that many times from a fixed starting point on the curve [^cf-ecc]. Each signature needs a fresh secret random value, k. Even slight bias in how k is chosen can be turned into an attack [^rfc6979]. RFC 6979 removes this risk by deriving k deterministically from the private key and the message [^rfc6979].\n\n**EdDSA.** Designed to avoid those pitfalls: signatures are deterministic by default, so no random number is needed when signing; it is fast and resists side-channel leaks [^rfc8032].\n\nThe post-quantum replacements are [[ml-dsa|ML-DSA]], [[hash-sigs|SLH-DSA]] and, later, [[fn-dsa|FN-DSA]] [^nist-news].",
+   "related": [
+    "ecc",
+    "signatures",
+    "p-256",
+    "ml-dsa",
+    "how-it-works"
+   ],
+   "aliases": [
+    "ECDSA",
+    "EdDSA",
+    "Ed25519"
    ]
   },
   "p-256": {
@@ -1736,10 +1789,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "ml-kem": {
    "group": "fix",
    "title": "ML-KEM",
-   "short": "The new standard lock for agreeing secret keys (key exchange).",
-   "plain": "Formerly called Kyber, ML-KEM is based on [[lattices|lattice]] maths. It comes in three sizes (512, 768, 1024). The NSA's [[cnsa2|CNSA 2.0]] specifies the largest [^konfirmity].",
-   "bank": "Usually deployed first as a [[hybrid|hybrid]] with X25519, which most browsers already do.",
-   "deep": "Anthropic's November 2026 papers give a theoretical quantum attack on some module-lattice problems; CIRG still calls ML-KEM and ML-DSA two of the strongest public-key algorithms available, and found no improvement in classical attacks [^thn-lattice]. The standards use ring degree 256 and grow the module rank for higher security, for which the new attack remains exponentially costly [^cso].",
+   "short": "The new standard lock for agreeing secret keys. It hides a fresh key inside a set of deliberately noisy equations.",
+   "plain": "Formerly called Kyber, ML-KEM is the main new standard for setting up a shared secret key over an open network [^fips203] [^nist-news]. It is a [[kem|key encapsulation mechanism]]: one side wraps a fresh random secret using the other side's public key, and only the private-key holder can unwrap it [^fips203].\n\nAn analogy: the public key is a huge set of equations with a little random noise added to every answer. Without the noise anyone could solve them; with it, finding the secret is believed to be hard even for a [[quantum-computer|quantum computer]] [^fips203-doc] [^cf-lattice].\n\nIt comes in three sizes, ML-KEM-512, 768 and 1024; NIST recommends 768 as the default [^fips203-doc]. The NSA's [[cnsa2|CNSA 2.0]] specifies 1024 [^konfirmity].",
+   "bank": "It is the lock that protects bank traffic from [[hndl|harvest now, decrypt later]]. Browsers, cloud providers and VPNs already offer it in [[hybrid|hybrid]] mode alongside X25519 [^konfirmity]. Its keys are much bigger than today's: 1,184 bytes for ML-KEM-768 against 32 bytes for X25519, which can trouble old network devices [^fips203-doc] [^rfc7748].",
+   "deep": "**How it works, step by step.**\n\n**1. Key generation.** The owner expands a short random seed into a large public grid of numbers, called matrix A. It picks a secret s and small noise e, both made of small numbers, and publishes t = A·s + e together with the seed. The private key is s [^fips203-doc].\n\n**2. Encapsulation (the sender).** The sender picks a random 32-byte value m and derives the shared key and some fresh randomness from it. Using that randomness it computes two values, u and v, from A and t, adds its own small noise, and hides m inside v. The pair (u, v) is the ciphertext it sends [^fips203-doc].\n\n**3. Decapsulation (the receiver).** Using s, the receiver computes v minus s times u. The noise terms are small, so after rounding only m is left [^fips203-doc]. It then re-derives the shared key from m.\n\n**4. The safety check.** The receiver re-encrypts m and checks it gets exactly the same ciphertext. If not, it does not report an error: it returns a random-looking key instead, so an attacker sending tampered messages learns nothing. NIST calls this implicit rejection [^fips203-doc].\n\n**The numbers.** All three sizes use polynomials of 256 coefficients, with arithmetic that wraps around at 3,329 [^fips203-doc]. The size is set by how many polynomials sit in each row and column of the grid: two, three or four [^fips203-doc]. The shared key is always 32 bytes [^fips203-doc].\n\n**Sizes in bytes (public key / ciphertext):** ML-KEM-512, 800 / 768; ML-KEM-768, 1,184 / 1,088; ML-KEM-1024, 1,568 / 1,568. They meet NIST security categories 1, 3 and 5 [^fips203-doc].\n\n**Why a quantum computer does not help.** Its security rests on the Module Learning With Errors problem: recovering a secret from many noisy equations [^fips203-doc]. No efficient quantum attack on it is known [^nist-news]. Parameters are set so the best known classical and quantum attacks are out of reach, though there is no mathematical proof [^cf-lattice].\n\nAnthropic's November 2026 papers give a theoretical quantum attack on some module-lattice problems; CIRG still calls ML-KEM and ML-DSA two of the strongest public-key algorithms available, and found no improvement in classical attacks [^thn-lattice]. The standards use ring degree 256 and grow the module rank for higher security, for which the new attack remains exponentially costly [^cso].",
    "related": [
     "how-it-works",
     "lattices",
@@ -1764,7 +1817,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The new standard digital signature.",
    "plain": "Formerly Dilithium; also [[lattices|lattice]]-based. Used for certificates, documents and software signing. CNSA 2.0 specifies ML-DSA-87 [^konfirmity].",
    "bank": "Signatures are much larger than today's, which matters for certificates, smart cards and constrained devices.",
-   "deep": "Same mathematical family and the same assessment as [[ml-kem|ML-KEM]] after Anthropic's lattice papers [^thn-lattice]. For long-lived roots of trust, conservative [[hash-sigs|hash-based]] signatures are an alternative.",
+   "deep": "**How it works, step by step.**\n\n**1. Keys.** Like ML-KEM, the public key is a noisy set of equations: a public grid A and t = A·s1 + s2, where s1 and s2 are short secrets. Part of t is dropped to save space [^fips204-doc].\n\n**2. Signing.** The signer picks a random masking value y and computes w = A·y. It hashes the message together with the top part of w to get a small challenge c, then computes z = y + c·s1 [^fips204-doc].\n\n**3. Reject and retry.** If z, or certain related values, fall outside safe bounds, z could leak clues about the secret. The signer throws that attempt away and tries again with a new y. This is called Fiat-Shamir with aborts [^fips204-doc].\n\n**4. Verifying.** The checker uses z and the public key to rebuild an approximation of w, recomputes the challenge, and accepts only if it matches and z is small [^fips204-doc].\n\n**Sizes in bytes (public key / signature):** ML-DSA-44, 1,312 / 2,420; ML-DSA-65, 1,952 / 3,309; ML-DSA-87, 2,592 / 4,627. They meet NIST security categories 2, 3 and 5 [^fips204-doc]. Security rests on module lattice problems, MLWE and a variant of Module SIS [^fips204-doc].\n\nSame mathematical family and the same assessment as [[ml-kem|ML-KEM]] after Anthropic's lattice papers [^thn-lattice]. For long-lived roots of trust, conservative [[hash-sigs|hash-based]] signatures are an alternative.",
    "related": [
     "signatures",
     "lattices",
@@ -1786,7 +1839,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "Conservative signatures that rely only on well-understood fingerprint functions.",
    "plain": "They are slower and bigger, but their security rests on very old, well-studied maths. That makes them attractive for things that must be trusted for decades.",
    "bank": "Good fit for firmware, HSMs and root certificates.",
-   "deep": "SLH-DSA (FIPS 205) is stateless; LMS and XMSS are stateful (the signer must never reuse a one-time key), which suits firmware signing [^konfirmity].",
+   "deep": "**How it works, step by step.**\n\n**The building block: a one-time signature.** A one-time signature, called WOTS+ in the standards, is built purely from hash functions, and each such key can safely sign only once [^fips205].\n\n**Many keys, one public key: Merkle trees.** Thousands of one-time public keys are hashed together in pairs, then pairs of pairs, up to a single root. The root is the public key. A signature carries the one-time signature plus the path of hashes that links it to the root [^fips205].\n\n**Stateful schemes (LMS, XMSS).** The signer must track which one-time keys it has used and never reuse one. NIST says their security depends on careful state management, and keys must be generated and used inside hardware modules that do not let secrets out [^sp800-208].\n\n**Stateless SLH-DSA.** A tree of trees (a hypertree) holds a vast number of few-time keys. Part of each message's hash picks which key to use, so the signer keeps no record between signatures [^fips205].\n\n**Sizes:** public keys of 32 or 64 bytes, but signatures from 7,856 to 49,856 bytes [^fips205]. Security rests only on the difficulty of reversing a hash function [^fips205].\n\nSLH-DSA (FIPS 205) is stateless; LMS and XMSS are stateful (the signer must never reuse a one-time key), which suits firmware signing [^konfirmity].",
    "related": [
     "how-it-works",
     "signatures",
@@ -2154,7 +2207,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The classic method for two parties to agree a secret key over a public line without ever sending it.",
    "plain": "Each side mixes a private value with public information and swaps the result; both end up with the same secret, while an eavesdropper cannot work it out. ECDH is the elliptic-curve version; X25519 is the most common one.\n\nA large quantum computer could undo it, which is why it is being replaced by [[kem|key encapsulation]] methods such as ML-KEM.",
    "bank": "Diffie-Hellman variants protect most VPN and web sessions. Older 'finite-field' groups are on the NSA's December inventory list [^cyble].",
-   "deep": "In TLS 1.3 the ephemeral variant (ECDHE) gives 'forward secrecy': stealing a server's long-term key later does not unlock past sessions. It does not protect against a future quantum computer that attacks each recorded exchange directly.",
+   "deep": "**How it works, step by step.**\n\n**1.** Both sides agree a public starting point on a curve. **2.** Each picks a secret number and sends the point it reaches by 'hopping' that many times. **3.** Each then hops its own secret number of times from the other's point; both arrive at the same place, which becomes the shared key [^cf-ecc].\n\nAn eavesdropper sees both public points but would need one of the secret numbers, which means solving the elliptic-curve discrete logarithm problem [^cf-ecc]. In X25519 every input and output is a 32-byte string [^rfc7748].\n\nIn TLS 1.3 the ephemeral variant (ECDHE) gives 'forward secrecy': stealing a server's long-term key later does not unlock past sessions. It does not protect against a future quantum computer that attacks each recorded exchange directly.",
    "related": [
     "key-exchange",
     "x25519",
@@ -2195,16 +2248,55 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "NIST's chosen backup to ML-KEM, built on different maths in case lattices turn out to be weaker than thought.",
    "plain": "HQC is a key-encapsulation method based on error-correcting codes rather than [[lattices|lattices]]. NIST picked it in March 2025 so there is a fallback if a weakness is found in ML-KEM [^nist-hqc].",
    "bank": "Not for use yet. ML-KEM remains the recommended choice; HQC is the insurance policy. Crypto-agility planning should assume a swap to HQC could one day be needed.",
-   "deep": "NIST said it expected a draft standard within about a year of selection and a final standard in 2027 [^nist-hqc]. Its keys and ciphertexts are larger than ML-KEM's.",
+   "deep": "**How it works, step by step.**\n\nHQC (Hamming Quasi-Cyclic) uses error-correcting codes, the maths that lets a scratched disc still play [^nist-ir8545].\n\n**1. Encrypting.** The message is encoded with a public error-correcting code, then hidden using the public key and random low-weight noise; the ciphertext combines these pieces [^nist-ir8545].\n\n**2. Decrypting.** The key holder uses the secret key, then the public code's decoder removes the noise and recovers the message [^nist-ir8545].\n\n**Sizes in bytes (public key / ciphertext):** hqc-128, 2,249 / 4,497; hqc-192, 4,522 / 9,042; hqc-256, 7,245 / 14,485 [^nist-ir8545]. Larger and slower than ML-KEM, but built on different maths, which is the point of a backup [^nist-hqc].\n\nNIST said it expected a draft standard within about a year of selection and a final standard in 2027 [^nist-hqc]. Its keys and ciphertexts are larger than ML-KEM's.",
    "related": [
     "how-it-works",
     "ml-kem",
     "kem",
     "crypto-agility",
-    "lattices"
+    "lattices",
+    "code-based"
    ],
    "aliases": [
     "HQC"
+   ]
+  },
+  "code-based": {
+   "group": "fix",
+   "title": "Code-based cryptography (Classic McEliece)",
+   "short": "Locks built on error-correcting codes. Very old and well studied, but with huge public keys.",
+   "plain": "Code-based schemes hide a message by adding deliberate errors that only the key holder can correct. [[hqc|HQC]], NIST's backup to ML-KEM, is one [^nist-ir8545].\n\nClassic McEliece is the best-known older design. Its ciphertexts are tiny, but its public keys run from about 261 KB to 1.36 MB [^nist-ir8545].",
+   "bank": "NIST chose not to standardise Classic McEliece, doubting it would be widely used; it is being considered by the international standards body ISO instead [^nist-ir8545]. Expect it only in niche uses where keys rarely change.",
+   "deep": "NIST's fourth round compared BIKE, Classic McEliece, HQC and SIKE, and HQC was the only one selected [^nist-ir8545]. NIST said it did not find the case for standardising Classic McEliece compelling, and that two parallel standards could create incompatible versions; it may later base a standard on the ISO one [^nist-ir8545].",
+   "related": [
+    "hqc",
+    "kem",
+    "ml-kem"
+   ],
+   "aliases": [
+    "Classic McEliece",
+    "code-based cryptography",
+    "code-based"
+   ]
+  },
+  "broken-pqc": {
+   "group": "fix",
+   "title": "Candidates that were broken (SIKE, Rainbow)",
+   "short": "Two promising post-quantum designs were broken on ordinary computers in 2022. It is why diversity and crypto-agility matter.",
+   "plain": "**SIKE** (isogeny-based, a key exchange using maps between elliptic curves) reached NIST's fourth round. In 2022 researchers recovered its keys in about ten minutes on a single processor core [^sidh-break]. NIST eliminated it as insecure [^nist-ir8545].\n\n**Rainbow** (multivariate, a signature built on systems of quadratic equations) was a finalist. In 2022 one researcher recovered its keys in about 53 hours on a standard laptop [^rainbow-break].",
+   "bank": "Neither break needed a quantum computer. New maths can fail suddenly, which is why NIST picked backups on different maths and why banks should build [[crypto-agility|crypto-agility]] [^nist-hqc] [^nist-news].",
+   "deep": "The SIKE attack, by Wouter Castryck and Thomas Decru, broke the level-1 parameter set SIKEp434 [^sidh-break]. The SIKE team acknowledged the break and attempts to patch it did not hold [^nist-ir8545].\n\nThe Rainbow attack, by Ward Beullens, made key recovery practical for the lowest security level [^rainbow-break]. Neither scheme was standardised. The standardised ML-KEM, ML-DSA and SLH-DSA are built on different problems.",
+   "related": [
+    "crypto-agility",
+    "ai-cryptanalysis",
+    "pqc",
+    "lattices"
+   ],
+   "aliases": [
+    "SIKE",
+    "SIDH",
+    "Rainbow",
+    "isogeny-based"
    ]
   },
   "fn-dsa": {
@@ -2213,7 +2305,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "A forthcoming NIST signature standard with the smallest post-quantum signatures. Not final yet.",
    "plain": "FN-DSA is based on the Falcon algorithm. Its signatures are much smaller than [[ml-dsa|ML-DSA]]'s, which helps where space is tight, such as certificate chains and small devices.",
    "bank": "Worth tracking for certificates and constrained devices, but do not deploy in production until the standard is final and validated.",
-   "deep": "The draft FIPS 206 was submitted for approval in August 2025, with a final version expected late 2026 or early 2027 [^fn-dsa]. It is harder to implement safely than ML-DSA because it relies on precise floating-point arithmetic.",
+   "deep": "**How it works, step by step.**\n\nFN-DSA is based on Falcon, which combines three ideas: hash-and-sign, NTRU lattices and fast Fourier sampling [^falcon-spec].\n\n**1. Keys.** The secret key is a pair of short polynomials. The public key is a single polynomial h computed from them, which keeps it compact [^falcon-spec].\n\n**2. Signing.** The message and a random salt are hashed into a target. Using the secret key, the signer finds a pair of short polynomials that hit the target. A recursive sampler adds carefully shaped random noise so signatures never reveal the secret [^falcon-spec].\n\n**3. Verifying.** Anyone can check that the pair is short and hits the target, using only h [^falcon-spec].\n\n**Sizes in bytes (public key / signature):** Falcon-512, 897 / 666; Falcon-1024, 1,793 / 1,280: the smallest of the lattice signatures [^falcon-spec]. The catch: signing uses floating-point arithmetic, which is hard to do safely on devices without a floating-point unit [^falcon-spec].\n\nThe draft FIPS 206 was submitted for approval in August 2025, with a final version expected late 2026 or early 2027 [^fn-dsa]. It is harder to implement safely than ML-DSA because it relies on precise floating-point arithmetic.",
    "related": [
     "ml-dsa",
     "signatures",
@@ -4001,6 +4093,110 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "8 Dec 2026",
    "url": "https://theblock.co/news/ecosystems/2026-12-08-bitcoin-developers-post-quantum-upgrade-proposal-451186",
    "tag": "Secondary"
+  },
+  {
+   "id": "fips203-doc",
+   "pub": "NIST",
+   "title": "FIPS 203: Module-Lattice-Based Key-Encapsulation Mechanism Standard (full text)",
+   "date": "Aug 2024",
+   "url": "https://nvlpubs.nist.gov/nistpubs/fips/nist.fips.203.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "fips204-doc",
+   "pub": "NIST",
+   "title": "FIPS 204: Module-Lattice-Based Digital Signature Standard (full text)",
+   "date": "Aug 2024",
+   "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.204.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "fips197",
+   "pub": "NIST",
+   "title": "FIPS 197 (update 1): Advanced Encryption Standard (AES)",
+   "date": "May 2023",
+   "url": "https://nvlpubs.nist.gov/nistpubs/FIPS/NIST.FIPS.197-upd1.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "sp800-38d",
+   "pub": "NIST",
+   "title": "SP 800-38D: Galois/Counter Mode (GCM) and GMAC",
+   "date": "Nov 2007",
+   "url": "https://csrc.nist.gov/pubs/sp/800/38/d/final",
+   "tag": "Primary"
+  },
+  {
+   "id": "rfc8439",
+   "pub": "IETF (RFC 8439)",
+   "title": "ChaCha20 and Poly1305 for IETF Protocols",
+   "date": "Jun 2018",
+   "url": "https://www.rfc-editor.org/rfc/rfc8439",
+   "tag": "Primary"
+  },
+  {
+   "id": "fips186-5",
+   "pub": "NIST",
+   "title": "NIST releases FIPS 186-5 (Digital Signature Standard) and SP 800-186",
+   "date": "3 Feb 2023",
+   "url": "https://csrc.nist.gov/news/2023/nist-releases-fips-186-5-and-sp-800-186",
+   "tag": "Primary"
+  },
+  {
+   "id": "rfc8032",
+   "pub": "IETF (RFC 8032)",
+   "title": "Edwards-Curve Digital Signature Algorithm (EdDSA)",
+   "date": "Jan 2017",
+   "url": "https://datatracker.ietf.org/doc/html/rfc8032",
+   "tag": "Primary"
+  },
+  {
+   "id": "rfc6979",
+   "pub": "IETF (RFC 6979)",
+   "title": "Deterministic usage of DSA and ECDSA",
+   "date": "Aug 2013",
+   "url": "https://datatracker.ietf.org/doc/html/rfc6979",
+   "tag": "Primary"
+  },
+  {
+   "id": "sp800-208",
+   "pub": "NIST",
+   "title": "Stateful hash-based signature schemes: SP 800-208",
+   "date": "29 Oct 2020",
+   "url": "https://csrc.nist.gov/news/2020/stateful-hash-based-signature-schemes-sp-800-208",
+   "tag": "Primary"
+  },
+  {
+   "id": "falcon-spec",
+   "pub": "Falcon team",
+   "title": "Falcon: Fast-Fourier lattice-based compact signatures over NTRU (specification)",
+   "date": "2020",
+   "url": "https://falcon-sign.info/falcon.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "nist-ir8545",
+   "pub": "NIST",
+   "title": "IR 8545: Status report on the fourth round of the NIST PQC process",
+   "date": "Mar 2025",
+   "url": "https://nvlpubs.nist.gov/nistpubs/ir/2025/NIST.IR.8545.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "sidh-break",
+   "pub": "Castryck and Decru (IACR ePrint 2022/975)",
+   "title": "An efficient key recovery attack on SIDH",
+   "date": "Jul 2022",
+   "url": "https://eprint.iacr.org/2022/975",
+   "tag": "Primary"
+  },
+  {
+   "id": "rainbow-break",
+   "pub": "Beullens (IACR ePrint 2022/214)",
+   "title": "Breaking Rainbow takes a weekend on a laptop",
+   "date": "Feb 2022",
+   "url": "https://eprint.iacr.org/2022/214",
+   "tag": "Primary"
   }
  ],
  "teams": {
@@ -4864,7 +5060,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  },
  "standards": {
-  "lead": "**[[nist|NIST]] writes the rulebook for everyone; [[cnsa2|CNSA 2.0]] is the NSA's stricter subset of it for US national-security systems.** NSA chose the CNSA 2.0 algorithms from those NIST selected, so it adds no new maths: it narrows the menu to the strongest settings and attaches hard dates [^cnsa-faq].",
+  "lead": "**[[nist|NIST]] writes the rulebook for everyone; [[cnsa2|CNSA 2.0]] is the NSA's stricter subset of it for US national-security systems.** NSA chose the CNSA 2.0 algorithms from those NIST selected, so it adds no new maths: it narrows the menu to the strongest settings and attaches hard dates [^cnsa-faq]. For how each algorithm works, see [[how-it-works|how the locks work]].",
   "rows": [
    [
     "Who sets it",
