@@ -97,6 +97,7 @@ header .stamp b{color:var(--on-brand)}
 .status p{font-size:15px}
 .status .sub{color:var(--on-brand-muted);font-size:13.5px}
 header .deck.clamp{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+header .deck.clamp{cursor:pointer}
 .deckmore{font:600 13px var(--body);background:none;border:0;padding:2px 0;margin-top:-4px;color:var(--warm-on-brand);cursor:pointer;justify-self:start;align-self:flex-start}
 .jump{position:sticky;top:env(safe-area-inset-top,0px);z-index:8;margin:-12px 0 -16px}
 .jump details{background:var(--surface);border:1px solid var(--line);border-radius:14px;box-shadow:var(--shadow)}
@@ -5312,12 +5313,13 @@ $('deck').textContent=M.deck;
 $('stamp').innerHTML=`Last updated <b>${fmtDate(M.updated)}</b> · Update ${esc(M.update)}`;
 $('refresh').addEventListener('click',()=>{const b=$('refresh');b.classList.add('spin');b.disabled=true;const u=new URL(location.href);u.searchParams.set('r',Date.now());u.hash='';location.replace(u.toString())});
 $('status').innerHTML=`<summary><span class="lvl"><small>Status</small>${esc(M.level)}</span><span class="more">Details</span></summary><div class="sbody"><p>${inl(M.statusLine)}</p><p class="sub">${esc(M.levelNote)}. ${esc(M.statusSub)}</p></div>`;
-/* headline statement: shown in full on first read (and whenever it changes), then folded to two lines */
-{const dk=$('deck'),bt=$('deckmore');let h=0;for(const c of String(M.deck))h=(h*31+c.charCodeAt(0))|0;h=String(h);
- let seen=null;try{seen=localStorage.getItem('pqc-deck-read')}catch(e){}
- if(seen===h){dk.classList.add('clamp');requestAnimationFrame(()=>{if(dk.scrollHeight>dk.clientHeight+2){bt.hidden=false;bt.setAttribute('aria-expanded','false')}else dk.classList.remove('clamp')})}
- try{localStorage.setItem('pqc-deck-read',h)}catch(e){}
- bt.addEventListener('click',()=>{const c=dk.classList.toggle('clamp');bt.textContent=c?'Read more':'Show less';bt.setAttribute('aria-expanded',String(!c))});}
+/* headline statement: always starts as a two-line teaser; tap the teaser or "Read more" to expand */
+{const dk=$('deck'),bt=$('deckmore');
+ const set=c=>{dk.classList.toggle('clamp',c);bt.textContent=c?'Read more':'Show less';bt.setAttribute('aria-expanded',String(!c));dk.title=c?'Tap to read more':''};
+ set(true);
+ requestAnimationFrame(()=>{if(dk.scrollHeight>dk.clientHeight+2)bt.hidden=false;else{dk.classList.remove('clamp');dk.title=''}});
+ bt.addEventListener('click',()=>set(!dk.classList.contains('clamp')));
+ dk.addEventListener('click',()=>{if(dk.classList.contains('clamp'))set(false)});}
 
 /* what's new: top talking points since the last update and in the last 24 hours */
 {const W=D.whatsnew||{};const TC={"Confirmed":"low","Official":"low","Reported":"med","Analysis":"med","Unverified":"high","Theoretical":"med"};
