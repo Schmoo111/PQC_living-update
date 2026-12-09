@@ -479,15 +479,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-09T09:39:04Z",
-  "lastMaterial": "2026-12-09T09:39:04Z",
-  "update": 15,
+  "updated": "2026-12-09T11:37:59Z",
+  "lastMaterial": "2026-12-09T11:37:59Z",
+  "update": 16,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-09",
+   "title": "South Korea publishes a draft migration guide; NSA says it is not slowing AI",
+   "body": "New top event card on South Korea's draft private-sector post-quantum migration guide and finance pilot (9 Dec). Added the NSA's 8 December statement to the AI labs card. Updated What's new, the South Korea row of the deadlines table and the watchlist. New explainer on KISA."
+  },
   {
    "date": "2026-12-09",
    "title": "India's central bank panel sets a 2029 goal; AI labs restrict code-breaking help",
@@ -934,6 +939,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "events": [
   {
    "date": "9 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
+   "topic": "Government",
+   "title": "South Korea publishes a draft post-quantum migration guide for companies, after a finance pilot",
+   "text": "South Korea's Ministry of Science and ICT and [[kisa|KISA]], its internet security agency, released a draft migration guide for private companies on 9 December [^sedaily-kr]. It sets out steps: find and analyse where encryption is used, set priorities, plan, then apply and test the new algorithms [^sedaily-kr]. The report gives no deadlines [^sedaily-kr].\n\nThe government also shared results of this year's pilots, which for the first time included finance [^sedaily-kr]. One consortium ran [[hybrid|hybrid]] protection, old and new algorithms together, in a card company's payment app and certificate systems [^sedaily-kr]. In a test linked to Korea's interbank clearing institute, certificate issuance reportedly worked normally [^sedaily-kr].\n\nAhead of the release, a KISA team lead said companies must first find what encryption they use and where [^byline-kisa]. He warned that banks must also confirm their changes work with other banks and payment networks [^byline-kisa]. Reports are from Korean media; we have not seen the guide itself.",
+   "so": "**So what:** another government now gives firms a step-by-step method, and a working payment pilot. It supports the same order everywhere: inventory, priorities, hybrid pilots, then wider rollout."
+  },
+  {
+   "date": "9 Dec 2026",
    "cls": "high",
    "label": "Reported",
    "topic": "Regulators",
@@ -946,8 +960,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "cls": "high",
    "label": "Reported",
    "topic": "Government",
-   "title": "AI labs restrict code-breaking work; NSA reportedly weighs curbs",
-   "text": "Reuters, citing two unnamed sources, reports that the NSA is weighing broad restrictions on cryptography research by AI companies [^theblock-nsa]. Options include government security clearances for staff doing sensitive work, an NSA first look at significant findings, and limits on commercial AI's ability to find flaws in algorithms [^theblock-nsa] [^unite-nsa].\n\nGoogle, OpenAI and Anthropic have reportedly already paused this research at the NSA's request: Anthropic since October, Google since November [^theblock-nsa]. It is unclear whether the proposals will become formal rules or who would enforce them [^theblock-nsa]. Critics note that foreign labs are free to pursue the same work [^unite-nsa].\n\nThe New York Times added that the NSA asked Anthropic and OpenAI to keep the work within small, dedicated teams and to coordinate with it [^sbs-ecc]. A US official said the agency lacks the legal authority to impose binding restrictions [^sbs-ecc].\n\nOn 8 December Anthropic changed its usage policy: Claude may not be used to develop new or improved methods to break widely used cryptography, including the post-quantum replacements [^claude-crypto-policy]. The rule applies to all customers, including vetted security researchers [^claude-crypto-policy]. Adding encryption to software and fixing weak settings remain allowed [^claude-crypto-policy].\n\nChinese AI firm MiniMax said on 7 December it is limiting its M4 model's advanced code-breaking abilities to qualified researchers and has delayed releasing the model openly [^lds-minimax] [^scmp-minimax]. The schemes it broke were candidate and academic designs; MiniMax says deployed standards are not affected [^minimax-blog].",
+   "title": "AI labs restrict code-breaking work; NSA reportedly weighs curbs but says it is not slowing AI",
+   "text": "Reuters, citing two unnamed sources, reports that the NSA is weighing broad restrictions on cryptography research by AI companies [^theblock-nsa]. Options include government security clearances for staff doing sensitive work, an NSA first look at significant findings, and limits on commercial AI's ability to find flaws in algorithms [^theblock-nsa] [^unite-nsa].\n\nGoogle, OpenAI and Anthropic have reportedly already paused this research at the NSA's request: Anthropic since October, Google since November [^theblock-nsa]. It is unclear whether the proposals will become formal rules or who would enforce them [^theblock-nsa]. Critics note that foreign labs are free to pursue the same work [^unite-nsa].\n\nThe New York Times added that the NSA asked Anthropic and OpenAI to keep the work within small, dedicated teams and to coordinate with it [^sbs-ecc]. A US official said the agency lacks the legal authority to impose binding restrictions [^sbs-ecc].\n\nOn 8 December the NSA said it is working with AI developers against foreign intelligence threats [^upi-nsa]. In a statement to Axios it said it \"is not slowing down advances in technology, contrary to reports\" [^upi-nsa].\n\nOn 8 December Anthropic changed its usage policy: Claude may not be used to develop new or improved methods to break widely used cryptography, including the post-quantum replacements [^claude-crypto-policy]. The rule applies to all customers, including vetted security researchers [^claude-crypto-policy]. Adding encryption to software and fixing weak settings remain allowed [^claude-crypto-policy].\n\nChinese AI firm MiniMax said on 7 December it is limiting its M4 model's advanced code-breaking abilities to qualified researchers and has delayed releasing the model openly [^lds-minimax] [^scmp-minimax]. The schemes it broke were candidate and academic designs; MiniMax says deployed standards are not affected [^minimax-blog].",
    "so": "**So what:** details of the weakness may stay secret for longer, and AI firms are now limiting this work themselves. Banks should not wait for disclosure before acting; assume capable adversaries may find the same flaws."
   },
   {
@@ -1210,7 +1224,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "South Korea",
-    "The National Intelligence Service has reportedly brought forward its target for critical systems (unverified) [^kr-eweek]. Government funding pilot projects in five sectors including finance; some banks and payment firms already using or testing post-quantum cryptography (reported) [^joongang-kr]",
+    "The National Intelligence Service has reportedly brought forward its target for critical systems (unverified) [^kr-eweek]. Government funding pilot projects in five sectors including finance; some banks and payment firms already using or testing post-quantum cryptography (reported) [^joongang-kr]. Draft government migration guide for private companies published 9 Dec 2026 (reported) [^sedaily-kr]",
     "Critical systems by 2031, from 2035 (reported) [^kr-eweek] [^joongang-kr]"
    ],
    [
@@ -1285,6 +1299,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "Open",
    "open": true,
    "text": "Whether the RBI turns its committee's 2029 framework into binding guidance [^reuters-rbi]; India's revised national quantum roadmap [^inc42]."
+  },
+  {
+   "date": "Open",
+   "open": true,
+   "text": "The final version of South Korea's private-sector migration guide, and the 2027 pilot sectors (draft released 9 Dec) [^sedaily-kr] [^byline-kisa]."
   },
   {
    "date": "10 Dec 2026",
@@ -2625,6 +2644,25 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "RBI",
     "Reserve Bank of India"
+   ]
+  },
+  "kisa": {
+   "group": "events",
+   "title": "KISA (Korea Internet & Security Agency)",
+   "short": "South Korea's government agency for internet security, working under the science and ICT ministry.",
+   "plain": "KISA runs South Korea's programme to help companies move to [[pqc|post-quantum cryptography]], with the Ministry of Science and ICT [^sedaily-kr]. On 9 December 2026 they released a draft migration guide for private companies [^sedaily-kr].",
+   "bank": "Korea's government-funded pilots now include finance, so Korean banks and card firms have early, tested examples to learn from [^sedaily-kr]. The guide is a draft and sets no deadlines, as reported [^sedaily-kr].",
+   "deep": "The draft 'Private-Sector Post-Quantum Cryptography Transition Guide' sets out steps: find and analyse cryptographic assets, set priorities, plan, then apply and verify the new algorithms [^sedaily-kr]. A revised guide to algorithms and key lengths was due on the same day [^byline-kisa].\n\nGovernment pilots covered energy, healthcare and public administration in 2025, then telecoms, finance, transport, defence and space in 2026 [^sedaily-kr]. In one finance pilot, a consortium used a [[hybrid|hybrid]] approach (old and new algorithms together) in a card company's payment app and certificate systems [^sedaily-kr]. In a test environment linked to Korea's interbank clearing institute, certificate issuance reportedly worked normally [^sedaily-kr].\n\nA KISA team lead advised starting with a [[inventory|cryptographic inventory]], building [[crypto-agility|crypto-agility]] and using hybrid modes for now [^byline-kisa]. He gave a worked example: five years to migrate plus ten years of data secrecy means planning fifteen years ahead [^byline-kisa].",
+   "related": [
+    "pqc",
+    "inventory",
+    "hybrid",
+    "crypto-agility",
+    "hndl"
+   ],
+   "aliases": [
+    "KISA",
+    "Korea Internet & Security Agency"
    ]
   }
  },
@@ -4300,6 +4338,30 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "Dec 2026",
    "url": "https://scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
    "tag": "Secondary"
+  },
+  {
+   "id": "sedaily-kr",
+   "pub": "Seoul Economic Daily",
+   "title": "Korea issues post-quantum crypto transition guide as encryption risks grow",
+   "date": "9 Dec 2026",
+   "url": "https://en.sedaily.com/business/2026/12/09/korea-issues-post-quantum-crypto-transition-guide-as",
+   "tag": "Secondary"
+  },
+  {
+   "id": "byline-kisa",
+   "pub": "Byline Network",
+   "title": "KISA: post-quantum migration must start by identifying current cryptography use (Korean)",
+   "date": "7 Dec 2026",
+   "url": "https://byline.network/2026/12/7-539/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "upi-nsa",
+   "pub": "UPI (via Yahoo News)",
+   "title": "NSA working with AI companies to counter foreign intelligence threats",
+   "date": "8 Dec 2026",
+   "url": "https://www.yahoo.com/news/us/articles/nsa-working-ai-companies-counter-192052166.html",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -5098,19 +5160,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-08T17:44:01Z",
+   "from": "2026-12-09T09:39:04Z",
    "items": [
     {
      "tag": "Reported",
-     "text": "An expert committee set up by the [[rbi|Reserve Bank of India]] proposed a framework for banks to prepare for quantum and AI threats to encryption [^reuters-rbi]. It wants board-approved readiness policies, a cryptographic [[inventory|inventory]] and full post-quantum adoption by 2029 [^reuters-rbi] [^tribune-rbi]. It is a committee report, not yet binding rules."
-    },
-    {
-     "tag": "Confirmed",
-     "text": "Anthropic changed its rules so that its Claude models may not be used to develop new or improved ways to break widely used cryptography [^claude-crypto-policy]. Adding encryption to software and fixing weak settings remain allowed [^claude-crypto-policy]."
+     "text": "South Korea's science ministry and [[kisa|KISA]], its internet security agency, released a draft step-by-step migration guide for private companies on 9 December [^sedaily-kr]. It covers finding encryption, setting priorities, planning and testing; no deadlines were reported [^sedaily-kr]."
     },
     {
      "tag": "Reported",
-     "text": "Chinese AI firm MiniMax is limiting its newest model's code-breaking abilities to vetted researchers and has delayed releasing it openly [^lds-minimax] [^scmp-minimax]. The schemes it broke were candidates and academic designs, not standards in use [^minimax-blog]."
+     "text": "Korea's 2026 government pilots included finance for the first time [^sedaily-kr]. A card company's payment app used [[hybrid|hybrid]] old-plus-new protection, and certificate issuance worked in a test linked to the interbank clearing institute [^sedaily-kr]."
+    },
+    {
+     "tag": "Reported",
+     "text": "The NSA says it is working with AI developers and \"is not slowing down advances in technology, contrary to reports\" [^upi-nsa]. Reports that it asked labs to limit code-breaking research still stand [^upi-nsa] [^theblock-nsa]."
     }
    ]
   },
@@ -5119,7 +5181,17 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     {
      "when": "9 Dec",
      "tag": "Reported",
+     "text": "South Korea releases a draft post-quantum migration guide for private companies and shares finance pilot results [^sedaily-kr]."
+    },
+    {
+     "when": "9 Dec",
+     "tag": "Reported",
      "text": "India's central bank committee proposes a quantum-readiness framework with full post-quantum adoption by 2029 (Reuters) [^reuters-rbi]."
+    },
+    {
+     "when": "8 Dec",
+     "tag": "Reported",
+     "text": "The NSA tells Axios it is not slowing down AI advances, while working with AI developers on foreign threats [^upi-nsa]."
     },
     {
      "when": "8 Dec",
@@ -5130,18 +5202,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "8 Dec",
      "tag": "Confirmed",
      "text": "Microsoft asks the US Congress for AI safety laws by mid-2027, including limits on AI designed to break encryption [^ms-aisafety]."
-    },
-    {
-     "when": "8 Dec",
-     "tag": "Official",
-     "text": "EBA survey figures resurface: 8% of EU banks have an operational post-quantum roadmap; 73% lack documented knowledge of suppliers' plans [^eba-rar] [^coindesk-eba]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-09T09:38:42Z",
-   "update": 15,
-   "v": "15-0938",
+   "recorded": "2026-12-09T11:37:59Z",
+   "update": 16,
+   "v": "16-1137",
    "voices": [
     "emma",
     "boss"
@@ -5619,4 +5686,3 @@ fromHash();
 </script>
 </body>
 </html>
-
