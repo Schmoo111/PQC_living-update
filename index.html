@@ -37,7 +37,9 @@
   --shadow:0 1px 2px rgba(47,26,94,.06),0 6px 20px rgba(47,26,94,.06);
   --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;
   --body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
-  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace}
+  --mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  /* Masthead banner: the blue of the cube icon's background (same in light and dark mode) */
+  --banner:#141a63; --banner-2:#3c47d4}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){color-scheme:dark;
   --bg:#141020; --surface:#1d182c; --fg:#ece8f6; --muted:#a69ebd; --line:#312a48;
   --brand:#2a1754; --brand-2:#4a279a; --warm:#ffa552; --warm-ink:#ffbf80; --warm-soft:#3a2614;
@@ -68,7 +70,7 @@ p{margin:0}
 <div class="wrap" id="top">
 
 <style>
-header{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:24px 22px 22px;border-radius:18px;color:var(--on-brand);background:radial-gradient(120% 140% at 100% 0%,var(--brand-2) 0%,var(--brand) 62%);box-shadow:var(--shadow)}
+header{position:relative;overflow:hidden;display:flex;flex-direction:column;gap:10px;padding:24px 22px 22px;border-radius:18px;color:var(--on-brand);background:radial-gradient(120% 140% at 100% 0%,var(--banner-2) 0%,var(--banner) 62%);box-shadow:var(--shadow)}
 header .kicker{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
 .badge{font:600 12px var(--mono);letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:3px 10px}
 .badge.se{background:var(--warm);color:#2a1200}
@@ -5331,4 +5333,3 @@ fromHash();
 </script>
 </body>
 </html>
-
