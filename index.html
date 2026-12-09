@@ -479,15 +479,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-09T07:38:09Z",
-  "lastMaterial": "2026-12-08T17:44:01Z",
-  "update": 14,
+  "updated": "2026-12-09T09:39:04Z",
+  "lastMaterial": "2026-12-09T09:39:04Z",
+  "update": 15,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-09",
+   "title": "India's central bank panel sets a 2029 goal; AI labs restrict code-breaking help",
+   "body": "New top event card on the RBI Q-SAFE committee report (9 Dec). Updated the NSA card into a wider card on AI labs restricting code-breaking work (Anthropic usage policy, 8 Dec; MiniMax, 7 Dec). Updated What's new, bottom line, known/unknown, the India row of the deadlines table, the watchlist, the risk team's steps and the AI-found weaknesses explainer. New explainer on the RBI."
+  },
   {
    "date": "2026-12-09",
    "title": "How every type of encryption works",
@@ -592,9 +597,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "bottomLine": [
   "**No one can break bank encryption today.** No [[quantum-computer|quantum computer]] big enough exists, and officials say the newly found weaknesses are not an immediate, widespread threat [^konfirmity].",
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
-  "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography [^theblock-ecc]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety]. See [[ai-cryptanalysis|AI-found weaknesses]].",
+  "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography [^theblock-ecc]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are starting to restrict code-breaking uses of their models [^claude-crypto-policy]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. Germany's supervisor has now set dated milestones for banks [^bafin-am], and Hong Kong wants banks ready by 2030 [^reuters-hkma]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. Germany's supervisor has now set dated milestones for banks [^bafin-am], Hong Kong wants banks ready by 2030 [^reuters-hkma], and an Indian central bank panel proposes 2029 [^reuters-rbi]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -928,6 +933,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "events": [
   {
+   "date": "9 Dec 2026",
+   "cls": "high",
+   "label": "Reported",
+   "topic": "Regulators",
+   "title": "India's central bank panel proposes full post-quantum adoption by 2029",
+   "text": "An expert committee set up by the [[rbi|Reserve Bank of India]] has proposed a framework to prepare banks and other financial firms for quantum and AI threats to encryption, Reuters reports [^reuters-rbi]. The committee, called Q-SAFE, was set up in May 2026 to recommend a roadmap for the Indian financial system [^rbi-qsafe].\n\nIt recommends board-approved quantum-readiness policies, a named senior executive responsible, and a classified cryptographic [[inventory|inventory]] [^reuters-rbi]. Critical systems should move to quantum-safe encryption, with full adoption of [[pqc|post-quantum cryptography]] by 2029 [^reuters-rbi]. Indian press reports 21 recommendations in three phases: by December 2027, December 2028 and December 2029 [^tribune-rbi].\n\nAn RBI survey cited in the report found only about a third of Indian financial institutions keep a cryptographic inventory [^reuters-rbi]. Skills, technology readiness and vendor support are named as the main constraints [^reuters-rbi]. The report was released on 9 December; it is advice to the RBI, not yet binding rules [^reuters-rbi].",
+   "so": "**So what:** 2029 is earlier than most other markets' 2030–2035 targets. Banks with Indian operations should plan as if these dates will become supervisory expectations."
+  },
+  {
+   "date": "6–9 Dec 2026",
+   "cls": "high",
+   "label": "Reported",
+   "topic": "Government",
+   "title": "AI labs restrict code-breaking work; NSA reportedly weighs curbs",
+   "text": "Reuters, citing two unnamed sources, reports that the NSA is weighing broad restrictions on cryptography research by AI companies [^theblock-nsa]. Options include government security clearances for staff doing sensitive work, an NSA first look at significant findings, and limits on commercial AI's ability to find flaws in algorithms [^theblock-nsa] [^unite-nsa].\n\nGoogle, OpenAI and Anthropic have reportedly already paused this research at the NSA's request: Anthropic since October, Google since November [^theblock-nsa]. It is unclear whether the proposals will become formal rules or who would enforce them [^theblock-nsa]. Critics note that foreign labs are free to pursue the same work [^unite-nsa].\n\nThe New York Times added that the NSA asked Anthropic and OpenAI to keep the work within small, dedicated teams and to coordinate with it [^sbs-ecc]. A US official said the agency lacks the legal authority to impose binding restrictions [^sbs-ecc].\n\nOn 8 December Anthropic changed its usage policy: Claude may not be used to develop new or improved methods to break widely used cryptography, including the post-quantum replacements [^claude-crypto-policy]. The rule applies to all customers, including vetted security researchers [^claude-crypto-policy]. Adding encryption to software and fixing weak settings remain allowed [^claude-crypto-policy].\n\nChinese AI firm MiniMax said on 7 December it is limiting its M4 model's advanced code-breaking abilities to qualified researchers and has delayed releasing the model openly [^lds-minimax] [^scmp-minimax]. The schemes it broke were candidate and academic designs; MiniMax says deployed standards are not affected [^minimax-blog].",
+   "so": "**So what:** details of the weakness may stay secret for longer, and AI firms are now limiting this work themselves. Banks should not wait for disclosure before acting; assume capable adversaries may find the same flaws."
+  },
+  {
    "date": "8 Dec 2026",
    "cls": "high",
    "label": "Confirmed",
@@ -1000,15 +1023,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "so": "**So what:** the push is now global, not only US and UK. Banks operating in several markets should expect more supervisors to ask for a plan."
   },
   {
-   "date": "6–8 Dec 2026",
-   "cls": "high",
-   "label": "Reported",
-   "topic": "Government",
-   "title": "NSA reportedly weighs curbs on AI-powered code-breaking research",
-   "text": "Reuters, citing two unnamed sources, reports that the NSA is weighing broad restrictions on cryptography research by AI companies [^theblock-nsa]. Options include government security clearances for staff doing sensitive work, an NSA first look at significant findings, and limits on commercial AI's ability to find flaws in algorithms [^theblock-nsa] [^unite-nsa].\n\nGoogle, OpenAI and Anthropic have reportedly already paused this research at the NSA's request: Anthropic since October, Google since November [^theblock-nsa]. It is unclear whether the proposals will become formal rules or who would enforce them [^theblock-nsa]. Critics note that foreign labs are free to pursue the same work [^unite-nsa].\n\nThe New York Times added that the NSA asked Anthropic and OpenAI to keep the work within small, dedicated teams and to coordinate with it [^sbs-ecc]. A US official said the agency lacks the legal authority to impose binding restrictions [^sbs-ecc].",
-   "so": "**So what:** details of the weakness may stay secret for longer, so banks should not wait for disclosure before acting. Assume capable adversaries may find the same flaws."
-  },
-  {
    "date": "5 Dec 2026",
    "cls": "crit",
    "label": "Confirmed",
@@ -1066,7 +1080,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "Germany's BaFin has set dated expectations for supervised firms, starting with a board-approved roadmap by 30 June 2027 [^bafin-am].",
    "Hong Kong's HKMA expects banks to be fully post-quantum ready by 2030 [^reuters-hkma]; the US FDIC is consulting on how to examine banks' migration plans [^fdic-rfi].",
    "Microsoft says AI could bring forward the date when today's encryption can be broken, and wants US limits on AI built to break encryption [^ms-aisafety].",
-   "Only 8% of EU banks surveyed by the EBA have an operational post-quantum roadmap [^eba-rar]."
+   "Only 8% of EU banks surveyed by the EBA have an operational post-quantum roadmap [^eba-rar].",
+   "An expert committee of the [[rbi|Reserve Bank of India]] proposes full post-quantum adoption by 2029; it is advice, not yet rules [^reuters-rbi].",
+   "Anthropic bars use of Claude to develop new ways to break widely used cryptography; MiniMax restricts its model's code-breaking abilities to vetted researchers [^claude-crypto-policy] [^lds-minimax]."
   ],
   "no": [
    "**Which algorithm is affected.** Not named by the NSA or the companies [^thn-confirm]. The New York Times reports it is elliptic-curve cryptography, citing unnamed people [^theblock-ecc].",
@@ -1074,7 +1090,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "**Whether it is P-256 and X25519.** That is cryptographer Filippo Valsorda's reading of the NSA's wording, not confirmed [^cyble]. A source told Bruce Schneier \"P-256 was broken\", with no details [^darkreading].",
    "**Whether a quantum computer is needed,** or what an attack would cost [^thn-confirm]. Some New York Times sources say no quantum computer is needed; one says only a weaker version is affected [^theblock-ecc]. Mozilla's wording also points to an advance on ordinary computers [^thn-confirm].",
    "**Whether Chrome's change is linked** to the discovery [^bleeping].",
-   "**Whether the NSA will restrict AI cryptography research,** and how that would affect public disclosure. Reported by Reuters from unnamed sources [^theblock-nsa]."
+   "**Whether the NSA will restrict AI cryptography research,** and how that would affect public disclosure. Reported by Reuters from unnamed sources [^theblock-nsa]; some AI firms are already restricting this work themselves [^claude-crypto-policy]."
   ]
  },
  "bank": {
@@ -1169,8 +1185,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "India",
-    "CERT-In \"critical\" advisory, 4 Dec 2026 [^varindia]; government reportedly reviewing its plans [^inc42]",
-    "2030 target, reportedly may be brought forward [^inc42]"
+    "CERT-In \"critical\" advisory, 4 Dec 2026 [^varindia]; RBI expert committee (Q-SAFE) proposes a framework for financial firms, 9 Dec 2026 [^reuters-rbi]; government reportedly reviewing its plans [^inc42]",
+    "Proposed for finance: phased actions by Dec 2027, Dec 2028 and Dec 2029; full post-quantum adoption by 2029 [^tribune-rbi] [^reuters-rbi]. National target 2030, reportedly may be brought forward [^inc42]"
    ],
    [
     "Spain and Portugal",
@@ -1268,7 +1284,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Open",
    "open": true,
-   "text": "India's revised quantum roadmap and any deadline earlier than 2030 [^inc42]."
+   "text": "Whether the RBI turns its committee's 2029 framework into binding guidance [^reuters-rbi]; India's revised national quantum roadmap [^inc42]."
   },
   {
    "date": "10 Dec 2026",
@@ -1319,12 +1335,16 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "Cloudflare targets full post-quantum coverage [^konfirmity]."
   },
   {
+   "date": "Dec 2027",
+   "text": "India: first phase of the RBI committee's proposed roadmap (a proposal, not yet rules) [^tribune-rbi]."
+  },
+  {
    "date": "2028",
    "text": "UK NCSC: discovery and migration plan complete [^ncsc]. Germany: BaFin expects a full cryptographic inventory and contractual supplier commitments by end-2028 [^bafin-am]."
   },
   {
    "date": "2029",
-   "text": "Microsoft's target for moving its products and services [^ms-2029]."
+   "text": "Microsoft's target for moving its products and services [^ms-2029]. India: RBI committee's proposed date for full post-quantum adoption in finance [^reuters-rbi]."
   },
   {
    "date": "2030–2031",
@@ -1739,7 +1759,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "AI systems finding new flaws in encryption maths: the accelerant of 2026.",
    "plain": "In July 2026 an Anthropic model broke a test version of HAWK, a candidate signature scheme, and sped up an attack on a weakened AES [^thn-confirm]. In December the US government said AI labs had disclosed discoveries affecting cryptography in use [^konfirmity]; OpenAI and Anthropic then confirmed they each found weaknesses while testing unreleased models [^thn-confirm].\n\nThe labs say the weaknesses \"have always existed\" in the maths; they are withholding methods and adding safeguards so their models cannot help build attacks [^thn-confirm].",
    "bank": "The threat may arrive without a quantum computer, and attackers will use AI too. Expect further findings; this is why timelines are compressing.",
-   "deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety].",
+   "deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety]. The same day Anthropic barred use of Claude to develop new or improved methods to break widely used cryptography, for all customers [^claude-crypto-policy]. On 7 December Chinese AI firm MiniMax said it was restricting its M4 model's advanced cryptanalysis to qualified researchers and delaying its open release [^lds-minimax]; the schemes it broke were candidates and academic designs, not deployed standards [^minimax-blog].",
    "related": [
     "cirg",
     "lattices",
@@ -2587,6 +2607,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "EBA",
     "European Banking Authority"
+   ]
+  },
+  "rbi": {
+   "group": "events",
+   "title": "RBI (Reserve Bank of India)",
+   "short": "India's central bank and the main supervisor of Indian banks.",
+   "plain": "The RBI regulates and supervises banks in India. In May 2026 it set up an expert committee, Q-SAFE, to recommend how the financial system should prepare for quantum computing [^rbi-qsafe]. The committee's report, released on 9 December 2026, proposes full adoption of [[pqc|post-quantum cryptography]] by 2029 [^reuters-rbi].",
+   "bank": "For banks with Indian operations, 2029 may become the working deadline, earlier than most other markets. The report is advice to the RBI, not yet binding rules [^reuters-rbi].",
+   "deep": "The Q-SAFE (Quantum Secure and Adaptive Financial Ecosystem) committee is convened by Professor Anil Prabhakar of IIT Madras [^rbi-qsafe]. Its terms included assessing the sector's cryptographic inventory through a Cryptography Bill of Materials, crypto-agility and the most vulnerable critical systems [^rbi-qsafe].\n\nThe report covers governance, risk assessment, cryptographic resilience, migration planning and technology-provider readiness [^reuters-rbi]. It recommends board-approved policies, a named senior executive and a classified cryptographic inventory [^reuters-rbi]. Indian press reports 21 recommendations in phases to December 2027, December 2028 and December 2029 [^tribune-rbi]. An RBI survey found only about a third of institutions keep a cryptographic inventory [^reuters-rbi].",
+   "related": [
+    "inventory",
+    "pqc",
+    "crypto-agility",
+    "hkma"
+   ],
+   "aliases": [
+    "RBI",
+    "Reserve Bank of India"
    ]
   }
  },
@@ -4198,6 +4236,70 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "Feb 2022",
    "url": "https://eprint.iacr.org/2022/214",
    "tag": "Primary"
+  },
+  {
+   "id": "reuters-rbi",
+   "pub": "Reuters (via WNCY)",
+   "title": "Indian central bank panel proposes framework to prepare financial sector for quantum threats",
+   "date": "9 Dec 2026",
+   "url": "https://wncy.com/2026/12/09/indian-central-bank-panel-proposes-framework-to-prepare-financial-sector-for-quantum-threats/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "tribune-rbi",
+   "pub": "The Tribune (India)",
+   "title": "RBI panel proposes 21-point roadmap to make financial sector quantum-ready by 2029",
+   "date": "9 Dec 2026",
+   "url": "https://www.tribuneindia.com/news/business/rbi-panel-proposes-21-point-roadmap-to-make-financial-sector-quantum-ready-by-2029",
+   "tag": "Secondary"
+  },
+  {
+   "id": "rbi-qsafe",
+   "pub": "Reserve Bank of India",
+   "title": "Quantum Secure and Adaptive Financial Ecosystem (Q-SAFE): setting up of an Expert Committee",
+   "date": "25 May 2026",
+   "url": "https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=62803",
+   "tag": "Primary"
+  },
+  {
+   "id": "claude-crypto-policy",
+   "pub": "Anthropic (Claude changelog)",
+   "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
+   "date": "8 Dec 2026",
+   "url": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
+   "tag": "Primary"
+  },
+  {
+   "id": "thn-ban",
+   "pub": "The Hacker News",
+   "title": "Anthropic bans use of Claude AI to develop new attacks on widely used cryptography",
+   "date": "9 Dec 2026",
+   "url": "https://thehackernews.com/2026/12/anthropic-bans-use-of-claude-ai-to.html",
+   "tag": "Secondary"
+  },
+  {
+   "id": "lds-minimax",
+   "pub": "Let's Data Science",
+   "title": "MiniMax restricts M4 cryptanalysis access and delays open-sourcing",
+   "date": "7 Dec 2026",
+   "url": "https://letsdatascience.com/news/minimax-restricts-m4-cryptanalysis-access-and-delays-open-so-3d34fc47",
+   "tag": "Secondary"
+  },
+  {
+   "id": "minimax-blog",
+   "pub": "MiniMax",
+   "title": "Practical cryptanalysis with MiniMax Cyber",
+   "date": "Dec 2026",
+   "url": "https://www.minimax.io/blog/practical-cryptanalysis-with-minimax-cyber",
+   "tag": "Primary"
+  },
+  {
+   "id": "scmp-minimax",
+   "pub": "South China Morning Post",
+   "title": "Restricted, closed-source AI may be needed amid encryption concerns: MiniMax safety head",
+   "date": "Dec 2026",
+   "url": "https://scmp.com/tech/tech-trends/article/3377176/restricted-closed-source-ai-may-be-needed-amid-encryption-concerns-minimax-safety-head",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -4260,7 +4362,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "steps": [
      "Add PQC to the risk taxonomy, with data shelf-life as the key factor (the [[mosca|Mosca test]]).",
      "Map each market's expectations: deadlines table above.",
-     "Track supervisor surveys and letters (EBA, ECB, BaFin, Bank of England and PRA, FINMA, HKMA, MAS, NYDFS, FDIC) [^sidley-nydfs] [^bafin-am].",
+     "Track supervisor surveys and letters (EBA, ECB, BaFin, Bank of England and PRA, FINMA, HKMA, MAS, NYDFS, FDIC, RBI) [^sidley-nydfs] [^bafin-am].",
      "Set audit tests for inventory completeness and vendor roadmaps."
     ],
     "links": [
@@ -4996,28 +5098,34 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-08T13:34:40Z",
+   "from": "2026-12-08T17:44:01Z",
    "items": [
     {
+     "tag": "Reported",
+     "text": "An expert committee set up by the [[rbi|Reserve Bank of India]] proposed a framework for banks to prepare for quantum and AI threats to encryption [^reuters-rbi]. It wants board-approved readiness policies, a cryptographic [[inventory|inventory]] and full post-quantum adoption by 2029 [^reuters-rbi] [^tribune-rbi]. It is a committee report, not yet binding rules."
+    },
+    {
      "tag": "Confirmed",
-     "text": "Microsoft's president, Brad Smith, warned that AI could bring forward the date when today's encryption can be broken, which many expected around the end of this decade [^ms-aisafety]. He asked the US Congress to pass AI safety laws in the first half of 2027, including limits on AI built to break encryption [^ms-aisafety] [^coindesk-ms]."
-    },
-    {
-     "tag": "Official",
-     "text": "A survey by the [[eba|European Banking Authority]] found only 8% of EU banks have an operational post-quantum roadmap; 45% are still at the concept stage [^eba-rar]. 73% have no documented knowledge of their suppliers' plans, and only 34% keep a full, regularly updated cryptographic inventory [^eba-rar]."
+     "text": "Anthropic changed its rules so that its Claude models may not be used to develop new or improved ways to break widely used cryptography [^claude-crypto-policy]. Adding encryption to software and fixing weak settings remain allowed [^claude-crypto-policy]."
     },
     {
      "tag": "Reported",
-     "text": "Bitcoin developers published a design that would drop Bitcoin's current curve and use [[hash-sigs|hash-based signatures]], with an optional elliptic-curve path that can be switched off if broken [^theblock-btc]. It is a proposal, not an agreed change."
-    },
-    {
-     "tag": "Reported",
-     "text": "In South Korea, some banks and payment firms have started using or testing post-quantum cryptography, and large banks are sharply raising 2027 security budgets, a Korean newspaper reports [^joongang-kr]."
+     "text": "Chinese AI firm MiniMax is limiting its newest model's code-breaking abilities to vetted researchers and has delayed releasing it openly [^lds-minimax] [^scmp-minimax]. The schemes it broke were candidates and academic designs, not standards in use [^minimax-blog]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "9 Dec",
+     "tag": "Reported",
+     "text": "India's central bank committee proposes a quantum-readiness framework with full post-quantum adoption by 2029 (Reuters) [^reuters-rbi]."
+    },
+    {
+     "when": "8 Dec",
+     "tag": "Confirmed",
+     "text": "Anthropic bars use of Claude to develop new attacks on widely used cryptography, for all customers [^claude-crypto-policy] [^thn-ban]."
+    },
     {
      "when": "8 Dec",
      "tag": "Confirmed",
@@ -5027,18 +5135,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "8 Dec",
      "tag": "Official",
      "text": "EBA survey figures resurface: 8% of EU banks have an operational post-quantum roadmap; 73% lack documented knowledge of suppliers' plans [^eba-rar] [^coindesk-eba]."
-    },
-    {
-     "when": "8 Dec",
-     "tag": "Official",
-     "text": "The [[hkma|HKMA]] urges Hong Kong banks to prepare for quantum threats and aims for full readiness by 2030 (Reuters) [^reuters-hkma]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-09T07:38:09Z",
-   "update": 14,
-   "v": "14-0738",
+   "recorded": "2026-12-09T09:38:42Z",
+   "update": 15,
+   "v": "15-0938",
    "voices": [
     "emma",
     "boss"
@@ -5516,3 +5619,4 @@ fromHash();
 </script>
 </body>
 </html>
+
