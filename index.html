@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-11T13:34:01Z",
-  "lastMaterial": "2026-12-11T07:40:19Z",
-  "update": 24,
+  "updated": "2026-12-11T15:34:44Z",
+  "lastMaterial": "2026-12-11T15:34:44Z",
+  "update": 25,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-11",
+   "title": "Cryptographers ask AI labs to reopen access for defenders",
+   "body": "New top event card on the 11 December statement by 42 cryptography researchers. Updated What's new, what we know, the AI-found weaknesses explainer, the US Congress card (Senate vote pending) and the watchlist. Three new sources."
+  },
   {
    "date": "2026-12-11",
    "title": "Congress moves $2 billion for cyber security and AI after encryption briefings",
@@ -977,12 +982,21 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "events": [
   {
+   "date": "11 Dec 2026",
+   "cls": "med",
+   "label": "Confirmed",
+   "topic": "Research",
+   "title": "Leading cryptographers ask AI labs to give defenders access to their most capable models",
+   "text": "Forty-two cryptography researchers, including Turing Award winner Martin Hellman, Bruce Schneier and Dan Boneh, published a statement asking Anthropic and OpenAI to \"change course\" on their new limits [^crypto-letter]. Other signatories include Matthew Green, Phillip Rogaway, and Joan Daemen and Vincent Rijmen, who designed AES [^crypto-letter].\n\nThey ask the labs to give the cryptography community access to state-of-the-art models under narrow safeguards against misuse [^crypto-letter]. Their argument: \"restrictions that impede defenders can give attackers an advantage\" [^crypto-letter]. The statement responds to the labs' recent limits on using their models to probe widely used cryptography (see the card on restrictions below) [^crypto-letter] [^claude-crypto-policy].\n\nNeither lab had publicly responded by Friday afternoon, according to Crypto Briefing; both have said the restrictions are needed [^cryptobriefing-letter]. The statement does not name the algorithm affected or add new technical detail [^crypto-letter].",
+   "so": "**So what:** the experts who check encryption say they cannot yet see the evidence. Independent confirmation of the weakness, and of the fixes, may take longer, so banks should keep migrating rather than wait for clarity."
+  },
+  {
    "date": "9–11 Dec 2026",
    "cls": "med",
    "label": "Reported",
    "topic": "United States",
    "title": "US lawmakers seek $2 billion for code-protection work after classified briefings from the AI labs",
-   "text": "After classified briefings from OpenAI and Anthropic, members of Congress pushed for $2 billion to help the [[nsa|NSA]] respond to AI threats, including moving to stronger encryption, Politico reports [^politico-nsa2b]. The temporary funding bill the House passed this week includes extra money for \"cybersecurity and artificial intelligence\" [^house-cr-sxs], reported as $2 billion for the Defense Department, which houses the NSA [^breakingdef-cr] [^politico-nsa2b]. It still needs Senate approval [^politico-nsa2b].\n\nSenator Mark Warner called the money \"a down payment\", and lawmakers also want funding for [[nist|NIST]] [^politico-nsa2b]. JPMorgan Chase's chief executive said a White House AI task force meeting this week discussed cryptography advances [^politico-nsa2b].\n\nThe briefing to the [[us-congress|House Homeland Security Committee]] on 9 December was closed-door; members of both parties then backed speeding up the move of federal systems to [[pqc|post-quantum]] standards [^nextgov-briefing]. They asked for briefings from [[cisa|CISA]], NIST, the intelligence community and the White House cyber office [^nextgov-briefing]. On 10 December a House subcommittee held a public hearing on frontier AI and encryption risks [^house-hearing-page]. One witness, from the [[ai-now|AI Now Institute]], called coverage overheated [^ainow-testimony]. The labs have still not publicly named the methods affected [^nextgov-briefing].",
+   "text": "After classified briefings from OpenAI and Anthropic, members of Congress pushed for $2 billion to help the [[nsa|NSA]] respond to AI threats, including moving to stronger encryption, Politico reports [^politico-nsa2b]. The temporary funding bill the House passed this week includes extra money for \"cybersecurity and artificial intelligence\" [^house-cr-sxs], reported as $2 billion for the Defense Department, which houses the NSA [^breakingdef-cr] [^politico-nsa2b]. It still needs Senate approval [^politico-nsa2b]; a Senate vote on the bill, which runs to 19 March, was scheduled for 11 December [^political-senate-cr].\n\nSenator Mark Warner called the money \"a down payment\", and lawmakers also want funding for [[nist|NIST]] [^politico-nsa2b]. JPMorgan Chase's chief executive said a White House AI task force meeting this week discussed cryptography advances [^politico-nsa2b].\n\nThe briefing to the [[us-congress|House Homeland Security Committee]] on 9 December was closed-door; members of both parties then backed speeding up the move of federal systems to [[pqc|post-quantum]] standards [^nextgov-briefing]. They asked for briefings from [[cisa|CISA]], NIST, the intelligence community and the White House cyber office [^nextgov-briefing]. On 10 December a House subcommittee held a public hearing on frontier AI and encryption risks [^house-hearing-page]. One witness, from the [[ai-now|AI Now Institute]], called coverage overheated [^ainow-testimony]. The labs have still not publicly named the methods affected [^nextgov-briefing].",
    "so": "**So what:** Congress is starting to put money behind faster migration, not just words. Banks that serve US government clients, or are examined by US supervisors, should expect earlier federal dates to follow."
   },
   {
@@ -1177,6 +1191,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "Forty-two cryptography researchers have publicly asked Anthropic and OpenAI to give defenders controlled access to their most capable models; the labs had not responded publicly by 11 December [^crypto-letter] [^cryptobriefing-letter].",
    "Members of the US House Homeland Security Committee received a classified briefing from OpenAI and Anthropic on 9 December and back a faster federal move (Nextgov) [^nextgov-briefing]. The House-passed stopgap funding bill adds money for cyber security and AI, reported as $2 billion; Politico says lawmakers want it to help the NSA [^house-cr-sxs] [^politico-nsa2b].",
    "The UK government's National Cyber Action Plan says AI could undermine some encryption protecting banking, and asks organisations to take urgent action on migration planning [^gov-ncap].",
    "Australia's APRA calls post-quantum cryptography and frontier AI key supervisory priorities, and expects firms to make meaningful progress against the national cyber agency's milestones [^abc-apra-briefing].",
@@ -1380,6 +1395,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Open",
    "open": true,
+   "text": "Whether Anthropic and OpenAI respond to the 42 cryptographers' call for controlled researcher access to their models [^crypto-letter] [^cryptobriefing-letter]."
+  },
+  {
+   "date": "Open",
+   "open": true,
    "text": "ECB letter to large eurozone banks and any new supervisory deadlines [^pymnts]; the ECB's assessment of every supervised bank's action plan and its good-practice publication in 2027 [^reuters-ecb-plans]."
   },
   {
@@ -1410,7 +1430,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Open",
    "open": true,
-   "text": "Senate approval of the stopgap funding bill with reported $2 billion for Defense Department cyber security and AI [^politico-nsa2b]; follow-up briefings House members requested from CISA, NIST, the intelligence community and the White House cyber office [^nextgov-briefing]; the rest of the 10 December hearing testimony [^house-hearing-page]."
+   "text": "Senate approval of the stopgap funding bill with reported $2 billion for Defense Department cyber security and AI [^politico-nsa2b] (vote scheduled 11 December; the bill runs to 19 March [^political-senate-cr]); follow-up briefings House members requested from CISA, NIST, the intelligence community and the White House cyber office [^nextgov-briefing]; the rest of the 10 December hearing testimony [^house-hearing-page]."
   },
   {
    "date": "31 Dec 2026",
@@ -1885,7 +1905,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "AI systems finding new flaws in encryption maths: the accelerant of 2026.",
    "plain": "In July 2026 an Anthropic model broke a test version of HAWK, a candidate signature scheme, and sped up an attack on a weakened AES [^thn-confirm]. In December the US government said AI labs had disclosed discoveries affecting cryptography in use [^konfirmity]; OpenAI and Anthropic then confirmed they each found weaknesses while testing unreleased models [^thn-confirm].\n\nThe labs say the weaknesses \"have always existed\" in the maths; they are withholding methods and adding safeguards so their models cannot help build attacks [^thn-confirm].",
    "bank": "The threat may arrive without a quantum computer, and attackers will use AI too. Expect further findings; this is why timelines are compressing.",
-   "deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety]. The same day Anthropic barred use of Claude to develop new or improved methods to break widely used cryptography, for all customers [^claude-crypto-policy]. On 7 December Chinese AI firm MiniMax said it was restricting its M4 model's advanced cryptanalysis to qualified researchers and delaying its open release [^lds-minimax]; the schemes it broke were candidates and academic designs, not deployed standards [^minimax-blog].",
+   "deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety]. The same day Anthropic barred use of Claude to develop new or improved methods to break widely used cryptography, for all customers [^claude-crypto-policy]. On 7 December Chinese AI firm MiniMax said it was restricting its M4 model's advanced cryptanalysis to qualified researchers and delaying its open release [^lds-minimax]; the schemes it broke were candidates and academic designs, not deployed standards [^minimax-blog]. On 11 December 42 cryptography researchers, including Martin Hellman, Bruce Schneier and Dan Boneh, asked Anthropic and OpenAI to give defenders controlled access to state-of-the-art models under narrow safeguards [^crypto-letter].",
    "related": [
     "cirg",
     "lattices",
@@ -4749,6 +4769,30 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "Dec 2026",
    "url": "https://appropriations.house.gov/sites/evo-subsites/republicans-appropriations.house.gov/files/evo-media-document/section-by-section-fy27-cr2-final.pdf",
    "tag": "Primary"
+  },
+  {
+   "id": "crypto-letter",
+   "pub": "Cryptography researchers (42 signatories)",
+   "title": "A Statement from Cryptography Researchers",
+   "date": "11 Dec 2026",
+   "url": "https://cryptography-letter.ai/",
+   "tag": "Primary"
+  },
+  {
+   "id": "cryptobriefing-letter",
+   "pub": "Crypto Briefing",
+   "title": "Cryptographers urge Anthropic and OpenAI to open advanced AI models to researchers",
+   "date": "11 Dec 2026",
+   "url": "https://cryptobriefing.com/cryptographers-urge-anthropic-openai-model-access/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "political-senate-cr",
+   "pub": "Political.org",
+   "title": "Senate set for Friday vote on House-passed stopgap spending bill to avert government shutdown",
+   "date": "11 Dec 2026",
+   "url": "https://political.org/2026/12/11/senate-set-for-friday-vote-on-house-passed-stopgap-spending-bill-to-avert-government-shutdown/",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -5548,23 +5592,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-10T19:37:49Z",
+   "from": "2026-12-11T07:40:19Z",
    "items": [
     {
-     "tag": "Reported",
-     "text": "US lawmakers alarmed by the AI labs' classified briefings pushed for $2 billion to help the [[nsa|NSA]] respond to AI threats, including moving to stronger encryption, Politico reports [^politico-nsa2b]."
-    },
-    {
-     "tag": "Official",
-     "text": "The temporary funding bill (a \"stopgap\") the House passed this week adds money for \"cybersecurity and artificial intelligence\" [^house-cr-sxs]. Reports put it at $2 billion for the Defense Department, which houses the NSA [^breakingdef-cr] [^politico-nsa2b]. The Senate has not yet approved it [^politico-nsa2b]."
+     "tag": "Confirmed",
+     "text": "Forty-two cryptography researchers, including Turing Award winner Martin Hellman, Bruce Schneier and Dan Boneh, published a statement asking Anthropic and OpenAI to \"change course\" on their new limits [^crypto-letter]. They want controlled access to the most advanced models for defenders, arguing \"restrictions that impede defenders can give attackers an advantage\" [^crypto-letter]."
     },
     {
      "tag": "Reported",
-     "text": "Senator Mark Warner, the Senate Intelligence Committee's vice chair, called the money \"a down payment\"; lawmakers also want funding for [[nist|NIST]] [^politico-nsa2b]."
+     "text": "Neither lab had publicly responded to the statement by Friday afternoon, Crypto Briefing reports; both have said the restrictions are needed [^cryptobriefing-letter]."
     },
     {
      "tag": "Reported",
-     "text": "JPMorgan Chase chief executive Jamie Dimon said a White House AI task force meeting with business leaders this week discussed advances in cryptography [^politico-nsa2b]."
+     "text": "The US Senate is due to vote on 11 December on the House-passed stopgap funding bill, which runs to 19 March [^political-senate-cr]. It carries the extra cyber security and AI money reported as $2 billion for the Defense Department [^house-cr-sxs] [^politico-nsa2b]."
     },
     {
      "tag": "Confirmed",
@@ -5574,6 +5614,16 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   "day": {
    "items": [
+    {
+     "when": "11 Dec, 13:30 UTC",
+     "tag": "Confirmed",
+     "text": "42 cryptographers publish a statement asking Anthropic and OpenAI to give defenders controlled access to their most advanced models [^crypto-letter] [^cryptobriefing-letter]."
+    },
+    {
+     "when": "11 Dec",
+     "tag": "Reported",
+     "text": "US Senate vote scheduled on the House-passed stopgap funding bill, which includes extra cyber security and AI money, before funding lapses at midnight [^political-senate-cr] [^house-cr-sxs]."
+    },
     {
      "when": "11 Dec, 01:19 UTC",
      "tag": "Reported",
@@ -5588,28 +5638,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "10 Dec, 16:10 UTC",
      "tag": "Reported",
      "text": "Nextgov reports House Homeland Security members from both parties back a faster federal move after a classified briefing from OpenAI and Anthropic on 9 December [^nextgov-briefing]."
-    },
-    {
-     "when": "10 Dec, 15:00 UTC",
-     "tag": "Official",
-     "text": "US House subcommittee hearing on frontier AI and encryption risks held; AI Now Institute's written testimony is published, others not yet posted [^house-hearing-page] [^ainow-testimony]."
-    },
-    {
-     "when": "10 Dec, 14:45 UTC",
-     "tag": "Official",
-     "text": "Senate committee hearing for Kirsten Davies, nominee for US National Cyber Director [^hsgac-davies]."
-    },
-    {
-     "when": "10 Dec, 14:00 UTC",
-     "tag": "Analysis",
-     "text": "Bitsight says a third of internet-facing systems it scanned lack TLS 1.3 (vendor-reported) [^bitsight-tls]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-11T07:45:07Z",
-   "update": 24,
-   "v": "24-0745",
+   "recorded": "2026-12-11T15:38:42Z",
+   "update": 25,
+   "v": "25-1538",
    "voices": [
     "emma",
     "boss"
