@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-11T15:34:44Z",
-  "lastMaterial": "2026-12-11T15:34:44Z",
-  "update": 25,
+  "updated": "2026-12-11T17:50:33Z",
+  "lastMaterial": "2026-12-11T17:50:33Z",
+  "update": 26,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-11",
+   "title": "Apple and Android join the P-256 phase-out; Canada's OSFI reportedly urges speed",
+   "body": "Browser card moved to the top and widened to Apple (15 January and 15 March 2027) and Android. Updated What's new, what we know, bottom line, actions, clock, watchlist, Canada row, solutions, infrastructure team and the P-256 explainer. Five new sources."
+  },
   {
    "date": "2026-12-11",
    "title": "Cryptographers ask AI labs to reopen access for defenders",
@@ -648,7 +653,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography [^theblock-ecc]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are starting to restrict code-breaking uses of their models [^claude-crypto-policy]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson], Australia's prudential regulator calls post-quantum cryptography a key supervisory priority [^abc-apra-briefing], Hong Kong wants banks ready by 2030 [^reuters-hkma], and an Indian central bank panel proposes 2029 [^reuters-rbi]. NIST says a more aggressive timetable is coming [^nist-stmt]; Windows and browser certificate changes bite from February 2027 [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson], Australia's prudential regulator calls post-quantum cryptography a key supervisory priority [^abc-apra-briefing], Hong Kong wants banks ready by 2030 [^reuters-hkma], and an Indian central bank panel proposes 2029 [^reuters-rbi]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -895,16 +900,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      {
       "type": "pin",
       "at": 2027.15,
-      "label": "Windows, Chrome, Edge P-256 cut-offs",
+      "label": "Apple, Windows, Chrome, Edge P-256 cut-offs",
       "warm": true,
       "id": "p256-cutoffs",
       "see": "actions",
-      "title": "Windows, Chrome and Edge stop trusting P-256 certificate issuers",
-      "when": "23 February 2027 (Windows); 15 March 2027 (Chrome and Edge)",
+      "title": "Apple, Windows, Chrome and Edge stop trusting P-256 certificate issuers",
+      "when": "15 January 2027 (Apple, new certificates); 23 February 2027 (Windows); 15 March 2027 (Chrome, Edge, Apple devices)",
       "dates": [
        [
         "Early Feb 2027",
         "Let's Encrypt starts quantum-resistant certificates [^thn-confirm]."
+       ],
+       [
+        "15 Jan 2027",
+        "Apple: issuers may no longer sign website certificates with P-256 keys (reported) [^pbx-apple]."
        ],
        [
         "23 Feb 2027",
@@ -916,10 +925,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
        ],
        [
         "15 Mar 2027",
-        "Chrome and Edge stop trusting P-256 certificate issuers [^google-chrome] [^ctlogs]."
+        "Chrome and Edge stop trusting P-256 certificate issuers [^google-chrome] [^ctlogs]; Apple devices block them (reported) [^pbx-apple]; Android to follow a similar timeline [^google-android-pqc]."
        ]
       ],
-      "text": "About 3.36 million certificates from P-256 issuers stay valid past the 15 March cut-off [^ctlogs]. Sites whose [[certificates|certificate]] chain runs through a P-256 issuer will show errors, so check every public website before 23 February 2027 [^ctlogs] [^google-chrome].",
+      "text": "About 3.36 million certificates from P-256 issuers stay valid past the 15 March cut-off [^ctlogs]. Sites whose [[certificates|certificate]] chain runs through a P-256 issuer will show errors, so check every public website and app before 15 January 2027 [^ctlogs] [^google-chrome]. Apple's earlier January date applies to new certificates from issuers in its programme (reported) [^pbx-apple].",
       "related": [
        "p-256",
        "certificates",
@@ -981,6 +990,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "3–10 Dec 2026",
+   "cls": "crit",
+   "label": "Confirmed",
+   "topic": "Browsers",
+   "title": "Chrome, Edge, Windows, Android and Apple will stop trusting P-256 certificate issuers in early 2027",
+   "text": "Google says Chrome will stop trusting [[certificates|certificate authority]] keys that use [[p-256|ECDSA P-256]] from 15 March 2027; affected websites need a replacement certificate [^google-chrome]. Google has not said whether this is linked to the undisclosed discovery [^bleeping].\n\nMicrosoft is following. Its Edge browser, and apps built on WebView2 (Microsoft's embedded browser), will apply the same rule from 15 March 2027 [^ctlogs] [^securityweek-ms]. Windows itself will remove trust in P-256 root certificates earlier, on 23 February 2027 [^ctlogs]. Microsoft has not yet said how it will treat some certificate chains [^ctlogs].\n\nApple is reported to have updated its root programme policy on 10 December [^wccftech-apple]. Issuers must stop signing website certificates with P-256 keys from 15 January 2027; from 15 March 2027 Apple devices block any issuer certificate using P-256 [^pbx-apple]. Website certificates themselves are not blocked if the issuers above them use stronger keys [^wccftech-apple]. Google says Android will follow a similar timeline to Chrome [^google-android-pqc].\n\nA certificate-tracking service counts 3.36 million certificates from Chrome-trusted P-256 issuers still valid after 15 March, across about 225,000 registered domains [^ctlogs]. Amazon's certificate authority issued 98.5% of them [^ctlogs]. In November, 27.5% of new web certificates came from P-256 issuers [^ctlogs].",
+   "so": "**So what:** the first hard dates are now 15 January 2027 for new certificates from issuers in Apple's programme and 23 February 2027 for Windows, then 15 March for Chrome, Edge and Apple devices. Check every public, partner-facing and mobile-app certificate chain, including those issued through cloud providers."
+  },
   {
    "date": "11 Dec 2026",
    "cls": "med",
@@ -1117,15 +1135,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "so": "**So what:** the first US bank supervisor has written to firms since the warnings. Banks with New York operations should expect examiners and annual certifications to ask about the inventory and supplier readiness."
   },
   {
-   "date": "3–7 Dec 2026",
-   "cls": "crit",
-   "label": "Confirmed",
-   "topic": "Browsers",
-   "title": "Chrome, Edge and Windows will stop trusting P-256 certificate issuers from February 2027",
-   "text": "Google says Chrome will stop trusting [[certificates|certificate authority]] keys that use [[p-256|ECDSA P-256]] from 15 March 2027; affected websites need a replacement certificate [^google-chrome]. Google has not said whether this is linked to the undisclosed discovery [^bleeping].\n\nMicrosoft is following. Its Edge browser, and apps built on WebView2 (Microsoft's embedded browser), will apply the same rule from 15 March 2027 [^ctlogs] [^securityweek-ms]. Windows itself will remove trust in P-256 root certificates earlier, on 23 February 2027 [^ctlogs]. Microsoft has not yet said how it will treat some certificate chains [^ctlogs].\n\nA certificate-tracking service counts 3.36 million certificates from Chrome-trusted P-256 issuers still valid after 15 March, across about 225,000 registered domains [^ctlogs]. Amazon's certificate authority issued 98.5% of them [^ctlogs]. In November, 27.5% of new web certificates came from P-256 issuers [^ctlogs].",
-   "so": "**So what:** the first hard date is now 23 February 2027 for anything relying on the Windows certificate store, then 15 March for Chrome and Edge. Check every public and partner-facing certificate chain, including those issued through cloud providers."
-  },
-  {
    "date": "3 Dec 2026",
    "cls": "high",
    "label": "Confirmed",
@@ -1201,7 +1210,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "Officials and the companies say there is no immediate, widespread threat [^konfirmity] [^thn-confirm].",
    "NIST's post-quantum standards are untouched by these findings, per the companies and NIST itself [^thn-confirm] [^nist-stmt].",
    "NIST will soon publish a more aggressive timetable for retiring RSA and elliptic curves; no date yet [^nist-stmt].",
-   "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome]; Microsoft Edge follows on the same date and Windows drops P-256 roots on 23 February 2027 [^ctlogs] [^securityweek-ms].",
+   "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome]; Microsoft Edge follows on the same date and Windows drops P-256 roots on 23 February 2027 [^ctlogs] [^securityweek-ms]. Apple reportedly blocks P-256 issuers on its devices from 15 March 2027, with new website certificates from them barred from 15 January [^pbx-apple]; Android will follow a similar timeline [^google-android-pqc].",
    "Anthropic's lattice result is theoretical and far from practical, per CIRG [^techzine].",
    "Germany's BaFin has set dated expectations for supervised firms, starting with a board-approved roadmap by 30 June 2027 [^bafin-am].",
    "Hong Kong's HKMA expects banks to be fully post-quantum ready by 2030 [^reuters-hkma]; the US FDIC is consulting on how to examine banks' migration plans [^fdic-rfi].",
@@ -1321,7 +1330,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Canada",
-    "Canadian Centre for Cyber Security roadmap for federal departments [^ca-cccs-roadmap]. OSFI sets out five readiness phases banks \"can consider\", with no deadline of its own [^ca-osfi-bulletin]",
+    "Canadian Centre for Cyber Security roadmap for federal departments [^ca-cccs-roadmap]. OSFI sets out five readiness phases banks \"can consider\", with no deadline of its own [^ca-osfi-bulletin]. On 11 December OSFI reportedly told regulated firms to \"immediately accelerate\" and build dated migration roadmaps (unverified) [^wisevoter-osfi]",
     "Federal: high-priority systems by end 2031; all by end 2035 [^ca-cccs-roadmap]"
    ],
    [
@@ -1358,7 +1367,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "items": [
     "Name one accountable executive; put PQC on the risk register and board agenda.",
     "Switch on [[hybrid|hybrid]] key exchange wherever products already support it; browsers already do [^konfirmity].",
-    "Check every public website's certificate chain for P-256 issuers before 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge) [^ctlogs] [^google-chrome].",
+    "Check every public website's and mobile app's certificate chain for P-256 issuers before 15 January 2027 (Apple, new certificates), 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge, Apple devices) [^pbx-apple] [^ctlogs] [^google-chrome].",
     "Warn staff and customers about fake \"quantum-safe upgrade\" requests [^cyble]."
    ]
   },
@@ -1433,6 +1442,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "Senate approval of the stopgap funding bill with reported $2 billion for Defense Department cyber security and AI [^politico-nsa2b] (vote scheduled 11 December; the bill runs to 19 March [^political-senate-cr]); follow-up briefings House members requested from CISA, NIST, the intelligence community and the White House cyber office [^nextgov-briefing]; the rest of the 10 December hearing testimony [^house-hearing-page]."
   },
   {
+   "date": "Open",
+   "open": true,
+   "text": "Publication of OSFI's reported statement telling Canadian banks to accelerate, and any dates it sets [^wisevoter-osfi] [^runtimewire-osfi]."
+  },
+  {
    "date": "31 Dec 2026",
    "text": "Saudi Arabia: reported SAMA deadline for banks' cryptographic inventory (unverified) [^sa-pqcom]; Australia: ASD milestone for a refined migration plan [^au-asd-planning]."
   },
@@ -1453,6 +1467,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "Bitcoin developers' target for draft post-quantum signature proposals [^btcmag-bsc]."
   },
   {
+   "date": "15 Jan 2027",
+   "text": "Apple: certificate issuers in its root programme may no longer sign website certificates with P-256 keys (reported) [^pbx-apple] [^wccftech-apple]."
+  },
+  {
    "date": "Early Feb 2027",
    "text": "Let's Encrypt starts quantum-resistant certificates [^thn-confirm]."
   },
@@ -1462,7 +1480,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "15 Mar 2027",
-   "text": "Chrome and Microsoft Edge stop trusting P-256 certificate issuers [^google-chrome] [^ctlogs]."
+   "text": "Chrome and Microsoft Edge stop trusting P-256 certificate issuers [^google-chrome] [^ctlogs]; Apple devices block them (reported) [^pbx-apple]; Android follows a similar timeline [^google-android-pqc]."
   },
   {
    "date": "Apr 2027",
@@ -1715,9 +1733,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "group": "threat",
    "title": "P-256",
    "short": "The most common elliptic-curve lock on the web, and the main suspect after December's warnings.",
-   "plain": "P-256 is a specific elliptic curve standardised by NIST. Many certificate issuers sign certificates with P-256 keys.\n\nGoogle will make Chrome stop trusting certificate issuers that use P-256 keys from 15 March 2027 [^google-chrome]. Microsoft Edge follows on the same date, and Windows drops P-256 root certificates on 23 February 2027 [^ctlogs]. Google has not said this is linked to the AI discovery [^bleeping].",
+   "plain": "P-256 is a specific elliptic curve standardised by NIST. Many certificate issuers sign certificates with P-256 keys.\n\nGoogle will make Chrome stop trusting certificate issuers that use P-256 keys from 15 March 2027 [^google-chrome]. Microsoft Edge follows on the same date, and Windows drops P-256 root certificates on 23 February 2027 [^ctlogs]. Apple reportedly blocks P-256 issuers on its devices from 15 March 2027 and bars new website certificates from them from 15 January [^pbx-apple]; Android will follow a similar timeline [^google-android-pqc]. Google has not said this is linked to the AI discovery [^bleeping].",
    "bank": "Every public domain, login page and subdomain must be checked, including ones a CDN or hosting provider manages. Unfixed sites get a full-page browser warning.",
-   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag]. On 5 December about 3.36 million certificates from Chrome-trusted P-256 issuers were still valid past 15 March 2027, 98.5% of them issued by Amazon Trust Services [^ctlogs].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].",
+   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag]. On 5 December about 3.36 million certificates from Chrome-trusted P-256 issuers were still valid past 15 March 2027, 98.5% of them issued by Amazon Trust Services [^ctlogs].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].\n\nGoogle Trust Services, Google's own certificate issuer, is moving away from P-256 issuing certificates towards P-384 and RSA [^google-android-pqc].",
    "related": [
     "certificates",
     "ecc",
@@ -4793,6 +4811,46 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "11 Dec 2026",
    "url": "https://political.org/2026/12/11/senate-set-for-friday-vote-on-house-passed-stopgap-spending-bill-to-avert-government-shutdown/",
    "tag": "Secondary"
+  },
+  {
+   "id": "wccftech-apple",
+   "pub": "Wccftech",
+   "title": "Apple Just Dropped A 95-Day Ultimatum On P-256 Web Encryption",
+   "date": "10 Dec 2026",
+   "url": "https://wccftech.com/apple-just-dropped-a-95-day-ultimatum-on-p-256-web-encryption-forcing-certificate-authorities-to-move-to-a-stronger-standard-or-face-trust-errors/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "pbx-apple",
+   "pub": "PBX Science",
+   "title": "Apple Joins Google in Distrusting P-256 CA Keys from March 15, 2027",
+   "date": "Dec 2026",
+   "url": "https://pbxscience.com/apple-joins-google-in-distrusting-p-256-ca-keys-from-march-15-2027/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "google-android-pqc",
+   "pub": "Google",
+   "title": "Post-quantum security on Android: From hardware to applications",
+   "date": "10 Dec 2026",
+   "url": "https://blog.google/security/post-quantum-security-on-android/",
+   "tag": "Primary"
+  },
+  {
+   "id": "wisevoter-osfi",
+   "pub": "Wisevoter",
+   "title": "OSFI Urges Federal Banks to Accelerate Post-Quantum Cryptography",
+   "date": "11 Dec 2026",
+   "url": "https://wisevoter.com/world/ca/2026/12/11/osfi-urges-accelerated-post-quantum-cryptography",
+   "tag": "Secondary"
+  },
+  {
+   "id": "runtimewire-osfi",
+   "pub": "RuntimeWire (citing Bloomberg)",
+   "title": "OSFI plans a statement this week urging banks to upgrade cryptographic protections",
+   "date": "8 Dec 2026",
+   "url": "https://runtimewire.com/article/osfi-plans-a-statement-this-week-urging-banks-to-upgrade-cryptographic",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -5013,7 +5071,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "name": "Infrastructure, PKI and certificates",
     "who": "Runs networks, certificates, key vaults and edge services.",
     "steps": [
-     "Check every public certificate chain for [[p-256|P-256]] issuers before 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge).",
+     "Check every public and mobile-app certificate chain for [[p-256|P-256]] issuers before 15 January 2027 (Apple, new certificates), 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge, Apple devices) [^pbx-apple].",
      "Turn on hybrid key exchange at load balancers, CDNs and VPNs; move to [[tls|TLS 1.3]].",
      "Ask [[hsm|HSM]] vendors which models get post-quantum firmware.",
      "Plan internal CA moves to P-384, RSA-3072 or ML-DSA."
@@ -5542,7 +5600,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      ],
      [
       "Move off P-256 certificate issuers",
-      "Required for Windows from 23 February 2027, and for Chrome and Edge from 15 March 2027 [^ctlogs] [^google-chrome].",
+      "Apple bars new P-256-signed certificates from 15 January 2027 (reported) [^pbx-apple]; required for Windows from 23 February 2027, and for Chrome, Edge and Apple devices from 15 March 2027 [^ctlogs] [^google-chrome].",
       "Now"
      ],
      [
@@ -5592,28 +5650,33 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-11T07:40:19Z",
+   "from": "2026-12-11T15:34:44Z",
    "items": [
     {
-     "tag": "Confirmed",
-     "text": "Forty-two cryptography researchers, including Turing Award winner Martin Hellman, Bruce Schneier and Dan Boneh, published a statement asking Anthropic and OpenAI to \"change course\" on their new limits [^crypto-letter]. They want controlled access to the most advanced models for defenders, arguing \"restrictions that impede defenders can give attackers an advantage\" [^crypto-letter]."
+     "tag": "Reported",
+     "text": "Apple has joined Google and Microsoft in phasing out [[p-256|P-256]] keys for certificate issuers, according to reports of its updated root programme policy [^wccftech-apple] [^pbx-apple]. Issuers must stop signing website certificates with P-256 keys by 15 January 2027, and iPhones and Macs block P-256 issuers from 15 March 2027 [^pbx-apple]."
+    },
+    {
+     "tag": "Official",
+     "text": "Google says Android will follow a timeline similar to Chrome's 15 March 2027 cut-off for P-256 certificate issuers [^google-android-pqc]. Its new Pixel 11 phone checks start-up software with a post-quantum signature, and Google Play now offers hybrid post-quantum app signing [^google-android-pqc]."
+    },
+    {
+     "tag": "Unverified",
+     "text": "Canada's bank supervisor, OSFI, is reported to have told the firms it regulates to \"immediately accelerate\" their move to post-quantum cryptography, with dated migration roadmaps [^wisevoter-osfi]. Bloomberg had reported on 8 December that a statement was coming; OSFI's own text was not yet found online [^runtimewire-osfi]."
     },
     {
      "tag": "Reported",
-     "text": "Neither lab had publicly responded to the statement by Friday afternoon, Crypto Briefing reports; both have said the restrictions are needed [^cryptobriefing-letter]."
-    },
-    {
-     "tag": "Reported",
-     "text": "The US Senate is due to vote on 11 December on the House-passed stopgap funding bill, which runs to 19 March [^political-senate-cr]. It carries the extra cyber security and AI money reported as $2 billion for the Defense Department [^house-cr-sxs] [^politico-nsa2b]."
-    },
-    {
-     "tag": "Confirmed",
-     "text": "The labs have still not publicly named the methods affected; press reports point to elliptic curves [^theblock-ecc]. NIST's faster timetable for retiring today's locks is still awaited [^nist-stmt]."
+     "text": "The US Senate vote on the stopgap funding bill, which carries extra cyber security and AI money, was still pending at the time of this update [^political-senate-cr] [^house-cr-sxs]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "11 Dec",
+     "tag": "Unverified",
+     "text": "Canada's OSFI reportedly tells regulated banks and insurers to \"immediately accelerate\" post-quantum migration [^wisevoter-osfi] [^runtimewire-osfi]."
+    },
     {
      "when": "11 Dec, 13:30 UTC",
      "tag": "Confirmed",
@@ -5628,23 +5691,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "11 Dec, 01:19 UTC",
      "tag": "Reported",
      "text": "Politico: lawmakers rattled by classified AI-lab briefings sought $2 billion for the NSA; the House-passed stopgap bill includes $2 billion for Defense Department cyber security and AI, pending the Senate [^politico-nsa2b] [^breakingdef-cr]."
-    },
-    {
-     "when": "10 Dec, 16:54 UTC",
-     "tag": "Reported",
-     "text": "ECB supervisor Frank Elderson says the ECB has action plans from all the banks it supervises and will publish good practices next year (Reuters) [^reuters-ecb-plans]."
-    },
-    {
-     "when": "10 Dec, 16:10 UTC",
-     "tag": "Reported",
-     "text": "Nextgov reports House Homeland Security members from both parties back a faster federal move after a classified briefing from OpenAI and Anthropic on 9 December [^nextgov-briefing]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-11T15:38:42Z",
-   "update": 25,
-   "v": "25-1538",
+   "recorded": "2026-12-11T17:53:17Z",
+   "update": 26,
+   "v": "26-1753",
    "voices": [
     "emma",
     "boss"
