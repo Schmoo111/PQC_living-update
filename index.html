@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-12T13:34:40Z",
-  "lastMaterial": "2026-12-12T13:34:40Z",
-  "update": 30,
+  "updated": "2026-12-12T15:35:38Z",
+  "lastMaterial": "2026-12-12T15:35:38Z",
+  "update": 31,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-12",
+   "title": "Cryptographers' statement grows to 161 signatories",
+   "body": "Corrected the signatory count on the cryptographers' statement (42 at launch, 161 on 12 December) in the event card (moved to the top), what we know, watchlist, AI-found weaknesses explainer and source label. Updated What's new; India item aged out of the last 24 hours. One new source."
+  },
   {
    "date": "2026-12-12",
    "title": "India's NITI Aayog publishes a quantum risk assessment framework",
@@ -1011,6 +1016,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "events": [
   {
+   "date": "11–12 Dec 2026",
+   "cls": "med",
+   "label": "Confirmed",
+   "topic": "Research",
+   "title": "Over 160 cryptographers ask AI labs to give defenders access to their most capable models",
+   "text": "Cryptography researchers, including Turing Award winner Martin Hellman, Bruce Schneier and Dan Boneh, published a statement on 11 December asking Anthropic and OpenAI to \"change course\" on their new limits [^crypto-letter]. Other signatories include Matthew Green, Phillip Rogaway, and Joan Daemen and Vincent Rijmen, who designed AES [^crypto-letter].\n\nThey ask the labs to give the cryptography community access to state-of-the-art models under narrow safeguards against misuse [^crypto-letter]. Their argument: \"restrictions that impede defenders can give attackers an advantage\" [^crypto-letter]. The statement responds to the labs' recent limits on using their models to probe widely used cryptography (see the card on restrictions below) [^crypto-letter] [^claude-crypto-policy].\n\nThe statement launched with 42 signatories and had 161 by 12 December: 111 academics, 34 industry researchers and 16 students [^crypto-letter]. Neither lab had publicly responded by late Friday, US time [^mlq-letter]; both have said the restrictions are needed [^cryptobriefing-letter]. The statement does not name the algorithm affected or add new technical detail [^crypto-letter].",
+   "so": "**So what:** the experts who check encryption say they cannot yet see the evidence. Independent confirmation of the weakness, and of the fixes, may take longer, so banks should keep migrating rather than wait for clarity."
+  },
+  {
    "date": "9–11 Dec 2026",
    "cls": "high",
    "label": "Reported",
@@ -1054,15 +1068,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "title": "Chrome, Edge, Windows, Android and Apple will stop trusting P-256 certificate issuers in early 2027",
    "text": "Google says Chrome will stop trusting [[certificates|certificate authority]] keys that use [[p-256|ECDSA P-256]] from 15 March 2027; affected websites need a replacement certificate [^google-chrome]. Google has not said whether this is linked to the undisclosed discovery [^bleeping].\n\nMicrosoft is following. Its Edge browser, and apps built on WebView2 (Microsoft's embedded browser), will apply the same rule from 15 March 2027 [^ctlogs] [^securityweek-ms]. Windows itself will remove trust in P-256 root certificates earlier, on 23 February 2027 [^ctlogs]. Microsoft has not yet said how it will treat some certificate chains [^ctlogs].\n\nApple is reported to have updated its root programme policy on 10 December [^wccftech-apple]. Issuers must stop signing website certificates with P-256 keys from 15 January 2027; from 15 March 2027 Apple devices block any issuer certificate using P-256 [^pbx-apple]. Website certificates themselves are not blocked if the issuers above them use stronger keys [^wccftech-apple]. Google says Android will follow a similar timeline to Chrome [^google-android-pqc].\n\nA certificate-tracking service counts 3.36 million certificates from Chrome-trusted P-256 issuers still valid after 15 March, across about 225,000 registered domains [^ctlogs]. Amazon's certificate authority issued 98.5% of them [^ctlogs]. In November, 27.5% of new web certificates came from P-256 issuers [^ctlogs].",
    "so": "**So what:** the first hard dates are now 15 January 2027 for new certificates from issuers in Apple's programme and 23 February 2027 for Windows, then 15 March for Chrome, Edge and Apple devices. Check every public, partner-facing and mobile-app certificate chain, including those issued through cloud providers."
-  },
-  {
-   "date": "11 Dec 2026",
-   "cls": "med",
-   "label": "Confirmed",
-   "topic": "Research",
-   "title": "Leading cryptographers ask AI labs to give defenders access to their most capable models",
-   "text": "Forty-two cryptography researchers, including Turing Award winner Martin Hellman, Bruce Schneier and Dan Boneh, published a statement asking Anthropic and OpenAI to \"change course\" on their new limits [^crypto-letter]. Other signatories include Matthew Green, Phillip Rogaway, and Joan Daemen and Vincent Rijmen, who designed AES [^crypto-letter].\n\nThey ask the labs to give the cryptography community access to state-of-the-art models under narrow safeguards against misuse [^crypto-letter]. Their argument: \"restrictions that impede defenders can give attackers an advantage\" [^crypto-letter]. The statement responds to the labs' recent limits on using their models to probe widely used cryptography (see the card on restrictions below) [^crypto-letter] [^claude-crypto-policy].\n\nNeither lab had publicly responded by Friday afternoon, according to Crypto Briefing; both have said the restrictions are needed [^cryptobriefing-letter]. The statement does not name the algorithm affected or add new technical detail [^crypto-letter].",
-   "so": "**So what:** the experts who check encryption say they cannot yet see the evidence. Independent confirmation of the weakness, and of the fixes, may take longer, so banks should keep migrating rather than wait for clarity."
   },
   {
    "date": "9–11 Dec 2026",
@@ -1249,7 +1254,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "yes": [
    "Canada's bank supervisor OSFI has told the banks and insurers it oversees to \"immediately accelerate\" their post-quantum move, with dated roadmaps; it sets no deadline [^osfi-pqc-letter].",
    "Block, owner of Square and Cash App, has begun its post-quantum move; one payment-hardware path already uses hybrid key exchange [^block-pq].",
-   "Forty-two cryptography researchers have publicly asked Anthropic and OpenAI to give defenders controlled access to their most capable models; the labs had not responded publicly by 11 December [^crypto-letter] [^cryptobriefing-letter].",
+   "More than 160 cryptography researchers have publicly asked Anthropic and OpenAI to give defenders controlled access to their most capable models; the labs had not responded publicly by late 11 December, US time [^crypto-letter] [^mlq-letter].",
    "Members of the US House Homeland Security Committee received a classified briefing from OpenAI and Anthropic on 9 December and back a faster federal move (Nextgov) [^nextgov-briefing]. Congress has passed a stopgap funding bill with an extra $2 billion for Pentagon cyber security and AI; Politico says lawmakers want it to help the NSA [^fnn-cr] [^afa-cr] [^politico-nsa2b].",
    "The UK government's National Cyber Action Plan says AI could undermine some encryption protecting banking, and asks organisations to take urgent action on migration planning [^gov-ncap].",
    "Australia's APRA calls post-quantum cryptography and frontier AI key supervisory priorities, and expects firms to make meaningful progress against the national cyber agency's milestones [^abc-apra-briefing].",
@@ -1461,7 +1466,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Open",
    "open": true,
-   "text": "Whether Anthropic and OpenAI respond to the 42 cryptographers' call for controlled researcher access to their models [^crypto-letter] [^cryptobriefing-letter]."
+   "text": "Whether Anthropic and OpenAI respond to the cryptographers' call (161 signatories by 12 December) for controlled researcher access to their models [^crypto-letter] [^cryptobriefing-letter]."
   },
   {
    "date": "Open",
@@ -1980,7 +1985,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "AI systems finding new flaws in encryption maths: the accelerant of 2026.",
    "plain": "In July 2026 an Anthropic model broke a test version of HAWK, a candidate signature scheme, and sped up an attack on a weakened AES [^thn-confirm]. In December the US government said AI labs had disclosed discoveries affecting cryptography in use [^konfirmity]; OpenAI and Anthropic then confirmed they each found weaknesses while testing unreleased models [^thn-confirm].\n\nThe labs say the weaknesses \"have always existed\" in the maths; they are withholding methods and adding safeguards so their models cannot help build attacks [^thn-confirm].",
    "bank": "The threat may arrive without a quantum computer, and attackers will use AI too. Expect further findings; this is why timelines are compressing.",
-   "deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety]. The same day Anthropic barred use of Claude to develop new or improved methods to break widely used cryptography, for all customers [^claude-crypto-policy]. On 7 December Chinese AI firm MiniMax said it was restricting its M4 model's advanced cryptanalysis to qualified researchers and delaying its open release [^lds-minimax]; the schemes it broke were candidates and academic designs, not deployed standards [^minimax-blog]. On 11 December 42 cryptography researchers, including Martin Hellman, Bruce Schneier and Dan Boneh, asked Anthropic and OpenAI to give defenders controlled access to state-of-the-art models under narrow safeguards [^crypto-letter].",
+   "deep": "Unknowns: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 2 December she was \"very concerned\" about cryptography weaknesses [^insjournal]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety]. The same day Anthropic barred use of Claude to develop new or improved methods to break widely used cryptography, for all customers [^claude-crypto-policy]. On 7 December Chinese AI firm MiniMax said it was restricting its M4 model's advanced cryptanalysis to qualified researchers and delaying its open release [^lds-minimax]; the schemes it broke were candidates and academic designs, not deployed standards [^minimax-blog]. On 11 December cryptography researchers (42 at launch, 161 by 12 December), including Martin Hellman, Bruce Schneier and Dan Boneh, asked Anthropic and OpenAI to give defenders controlled access to state-of-the-art models under narrow safeguards [^crypto-letter].",
    "related": [
     "cirg",
     "lattices",
@@ -4958,7 +4963,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "id": "crypto-letter",
-   "pub": "Cryptography researchers (42 signatories)",
+   "pub": "Cryptography researchers (161 signatories on 12 Dec)",
    "title": "A Statement from Cryptography Researchers",
    "date": "11 Dec 2026",
    "url": "https://cryptography-letter.ai/",
@@ -5066,6 +5071,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "title": "NITI Aayog rolls out framework to assess quantum cyber risks",
    "date": "11 Dec 2026",
    "url": "https://indiantelevision.com/regulators/niti-aayog-rolls-out-framework-to-assess-quantum-cyber-risks/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "mlq-letter",
+   "pub": "MLQ.ai",
+   "title": "140 cryptographers urge Anthropic and OpenAI to reopen models for research",
+   "date": "11 Dec 2026",
+   "url": "https://mlq.ai/news/140-cryptographers-urge-anthropic-and-openai-to-reopen-models-for-research/",
    "tag": "Secondary"
   }
  ],
@@ -5896,19 +5909,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-12T11:34:24Z",
+   "from": "2026-12-12T13:34:40Z",
    "items": [
     {
-     "tag": "Reported",
-     "text": "India's government think tank, [[niti|NITI Aayog]], has released a Quantum Risk Assessment Framework for banks, insurers, exchanges, payment firms and telecoms [^itv-niti] [^theprint-niti]. It scores each application against 18 questions and ranks it from \"immediate action\" to monitoring [^theprint-niti]."
+     "tag": "Confirmed",
+     "text": "The cryptographers' statement asking Anthropic and OpenAI to give defenders controlled access to their most capable models now has 161 signatories, up from 42 at launch [^crypto-letter]. They are 111 academics and research scientists, 34 industry researchers and 16 students and postdoctoral researchers [^crypto-letter]."
     },
     {
      "tag": "Reported",
-     "text": "The framework is advice, but NITI Aayog says it will ask the RBI and India's securities and telecoms regulators to have supervised firms run it [^adgully-niti]. Feedback on the RBI committee's 2029 roadmap is open until 22 December [^adgully-niti]."
+     "text": "Neither AI lab had publicly responded by late Friday, US time, according to MLQ.ai [^mlq-letter]. The statement still invites other cryptography researchers to sign [^crypto-letter]."
     },
     {
-     "tag": "Analysis",
-     "text": "The framework flags practical snags: larger post-quantum keys can be blocked by older firewalls, and card message formats may lack room for them [^theprint-niti]. It says banks can move only as fast as their slowest supplier [^theprint-niti]."
+     "tag": "Confirmed",
+     "text": "No new government, regulator or standards-body statements were found since the last update. The open questions remain which algorithm is affected and whether an attack needs a quantum computer [^theblock-ecc] [^nist-stmt]."
     }
    ]
   },
@@ -5916,13 +5929,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "items": [
     {
      "when": "12 Dec",
-     "tag": "Reported",
-     "text": "Leading Chinese quantum scientist Pan Jianwei says fault-tolerant quantum computers could threaten public-key encryption by 2035, and urges early migration [^ithome-pan] [^tokenpost-pan]."
+     "tag": "Confirmed",
+     "text": "The cryptographers' call for defenders to get controlled access to frontier AI models reaches 161 signatories; the labs have not publicly responded [^crypto-letter] [^mlq-letter]."
     },
     {
-     "when": "11 Dec",
+     "when": "12 Dec",
      "tag": "Reported",
-     "text": "India's NITI Aayog releases a Quantum Risk Assessment Framework for finance and telecoms, and will ask regulators to make firms use it [^itv-niti] [^adgully-niti]."
+     "text": "Leading Chinese quantum scientist Pan Jianwei says fault-tolerant quantum computers could threaten public-key encryption by 2035, and urges early migration [^ithome-pan] [^tokenpost-pan]."
     },
     {
      "when": "11 Dec",
@@ -5935,16 +5948,16 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "text": "US Senate passes the stopgap funding bill 82 to 14, including $2 billion for Pentagon cyber security and AI; it now goes to the President [^fnn-cr] [^afa-cr]."
     },
     {
-     "when": "11 Dec",
+     "when": "11 Dec, 15:59 UTC",
      "tag": "Official",
      "text": "Cloudflare sets 15 January 2027 to move its managed certificates off P-256 issuers, and 23 February for customer-uploaded ones [^cf-pqdomain]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-12T13:38:29Z",
-   "update": 30,
-   "v": "30-1338",
+   "recorded": "2026-12-12T15:38:41Z",
+   "update": 31,
+   "v": "31-1538",
    "voices": [
     "emma",
     "boss"
