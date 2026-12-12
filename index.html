@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-11T19:33:38Z",
-  "lastMaterial": "2026-12-11T17:50:33Z",
-  "update": 26,
+  "updated": "2026-12-12T07:36:22Z",
+  "lastMaterial": "2026-12-12T07:36:22Z",
+  "update": 27,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-12",
+   "title": "Cloudflare sets certificate dates; US Senate passes cyber and AI money; Block's plan",
+   "body": "New top event card on Cloudflare's P-256 certificate reissue and customer deadline, with Block's payments roadmap. US Congress card moved to Confirmed after the Senate vote. Updated What's new, what we know, actions, watchlist, US and Canada rows, PKI solutions and the infrastructure and payments teams. Five new sources."
+  },
   {
    "date": "2026-12-11",
    "title": "Apple and Android join the P-256 phase-out; Canada's OSFI reportedly urges speed",
@@ -991,6 +996,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "events": [
   {
+   "date": "11 Dec 2026",
+   "cls": "high",
+   "label": "Confirmed",
+   "topic": "Industry",
+   "title": "Cloudflare moves its certificates off P-256 by 15 January; payments firm Block publishes its plan",
+   "text": "Cloudflare, which runs a large share of the internet's websites and security services, says it is reissuing over a hundred million certificates it manages [^cf-pqdomain]. They will move from [[p-256|P-256]] issuers to [[p-384|P-384]] ones by 15 January 2027; customers using these managed certificates need do nothing [^cf-pqdomain].\n\nCustomers who upload their own certificates must reissue any P-256 chain, or switch to a managed certificate, before 23 February 2027 [^cf-pqdomain]. That is when Windows stops trusting P-256 issuers; Chrome, Edge and Apple follow on 15 March [^cf-pqdomain]. Cloudflare says over 70% of browser traffic to it already uses post-quantum encryption, and an option to refuse connections without it is due before the end of December [^cf-pqdomain]. Private [[ml-dsa|ML-DSA]] certificates for internal links follow in January 2027 [^cf-pqdomain].\n\nThe same day, payments company Block, owner of Square and Cash App, set out its approach [^block-pq]. It is mapping where encryption is used, testing [[hybrid|hybrid]] methods across payment hardware and key management, and upgrading outward-facing systems first [^block-pq]. One Square hardware set-up path already uses hybrid post-quantum key exchange; Block gave no dates for the rest [^block-pq].",
+   "so": "**So what:** certificates bought or uploaded through content-delivery, cloud and security providers are where the first deadlines bite. Ask each provider whether it reissues for you or whether you must act before 23 February."
+  },
+  {
    "date": "3–10 Dec 2026",
    "cls": "crit",
    "label": "Confirmed",
@@ -1011,11 +1025,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "9–11 Dec 2026",
    "cls": "med",
-   "label": "Reported",
+   "label": "Confirmed",
    "topic": "United States",
-   "title": "US lawmakers seek $2 billion for code-protection work after classified briefings from the AI labs",
-   "text": "After classified briefings from OpenAI and Anthropic, members of Congress pushed for $2 billion to help the [[nsa|NSA]] respond to AI threats, including moving to stronger encryption, Politico reports [^politico-nsa2b]. The temporary funding bill the House passed this week includes extra money for \"cybersecurity and artificial intelligence\" [^house-cr-sxs], reported as $2 billion for the Defense Department, which houses the NSA [^breakingdef-cr] [^politico-nsa2b]. It still needs Senate approval [^politico-nsa2b]; a Senate vote on the bill, which runs to 19 March, was scheduled for 11 December [^political-senate-cr].\n\nSenator Mark Warner called the money \"a down payment\", and lawmakers also want funding for [[nist|NIST]] [^politico-nsa2b]. JPMorgan Chase's chief executive said a White House AI task force meeting this week discussed cryptography advances [^politico-nsa2b].\n\nThe briefing to the [[us-congress|House Homeland Security Committee]] on 9 December was closed-door; members of both parties then backed speeding up the move of federal systems to [[pqc|post-quantum]] standards [^nextgov-briefing]. They asked for briefings from [[cisa|CISA]], NIST, the intelligence community and the White House cyber office [^nextgov-briefing]. On 10 December a House subcommittee held a public hearing on frontier AI and encryption risks [^house-hearing-page]. One witness, from the [[ai-now|AI Now Institute]], called coverage overheated [^ainow-testimony]. The labs have still not publicly named the methods affected [^nextgov-briefing].",
-   "so": "**So what:** Congress is starting to put money behind faster migration, not just words. Banks that serve US government clients, or are examined by US supervisors, should expect earlier federal dates to follow."
+   "title": "US Congress approves extra $2 billion for Pentagon cyber security and AI after classified briefings from the AI labs",
+   "text": "After classified briefings from OpenAI and Anthropic, members of Congress pushed for $2 billion to help the [[nsa|NSA]] respond to AI threats, including moving to stronger encryption, Politico reports [^politico-nsa2b]. The temporary funding bill the House passed this week includes extra money for \"cybersecurity and artificial intelligence\" [^house-cr-sxs], reported as $2 billion for the Defense Department, which houses the NSA [^breakingdef-cr] [^politico-nsa2b]. The Senate passed the bill 82 to 14 on 11 December, avoiding a shutdown; it funds most agencies to 19 March 2027 and goes to the President, who is expected to sign [^fnn-cr] [^afa-cr]. The $2 billion is spread across the Pentagon for cyber security and AI [^afa-cr]; the link to the NSA's encryption work is Politico's reporting [^politico-nsa2b].\n\nSenator Mark Warner called the money \"a down payment\", and lawmakers also want funding for [[nist|NIST]] [^politico-nsa2b]. JPMorgan Chase's chief executive said a White House AI task force meeting this week discussed cryptography advances [^politico-nsa2b].\n\nThe briefing to the [[us-congress|House Homeland Security Committee]] on 9 December was closed-door; members of both parties then backed speeding up the move of federal systems to [[pqc|post-quantum]] standards [^nextgov-briefing]. They asked for briefings from [[cisa|CISA]], NIST, the intelligence community and the White House cyber office [^nextgov-briefing]. On 10 December a House subcommittee held a public hearing on frontier AI and encryption risks [^house-hearing-page]. One witness, from the [[ai-now|AI Now Institute]], called coverage overheated [^ainow-testimony]. The labs have still not publicly named the methods affected [^nextgov-briefing].",
+   "so": "**So what:** Congress has now put money, not just words, behind faster defence. Banks that serve US government clients, or are examined by US supervisors, should expect earlier federal dates to follow."
   },
   {
    "date": "9–10 Dec 2026",
@@ -1200,8 +1214,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "Block, owner of Square and Cash App, has begun its post-quantum move; one payment-hardware path already uses hybrid key exchange [^block-pq].",
    "Forty-two cryptography researchers have publicly asked Anthropic and OpenAI to give defenders controlled access to their most capable models; the labs had not responded publicly by 11 December [^crypto-letter] [^cryptobriefing-letter].",
-   "Members of the US House Homeland Security Committee received a classified briefing from OpenAI and Anthropic on 9 December and back a faster federal move (Nextgov) [^nextgov-briefing]. The House-passed stopgap funding bill adds money for cyber security and AI, reported as $2 billion; Politico says lawmakers want it to help the NSA [^house-cr-sxs] [^politico-nsa2b].",
+   "Members of the US House Homeland Security Committee received a classified briefing from OpenAI and Anthropic on 9 December and back a faster federal move (Nextgov) [^nextgov-briefing]. Congress has passed a stopgap funding bill with an extra $2 billion for Pentagon cyber security and AI; Politico says lawmakers want it to help the NSA [^fnn-cr] [^afa-cr] [^politico-nsa2b].",
    "The UK government's National Cyber Action Plan says AI could undermine some encryption protecting banking, and asks organisations to take urgent action on migration planning [^gov-ncap].",
    "Australia's APRA calls post-quantum cryptography and frontier AI key supervisory priorities, and expects firms to make meaningful progress against the national cyber agency's milestones [^abc-apra-briefing].",
    "The ECB has received cyber action plans from all the banks it supervises and is assessing them individually; sector-wide findings are due in early 2027 and good practices during 2027 (Reuters) [^reuters-ecb-elderson] [^reuters-ecb-plans].",
@@ -1210,7 +1225,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "Officials and the companies say there is no immediate, widespread threat [^konfirmity] [^thn-confirm].",
    "NIST's post-quantum standards are untouched by these findings, per the companies and NIST itself [^thn-confirm] [^nist-stmt].",
    "NIST will soon publish a more aggressive timetable for retiring RSA and elliptic curves; no date yet [^nist-stmt].",
-   "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome]; Microsoft Edge follows on the same date and Windows drops P-256 roots on 23 February 2027 [^ctlogs] [^securityweek-ms]. Apple reportedly blocks P-256 issuers on its devices from 15 March 2027, with new website certificates from them barred from 15 January [^pbx-apple]; Android will follow a similar timeline [^google-android-pqc].",
+   "Chrome distrusts P-256 certificate issuers from 15 March 2027 [^google-chrome]; Microsoft Edge follows on the same date and Windows drops P-256 roots on 23 February 2027 [^ctlogs] [^securityweek-ms]. Apple reportedly blocks P-256 issuers on its devices from 15 March 2027, with new website certificates from them barred from 15 January [^pbx-apple]; Android will follow a similar timeline [^google-android-pqc]. Cloudflare will move the certificates it manages off P-256 issuers by 15 January 2027 [^cf-pqdomain].",
    "Anthropic's lattice result is theoretical and far from practical, per CIRG [^techzine].",
    "Germany's BaFin has set dated expectations for supervised firms, starting with a board-approved roadmap by 30 June 2027 [^bafin-am].",
    "Hong Kong's HKMA expects banks to be fully post-quantum ready by 2030 [^reuters-hkma]; the US FDIC is consulting on how to examine banks' migration plans [^fdic-rfi].",
@@ -1280,7 +1295,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "United States",
-    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]; the [[fdic|FDIC]] is consulting on how its IT exams should assess post-quantum migration [^fdic-rfi]; the [[fed|Federal Reserve]] chair said on 9 Dec 2026 the Fed is working with banks on preparedness and resilience, with no specific post-quantum expectation [^national-warsh] [^benzinga-warsh]; after a classified briefing from OpenAI and Anthropic on 9 Dec 2026, House Homeland Security members from both parties backed a faster federal shift, and a House-passed stopgap bill adds money for cyber security and AI, reported as $2 billion (awaiting the Senate) [^nextgov-briefing] [^politico-nsa2b]",
+    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]; the [[fdic|FDIC]] is consulting on how its IT exams should assess post-quantum migration [^fdic-rfi]; the [[fed|Federal Reserve]] chair said on 9 Dec 2026 the Fed is working with banks on preparedness and resilience, with no specific post-quantum expectation [^national-warsh] [^benzinga-warsh]; after a classified briefing from OpenAI and Anthropic on 9 Dec 2026, House Homeland Security members from both parties backed a faster federal shift, and Congress passed a stopgap bill on 11 Dec 2026 adding $2 billion for Pentagon cyber security and AI (awaiting signature) [^nextgov-briefing] [^fnn-cr] [^afa-cr]",
     "Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs]"
    ],
    [
@@ -1330,8 +1345,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Canada",
-    "Canadian Centre for Cyber Security roadmap for federal departments [^ca-cccs-roadmap]. OSFI sets out five readiness phases banks \"can consider\", with no deadline of its own [^ca-osfi-bulletin]. On 11 December OSFI reportedly told regulated firms to \"immediately accelerate\" and build dated migration roadmaps (unverified) [^wisevoter-osfi]",
-    "Federal: high-priority systems by end 2031; all by end 2035 [^ca-cccs-roadmap]"
+    "Canadian Centre for Cyber Security roadmap for federal departments [^ca-cccs-roadmap]. OSFI sets out five readiness phases banks \"can consider\", with no deadline of its own [^ca-osfi-bulletin]. On 11 December OSFI reportedly told regulated firms to \"immediately accelerate\" and build dated migration roadmaps (unverified) [^wisevoter-osfi]. OSFI's head said it will consult on AI-related guidance, including cryptographic standards, and supervise against it from 2027 [^thelogic-osfi]",
+    "Federal: high-priority systems by end 2031; all by end 2035 [^ca-cccs-roadmap]; OSFI's earlier goal for banks: core systems by 2031, all by 2035 [^thelogic-osfi]"
    ],
    [
     "Australia",
@@ -1367,7 +1382,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "items": [
     "Name one accountable executive; put PQC on the risk register and board agenda.",
     "Switch on [[hybrid|hybrid]] key exchange wherever products already support it; browsers already do [^konfirmity].",
-    "Check every public website's and mobile app's certificate chain for P-256 issuers before 15 January 2027 (Apple, new certificates), 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge, Apple devices) [^pbx-apple] [^ctlogs] [^google-chrome].",
+    "Check every public website's and mobile app's certificate chain for P-256 issuers before 15 January 2027 (Apple, new certificates), 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge, Apple devices) Include certificates uploaded to content-delivery and cloud providers; Cloudflare's deadline for these is 23 February [^pbx-apple] [^ctlogs] [^google-chrome] [^cf-pqdomain].",
     "Warn staff and customers about fake \"quantum-safe upgrade\" requests [^cyble]."
    ]
   },
@@ -1391,6 +1406,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  ],
  "watch": [
+  {
+   "date": "31 Dec 2026",
+   "text": "Cloudflare's promised option to refuse connections that cannot use post-quantum encryption, due before the end of December [^cf-pqdomain]."
+  },
   {
    "date": "Open",
    "open": true,
@@ -1439,12 +1458,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Open",
    "open": true,
-   "text": "Senate approval of the stopgap funding bill with reported $2 billion for Defense Department cyber security and AI [^politico-nsa2b] (vote scheduled 11 December; the bill runs to 19 March [^political-senate-cr]); follow-up briefings House members requested from CISA, NIST, the intelligence community and the White House cyber office [^nextgov-briefing]; the rest of the 10 December hearing testimony [^house-hearing-page]."
+   "text": "The President's signature on the stopgap bill with $2 billion for Pentagon cyber security and AI, passed by the Senate on 11 December [^fnn-cr] [^afa-cr]; how much reaches the NSA's encryption work [^politico-nsa2b]; follow-up briefings House members requested from CISA, NIST, the intelligence community and the White House cyber office [^nextgov-briefing]; the rest of the 10 December hearing testimony [^house-hearing-page]."
   },
   {
    "date": "Open",
    "open": true,
-   "text": "Publication of OSFI's reported statement telling Canadian banks to accelerate, and any dates it sets [^wisevoter-osfi] [^runtimewire-osfi]."
+   "text": "Publication of OSFI's reported statement telling Canadian banks to accelerate, any dates it sets, and its planned consultation on AI-related guidance including encryption standards [^wisevoter-osfi] [^thelogic-osfi]."
   },
   {
    "date": "31 Dec 2026",
@@ -2932,6 +2951,46 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  },
  "sources": [
+  {
+   "id": "cf-pqdomain",
+   "pub": "Cloudflare",
+   "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+   "date": "11 Dec 2026",
+   "url": "https://blog.cloudflare.com/pq-your-domain/",
+   "tag": "Primary"
+  },
+  {
+   "id": "block-pq",
+   "pub": "Block",
+   "title": "Preparing for post-quantum: Block's approach to long-term security",
+   "date": "11 Dec 2026",
+   "url": "https://block.xyz/inside/preparing-for-post-quantum-block-s-approach-to-long-term-security",
+   "tag": "Primary"
+  },
+  {
+   "id": "afa-cr",
+   "pub": "Air & Space Forces Magazine",
+   "title": "Senate Passes Three-Month Spending Bill to Avert Shutdown",
+   "date": "11 Dec 2026",
+   "url": "https://www.airandspaceforces.com/senate-passes-three-month-spending-bill-to-avert-shutdown/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "fnn-cr",
+   "pub": "Federal News Network",
+   "title": "Senate passes stopgap bill to keep government open and avert a shutdown, sending to President Trump",
+   "date": "11 Dec 2026",
+   "url": "https://federalnewsnetwork.com/government-shutdown/2026/12/senators-are-on-the-clock-as-they-try-to-avert-a-possible-government-shutdown-2/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "thelogic-osfi",
+   "pub": "The Logic",
+   "title": "OSFI to push banks to speed up their encryption fixes",
+   "date": "8 Dec 2026",
+   "url": "https://thelogic.co/briefing/osfi-to-push-banks-to-speed-up-their-encryption-fixes/",
+   "tag": "Secondary"
+  },
   {
    "id": "nextgov-briefing",
    "pub": "Nextgov/FCW",
@@ -5072,6 +5131,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "who": "Runs networks, certificates, key vaults and edge services.",
     "steps": [
      "Check every public and mobile-app certificate chain for [[p-256|P-256]] issuers before 15 January 2027 (Apple, new certificates), 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge, Apple devices) [^pbx-apple].",
+     "List certificates you upload to content-delivery and cloud providers; Cloudflare requires P-256 chains replaced before 23 February 2027 [^cf-pqdomain].",
      "Turn on hybrid key exchange at load balancers, CDNs and VPNs; move to [[tls|TLS 1.3]].",
      "Ask [[hsm|HSM]] vendors which models get post-quantum firmware.",
      "Plan internal CA moves to P-384, RSA-3072 or ML-DSA."
@@ -5088,6 +5148,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://ctlogs.dev/blog/post-quantum-tls-certificates",
       "Industry",
       "Counts of certificates and issuers hit by the Windows, Chrome and Edge cut-offs."
+     ],
+     [
+      "Cloudflare: how it is upgrading customers' certificates",
+      "https://blog.cloudflare.com/pq-your-domain/",
+      "Industry",
+      "P-256 to P-384 reissue dates and what customers must do."
      ],
      [
       "Cloudflare: state of the post-quantum internet",
@@ -5237,6 +5303,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.europol.europa.eu/cms/sites/default/files/documents/Post-quantum-cryptography-report.pdf",
       "Official",
       "Covers hardware-heavy payment use cases."
+     ],
+     [
+      "Block: preparing for post-quantum",
+      "https://block.xyz/inside/preparing-for-post-quantum-block-s-approach-to-long-term-security",
+      "Industry",
+      "How a payments firm is prioritising hardware, keys and outward-facing systems."
      ]
     ]
    },
@@ -5481,6 +5553,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      [
       "Let's Encrypt: quantum-resistant certificates from early February 2027 [^thn-confirm]",
       ""
+     ],
+     [
+      "Cloudflare: managed certificates moved to P-384 issuers by 15 January 2027; private ML-DSA certificates from January 2027 [^cf-pqdomain]",
+      ""
      ]
     ],
     "cls": "med"
@@ -5650,23 +5726,23 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-11T15:34:44Z",
+   "from": "2026-12-11T17:50:33Z",
    "items": [
     {
-     "tag": "Reported",
-     "text": "Apple has joined Google and Microsoft in phasing out [[p-256|P-256]] keys for certificate issuers, according to reports of its updated root programme policy [^wccftech-apple] [^pbx-apple]. Issuers must stop signing website certificates with P-256 keys by 15 January 2027, and iPhones and Macs block P-256 issuers from 15 March 2027 [^pbx-apple]."
+     "tag": "Official",
+     "text": "Cloudflare, a large internet infrastructure company, says it will reissue over a hundred million website certificates it manages so they no longer depend on [[p-256|P-256]] issuers, by 15 January 2027 [^cf-pqdomain]. Customers who upload their own certificates must replace P-256 chains before 23 February 2027, when Windows stops trusting them [^cf-pqdomain]."
+    },
+    {
+     "tag": "Confirmed",
+     "text": "The US Senate passed the stopgap funding bill 82 to 14 on 11 December, avoiding a shutdown; it runs to 19 March 2027 and awaits the President's expected signature [^fnn-cr] [^afa-cr]. It adds $2 billion across the Pentagon for cyber security and AI, money lawmakers linked to the NSA's encryption work [^afa-cr] [^politico-nsa2b]."
     },
     {
      "tag": "Official",
-     "text": "Google says Android will follow a timeline similar to Chrome's 15 March 2027 cut-off for P-256 certificate issuers [^google-android-pqc]. Its new Pixel 11 phone checks start-up software with a post-quantum signature, and Google Play now offers hybrid post-quantum app signing [^google-android-pqc]."
-    },
-    {
-     "tag": "Unverified",
-     "text": "Canada's bank supervisor, OSFI, is reported to have told the firms it regulates to \"immediately accelerate\" their move to post-quantum cryptography, with dated migration roadmaps [^wisevoter-osfi]. Bloomberg had reported on 8 December that a statement was coming; OSFI's own text was not yet found online [^runtimewire-osfi]."
+     "text": "Payments company Block, owner of Square and Cash App, published its post-quantum plan: outward-facing systems first, to counter [[hndl|harvest now, decrypt later]] [^block-pq]. One Square hardware set-up path already uses [[hybrid|hybrid]] post-quantum key exchange; no dates were given for the rest [^block-pq]."
     },
     {
      "tag": "Reported",
-     "text": "The US Senate vote on the stopgap funding bill, which carries extra cyber security and AI money, was still pending at the time of this update [^political-senate-cr] [^house-cr-sxs]."
+     "text": "Canada's OSFI is still expected to tell banks to speed up; its head said it will consult on AI-related guidance, including encryption standards, and supervise against it from 2027 [^thelogic-osfi]. OSFI's own statement has not yet been found online [^wisevoter-osfi]."
     }
    ]
   },
@@ -5674,8 +5750,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "items": [
     {
      "when": "11 Dec",
-     "tag": "Unverified",
-     "text": "Canada's OSFI reportedly tells regulated banks and insurers to \"immediately accelerate\" post-quantum migration [^wisevoter-osfi] [^runtimewire-osfi]."
+     "tag": "Confirmed",
+     "text": "US Senate passes the stopgap funding bill 82 to 14, including $2 billion for Pentagon cyber security and AI; it now goes to the President [^fnn-cr] [^afa-cr]."
+    },
+    {
+     "when": "11 Dec",
+     "tag": "Official",
+     "text": "Cloudflare sets 15 January 2027 to move its managed certificates off P-256 issuers, and 23 February for customer-uploaded ones [^cf-pqdomain]."
     },
     {
      "when": "11 Dec, 13:30 UTC",
@@ -5684,20 +5765,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     },
     {
      "when": "11 Dec",
-     "tag": "Reported",
-     "text": "US Senate vote scheduled on the House-passed stopgap funding bill, which includes extra cyber security and AI money, before funding lapses at midnight [^political-senate-cr] [^house-cr-sxs]."
-    },
-    {
-     "when": "11 Dec, 01:19 UTC",
-     "tag": "Reported",
-     "text": "Politico: lawmakers rattled by classified AI-lab briefings sought $2 billion for the NSA; the House-passed stopgap bill includes $2 billion for Defense Department cyber security and AI, pending the Senate [^politico-nsa2b] [^breakingdef-cr]."
+     "tag": "Unverified",
+     "text": "Canada's OSFI reportedly tells regulated banks and insurers to \"immediately accelerate\" post-quantum migration [^wisevoter-osfi] [^thelogic-osfi]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-11T17:53:17Z",
-   "update": 26,
-   "v": "26-1753",
+   "recorded": "2026-12-12T07:38:59Z",
+   "update": 27,
+   "v": "27-0738",
    "voices": [
     "emma",
     "boss"
