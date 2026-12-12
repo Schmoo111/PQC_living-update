@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-12T09:40:14Z",
-  "lastMaterial": "2026-12-12T09:40:14Z",
-  "update": 28,
+  "updated": "2026-12-12T11:34:24Z",
+  "lastMaterial": "2026-12-12T11:34:24Z",
+  "update": 29,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-12",
+   "title": "Pan Jianwei: quantum threat to public-key encryption by 2035",
+   "body": "New top event card on Pan Jianwei's 12 December keynote (2035 estimate, AI threat to post-quantum theory, QKD hybrid), marked Reported. Updated What's new, Q-Day and QKD explainers. Three new sources."
+  },
   {
    "date": "2026-12-12",
    "title": "Canada's OSFI letter confirmed: banks told to accelerate",
@@ -1000,6 +1005,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "12 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
+   "topic": "Quantum hardware",
+   "title": "China's leading quantum scientist says quantum computers could threaten today's encryption by 2035",
+   "text": "Pan Jianwei, a member of the Chinese Academy of Sciences who leads much of China's quantum research, spoke at a national quantum technology conference on 12 December [^ithome-pan] [^tokenpost-pan]. He said general-purpose, [[error-correction|fault-tolerant]] quantum computers could arrive by 2035 and would seriously threaten current public-key encryption [^ithome-pan]. Reports say scholars at an October closed-door meeting expected large-scale error correction by 2030 [^ithome-pan] [^ifeng-pan].\n\nHe said AI is already a real threat to today's encryption, and is unsettling the theory behind [[pqc|post-quantum cryptography]], citing Anthropic's late-November quantum algorithm [^ithome-pan]. The UK's [[ncsc|NCSC]] has said that algorithm does not threaten [[ml-kem|ML-KEM]] or [[ml-dsa|ML-DSA]] in practice [^ncsc-lattice]. He recommended combining post-quantum cryptography with [[qkd|quantum key distribution]] [^ithome-pan].\n\nThese are reported remarks: no transcript or official text has been published, and the 2035 date is an expert estimate, not a forecast from a government agency [^ithome-pan] [^tokenpost-pan].",
+   "so": "**So what:** A 2035 estimate from a leading quantum scientist sits inside most banks' migration horizon, so it supports today's urgency rather than changing plans. Banks should not treat quantum key distribution as a substitute for post-quantum cryptography [^ncsc-qkd]."
+  },
   {
    "date": "11 Dec 2026",
    "cls": "high",
@@ -1902,7 +1916,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The day a quantum computer can break today's public-key encryption in practical time.",
    "plain": "Also called a cryptographically relevant quantum computer (CRQC). None exists [^encon].\n\nThe Global Risk Institute's expert survey puts the chance within 10 years at 28–49%, its highest yet, and 51–70% within 15 years [^gri] [^yellow]. That survey predates 2026's cost reductions [^yellow]. An independent model puts it nearer 1 in 6 by 2035 [^horizon].",
    "bank": "Plan against the early end of the range: a state that built one might keep it quiet.",
-   "deep": "The survey defines it as factoring RSA-2048 in under 24 hours [^gri]. Use the [[mosca|Mosca test]] to turn the odds into a decision.",
+   "deep": "The survey defines it as factoring RSA-2048 in under 24 hours [^gri]. Use the [[mosca|Mosca test]] to turn the odds into a decision.\n\nOn 12 December 2026 Pan Jianwei, a leading Chinese quantum physicist, said fault-tolerant quantum computers could threaten current public-key encryption by 2035 (reported) [^ithome-pan] [^tokenpost-pan].",
    "related": [
     "mosca",
     "hndl",
@@ -2247,7 +2261,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "Sharing keys using quantum physics over special hardware; not a substitute for PQC.",
    "plain": "QKD uses the physics of light to share keys and detect eavesdropping. It needs dedicated hardware and links, and it cannot do digital signatures [^ncsc-qsc].",
    "bank": "Not a migration strategy. At most, a supplement on specific high-value links, always alongside PQC.",
-   "deep": "The UK NCSC will not support QKD for government or military use, calls PQC the best mitigation, and says other sectors should not rely on QKD alone [^ncsc-qkd]. QKD also provides no authentication, so PQC is still needed [^cf-ipsec].",
+   "deep": "The UK NCSC will not support QKD for government or military use, calls PQC the best mitigation, and says other sectors should not rely on QKD alone [^ncsc-qkd]. QKD also provides no authentication, so PQC is still needed [^cf-ipsec]. In December 2026 the Chinese quantum scientist Pan Jianwei argued for combining QKD with post-quantum cryptography, calling QKD the only method with security provable from information theory (reported) [^ithome-pan].",
    "related": [
     "pqc",
     "ppk"
@@ -4977,6 +4991,30 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "8 Dec 2026",
    "url": "https://runtimewire.com/article/osfi-plans-a-statement-this-week-urging-banks-to-upgrade-cryptographic",
    "tag": "Secondary"
+  },
+  {
+   "id": "ithome-pan",
+   "pub": "IT之家 (IT Home, citing Shanghai Securities News)",
+   "title": "潘建伟院士：2035 年量子计算机或威胁现行公钥密码，建议尽早迁移加密体系",
+   "date": "12 Dec 2026",
+   "url": "https://www.ithome.com/1/040/999.htm",
+   "tag": "Secondary"
+  },
+  {
+   "id": "tokenpost-pan",
+   "pub": "TokenPost",
+   "title": "Pan Jianwei Says Quantum Computers Could Threaten Public-Key Encryption by 2035",
+   "date": "12 Dec 2026",
+   "url": "https://tokenpost.com/news/technology/73725",
+   "tag": "Secondary"
+  },
+  {
+   "id": "ifeng-pan",
+   "pub": "Phoenix Tech (ifeng.com, republishing IT Home)",
+   "title": "潘建伟院士：2035年量子计算机或威胁现行公钥密码",
+   "date": "12 Dec 2026",
+   "url": "https://tech.ifeng.com/c/8yndhUos1nB",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -5805,24 +5843,29 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-12T07:36:22Z",
+   "from": "2026-12-12T09:40:14Z",
    "items": [
     {
-     "tag": "Official",
-     "text": "Canada's bank supervisor [[osfi|OSFI]] has published its letter telling banks, insurers and trust companies to \"immediately accelerate\" their move to post-quantum cryptography [^osfi-pqc-letter]. This confirms what earlier reports said OSFI would do [^thelogic-osfi]."
+     "tag": "Reported",
+     "text": "Pan Jianwei, China's best-known quantum physicist, said on 12 December that error-corrected [[quantum-computer|quantum computers]] could seriously threaten today's public-key encryption by 2035 [^ithome-pan] [^tokenpost-pan]. He urged an early move to new, quantum-resistant encryption [^ithome-pan]."
     },
     {
-     "tag": "Official",
-     "text": "OSFI wants roadmaps with milestones, owners and risk-based priorities, covering critical systems, sensitive data and suppliers [^osfi-pqc-letter]. It sets no deadline, but says uncertainty over timing should not cause delay, and supervisors will check progress [^osfi-pqc-letter]."
+     "tag": "Reported",
+     "text": "He also said AI is a real threat to today's encryption and is shaking the theory behind [[pqc|post-quantum cryptography]], citing Anthropic's late-November quantum algorithm [^ithome-pan] [^ifeng-pan]. Experts, including the UK's NCSC, have said that work does not threaten the NIST standards in practice [^ncsc-lattice]."
     },
     {
-     "tag": "Official",
-     "text": "The letter points to a 5 December advisory from Canada's national cyber agency [^osfi-pqc-letter]. It finds no evidence modern encryption is broadly broken, but asks firms to name an executive lead, inventory their cryptography and question suppliers [^cccs-ai-crypto]."
+     "tag": "Analysis",
+     "text": "Pan recommends pairing post-quantum cryptography with [[qkd|quantum key distribution]], special hardware that shares keys using physics [^ithome-pan]. The UK's NCSC does not support QKD for government use and calls post-quantum cryptography the best fix [^ncsc-qkd]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "12 Dec",
+     "tag": "Reported",
+     "text": "Leading Chinese quantum scientist Pan Jianwei says fault-tolerant quantum computers could threaten public-key encryption by 2035, and urges early migration [^ithome-pan] [^tokenpost-pan]."
+    },
     {
      "when": "11 Dec",
      "tag": "Official",
@@ -5846,9 +5889,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   },
   "audio": {
-   "recorded": "2026-12-12T09:42:51Z",
-   "update": 28,
-   "v": "28-0942",
+   "recorded": "2026-12-12T11:37:18Z",
+   "update": 29,
+   "v": "29-1137",
    "voices": [
     "emma",
     "boss"
