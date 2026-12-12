@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-12T07:36:22Z",
-  "lastMaterial": "2026-12-12T07:36:22Z",
-  "update": 27,
+  "updated": "2026-12-12T09:40:14Z",
+  "lastMaterial": "2026-12-12T09:40:14Z",
+  "update": 28,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-12",
+   "title": "Canada's OSFI letter confirmed: banks told to accelerate",
+   "body": "New top event card on OSFI's 11 December letter and the Canadian Centre for Cyber Security's 5 December advisory; OSFI items moved from unverified to official. Updated What's new, what we know, Canada row, watchlist, risk and board teams. New OSFI and Cyber Centre explainers. Two new sources."
+  },
   {
    "date": "2026-12-12",
    "title": "Cloudflare sets certificate dates; US Senate passes cyber and AI money; Block's plan",
@@ -999,6 +1004,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "11 Dec 2026",
    "cls": "high",
    "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "Canada's bank supervisor tells banks and insurers to immediately accelerate post-quantum migration",
+   "text": "Canada's financial regulator, [[osfi|OSFI]], published a letter on 11 December telling the banks, insurers and trust companies it supervises to \"immediately accelerate\" their move to post-quantum cryptography [^osfi-pqc-letter]. This confirms reports from earlier in the week [^thelogic-osfi].\n\nOSFI expects actionable roadmaps with milestones, clear owners and risk-based priorities, covering critical systems, sensitive data and suppliers [^osfi-pqc-letter]. Plans should follow the national cyber agency's milestones, favour post-quantum algorithms at the highest security level, and stay easy to swap [^osfi-pqc-letter]. It sets no new deadline: \"uncertainty\" about timing \"should not delay these efforts\", and supervisors will check progress [^osfi-pqc-letter].\n\nThe letter points to a 5 December advisory from the [[cccs|Canadian Centre for Cyber Security]] [^osfi-pqc-letter]. That advisory found no evidence modern encryption is broadly broken, but asks firms to name an executive lead, inventory their cryptography and question suppliers [^cccs-ai-crypto]. Canada's federal targets remain high-priority systems by 2031 and everything by 2035 [^cccs-ai-crypto].",
+   "so": "**So what:** Canada joins Germany, Hong Kong, New York and the UK in putting post-quantum plans on the supervisory agenda. A bank with Canadian operations should expect to show a dated roadmap, not just an intention."
+  },
+  {
+   "date": "11 Dec 2026",
+   "cls": "high",
+   "label": "Confirmed",
    "topic": "Industry",
    "title": "Cloudflare moves its certificates off P-256 by 15 January; payments firm Block publishes its plan",
    "text": "Cloudflare, which runs a large share of the internet's websites and security services, says it is reissuing over a hundred million certificates it manages [^cf-pqdomain]. They will move from [[p-256|P-256]] issuers to [[p-384|P-384]] ones by 15 January 2027; customers using these managed certificates need do nothing [^cf-pqdomain].\n\nCustomers who upload their own certificates must reissue any P-256 chain, or switch to a managed certificate, before 23 February 2027 [^cf-pqdomain]. That is when Windows stops trusting P-256 issuers; Chrome, Edge and Apple follow on 15 March [^cf-pqdomain]. Cloudflare says over 70% of browser traffic to it already uses post-quantum encryption, and an option to refuse connections without it is due before the end of December [^cf-pqdomain]. Private [[ml-dsa|ML-DSA]] certificates for internal links follow in January 2027 [^cf-pqdomain].\n\nThe same day, payments company Block, owner of Square and Cash App, set out its approach [^block-pq]. It is mapping where encryption is used, testing [[hybrid|hybrid]] methods across payment hardware and key management, and upgrading outward-facing systems first [^block-pq]. One Square hardware set-up path already uses hybrid post-quantum key exchange; Block gave no dates for the rest [^block-pq].",
@@ -1214,6 +1228,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "Canada's bank supervisor OSFI has told the banks and insurers it oversees to \"immediately accelerate\" their post-quantum move, with dated roadmaps; it sets no deadline [^osfi-pqc-letter].",
    "Block, owner of Square and Cash App, has begun its post-quantum move; one payment-hardware path already uses hybrid key exchange [^block-pq].",
    "Forty-two cryptography researchers have publicly asked Anthropic and OpenAI to give defenders controlled access to their most capable models; the labs had not responded publicly by 11 December [^crypto-letter] [^cryptobriefing-letter].",
    "Members of the US House Homeland Security Committee received a classified briefing from OpenAI and Anthropic on 9 December and back a faster federal move (Nextgov) [^nextgov-briefing]. Congress has passed a stopgap funding bill with an extra $2 billion for Pentagon cyber security and AI; Politico says lawmakers want it to help the NSA [^fnn-cr] [^afa-cr] [^politico-nsa2b].",
@@ -1345,7 +1360,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Canada",
-    "Canadian Centre for Cyber Security roadmap for federal departments [^ca-cccs-roadmap]. OSFI sets out five readiness phases banks \"can consider\", with no deadline of its own [^ca-osfi-bulletin]. On 11 December OSFI reportedly told regulated firms to \"immediately accelerate\" and build dated migration roadmaps (unverified) [^wisevoter-osfi]. OSFI's head said it will consult on AI-related guidance, including cryptographic standards, and supervise against it from 2027 [^thelogic-osfi]",
+    "Canadian Centre for Cyber Security roadmap for federal departments [^ca-cccs-roadmap]. OSFI sets out five readiness phases banks \"can consider\" [^ca-osfi-bulletin]. On 11 December OSFI told regulated firms to \"immediately accelerate\" and build migration roadmaps with milestones, owners and priorities; it sets no deadline and will check progress in supervision [^osfi-pqc-letter]. OSFI's head said it will consult on AI-related guidance, including cryptographic standards, and supervise against it from 2027 [^thelogic-osfi]",
     "Federal: high-priority systems by end 2031; all by end 2035 [^ca-cccs-roadmap]; OSFI's earlier goal for banks: core systems by 2031, all by 2035 [^thelogic-osfi]"
    ],
    [
@@ -1463,7 +1478,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Open",
    "open": true,
-   "text": "Publication of OSFI's reported statement telling Canadian banks to accelerate, any dates it sets, and its planned consultation on AI-related guidance including encryption standards [^wisevoter-osfi] [^thelogic-osfi]."
+   "text": "OSFI's planned consultation on AI-related guidance, including encryption standards, and how supervisors test banks' accelerated roadmaps [^thelogic-osfi] [^osfi-pqc-letter]."
   },
   {
    "date": "31 Dec 2026",
@@ -2948,9 +2963,61 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "AI Now Institute",
     "AI Now"
    ]
+  },
+  "osfi": {
+   "group": "events",
+   "title": "OSFI (Office of the Superintendent of Financial Institutions)",
+   "short": "Canada's federal regulator of banks, insurers and trust companies.",
+   "plain": "OSFI supervises federally regulated financial institutions in Canada, including banks and foreign bank branches. Its technology and cyber rule is Guideline B-13 [^osfi-pqc-letter].",
+   "bank": "Banks with Canadian operations, including foreign bank branches, are covered by OSFI's expectations.",
+   "deep": "OSFI published quantum readiness bulletins in April 2024 and March 2026; the 2026 bulletin sets out five readiness phases firms \"can consider\" [^ca-osfi-bulletin] [^osfi-pqc-letter].\n\nOn 11 December 2026 it issued a letter telling institutions to \"immediately accelerate their transition to post-quantum cryptography\" [^osfi-pqc-letter]. It asks for roadmaps with milestones, owners and risk-based priorities, covering critical systems, sensitive data and suppliers, aligned with the [[cccs|Canadian Centre for Cyber Security]]'s milestones [^osfi-pqc-letter]. It asks firms to favour post-quantum algorithms at the highest security level and keep them replaceable [^osfi-pqc-letter]. The letter sets no deadline; OSFI will check progress through ordinary supervision [^osfi-pqc-letter].",
+   "related": [
+    "cccs",
+    "crypto-agility",
+    "inventory",
+    "nsa",
+    "nist"
+   ],
+   "aliases": [
+    "OSFI"
+   ]
+  },
+  "cccs": {
+   "group": "events",
+   "title": "Canadian Centre for Cyber Security",
+   "short": "Canada's national cyber security agency, part of its signals intelligence agency.",
+   "plain": "The Cyber Centre gives cyber security advice to Canadian government, businesses and the public. It sets the timetable for Canada's federal move to post-quantum cryptography [^ca-cccs-roadmap].",
+   "bank": "Canada's bank supervisor, OSFI, tells banks to align their plans with the Cyber Centre's milestones [^osfi-pqc-letter].",
+   "deep": "Its federal roadmap asks departments to move high-priority systems by the end of 2031 and everything else by the end of 2035 [^ca-cccs-roadmap].\n\nOn 5 December 2026 it said AI advances may speed up research into code-breaking, while finding no evidence that modern encryption has been broadly broken [^cccs-ai-crypto]. It asks organisations to name an executive lead, inventory their [[public-key|public-key]] cryptography, start with critical and outward-facing systems, question suppliers and build [[crypto-agility|crypto-agility]] [^cccs-ai-crypto].",
+   "related": [
+    "osfi",
+    "inventory",
+    "crypto-agility",
+    "hndl"
+   ],
+   "aliases": [
+    "Canadian Centre for Cyber Security",
+    "Cyber Centre"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "osfi-pqc-letter",
+   "pub": "OSFI",
+   "title": "OSFI expects institutions to accelerate post-quantum cryptography (PQC) migration",
+   "date": "11 Dec 2026",
+   "url": "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
+   "tag": "Primary"
+  },
+  {
+   "id": "cccs-ai-crypto",
+   "pub": "Canadian Centre for Cyber Security",
+   "title": "Advances in artificial intelligence reinforce the need to prepare for future cryptographic threats",
+   "date": "5 Dec 2026",
+   "url": "https://cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats",
+   "tag": "Primary"
+  },
   {
    "id": "cf-pqdomain",
    "pub": "Cloudflare",
@@ -4940,6 +5007,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "Board oversight, a multi-year plan and regular reporting."
      ],
      [
+      "Canadian Centre for Cyber Security: AI and future cryptographic threats",
+      "https://cyber.gc.ca/en/guidance/advances-artificial-intelligence-reinforce-need-prepare-future-cryptographic-threats",
+      "Official",
+      "Five plain steps for leaders, starting with naming an executive lead."
+     ],
+     [
       "Bank of England: Financial Stability Report, November 2026",
       "https://www.bankofengland.co.uk/-/media/boe/files/financial-stability-report/2026/financial-stability-report-november-2026.pdf",
       "Official",
@@ -4973,7 +5046,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Add PQC to the risk taxonomy, with data shelf-life as the key factor (the [[mosca|Mosca test]]).",
      "Map each market's expectations: deadlines table above.",
      "Prepare evidence for supervisors who now check readiness directly, such as the ECB: a dated plan, inventory coverage and supplier commitments [^reuters-ecb-elderson].",
-     "Track supervisor surveys and letters (EBA, ECB, BaFin, Bank of England and PRA, FINMA, HKMA, APRA, MAS, NYDFS, FDIC, RBI) [^sidley-nydfs] [^bafin-am].",
+     "Track supervisor surveys and letters (EBA, ECB, BaFin, Bank of England and PRA, FINMA, HKMA, APRA, MAS, OSFI, NYDFS, FDIC, RBI) [^sidley-nydfs] [^bafin-am].",
      "Set audit tests for inventory completeness and vendor roadmaps."
     ],
     "links": [
@@ -4988,6 +5061,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
       "Official",
       "Standards hold; migration should speed up; a tighter retirement timetable is coming."
+     ],
+     [
+      "OSFI letter: accelerate post-quantum migration (11 Dec 2026)",
+      "https://www.osfi-bsif.gc.ca/en/guidance/guidance-library/osfi-expects-institutions-accelerate-post-quantum-cryptography-pqc-migration",
+      "Official",
+      "What Canada's bank supervisor now expects: roadmaps with milestones, owners and priorities."
      ],
      [
       "FDIC request for information on IT examinations (Dec 2026)",
@@ -5726,28 +5805,29 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-11T17:50:33Z",
+   "from": "2026-12-12T07:36:22Z",
    "items": [
     {
      "tag": "Official",
-     "text": "Cloudflare, a large internet infrastructure company, says it will reissue over a hundred million website certificates it manages so they no longer depend on [[p-256|P-256]] issuers, by 15 January 2027 [^cf-pqdomain]. Customers who upload their own certificates must replace P-256 chains before 23 February 2027, when Windows stops trusting them [^cf-pqdomain]."
-    },
-    {
-     "tag": "Confirmed",
-     "text": "The US Senate passed the stopgap funding bill 82 to 14 on 11 December, avoiding a shutdown; it runs to 19 March 2027 and awaits the President's expected signature [^fnn-cr] [^afa-cr]. It adds $2 billion across the Pentagon for cyber security and AI, money lawmakers linked to the NSA's encryption work [^afa-cr] [^politico-nsa2b]."
+     "text": "Canada's bank supervisor [[osfi|OSFI]] has published its letter telling banks, insurers and trust companies to \"immediately accelerate\" their move to post-quantum cryptography [^osfi-pqc-letter]. This confirms what earlier reports said OSFI would do [^thelogic-osfi]."
     },
     {
      "tag": "Official",
-     "text": "Payments company Block, owner of Square and Cash App, published its post-quantum plan: outward-facing systems first, to counter [[hndl|harvest now, decrypt later]] [^block-pq]. One Square hardware set-up path already uses [[hybrid|hybrid]] post-quantum key exchange; no dates were given for the rest [^block-pq]."
+     "text": "OSFI wants roadmaps with milestones, owners and risk-based priorities, covering critical systems, sensitive data and suppliers [^osfi-pqc-letter]. It sets no deadline, but says uncertainty over timing should not cause delay, and supervisors will check progress [^osfi-pqc-letter]."
     },
     {
-     "tag": "Reported",
-     "text": "Canada's OSFI is still expected to tell banks to speed up; its head said it will consult on AI-related guidance, including encryption standards, and supervise against it from 2027 [^thelogic-osfi]. OSFI's own statement has not yet been found online [^wisevoter-osfi]."
+     "tag": "Official",
+     "text": "The letter points to a 5 December advisory from Canada's national cyber agency [^osfi-pqc-letter]. It finds no evidence modern encryption is broadly broken, but asks firms to name an executive lead, inventory their cryptography and question suppliers [^cccs-ai-crypto]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "11 Dec",
+     "tag": "Official",
+     "text": "Canada's OSFI publishes its letter telling regulated banks and insurers to \"immediately accelerate\" post-quantum migration, with dated roadmaps but no new deadline [^osfi-pqc-letter]."
+    },
     {
      "when": "11 Dec",
      "tag": "Confirmed",
@@ -5762,18 +5842,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "11 Dec, 13:30 UTC",
      "tag": "Confirmed",
      "text": "42 cryptographers publish a statement asking Anthropic and OpenAI to give defenders controlled access to their most advanced models [^crypto-letter] [^cryptobriefing-letter]."
-    },
-    {
-     "when": "11 Dec",
-     "tag": "Unverified",
-     "text": "Canada's OSFI reportedly tells regulated banks and insurers to \"immediately accelerate\" post-quantum migration [^wisevoter-osfi] [^thelogic-osfi]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-12T07:38:59Z",
-   "update": 27,
-   "v": "27-0738",
+   "recorded": "2026-12-12T09:42:51Z",
+   "update": 28,
+   "v": "28-0942",
    "voices": [
     "emma",
     "boss"
