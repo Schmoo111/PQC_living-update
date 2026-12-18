@@ -474,19 +474,25 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   <div class="dbody" id="dbody"></div>
 </aside>
 
-<script type="application/json" id="data">{
+<script type="application/json" id="data">
+{
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-18T15:33:58Z",
-  "lastMaterial": "2026-12-18T15:33:58Z",
-  "update": 57,
+  "updated": "2026-12-18T17:41:58Z",
+  "lastMaterial": "2026-12-18T17:41:58Z",
+  "update": 58,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-18",
+   "title": "Microsoft brings its post-quantum deadline forward to the end of 2027",
+   "body": "New event card on Microsoft's end-2027 target and its joining the Post-Quantum Cryptography Alliance. What's new, industry clock pin, watch list, supplier, infrastructure and architecture steps, and library examples updated. New explainer: Post-Quantum Cryptography Alliance. Three new sources."
+  },
   {
    "date": "2026-12-18",
    "title": "Fiserv launches a post-quantum security service for banks",
@@ -1096,13 +1102,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      },
      {
       "type": "pin",
-      "at": 2029.5,
-      "label": "Microsoft critical products",
+      "at": 2027.95,
+      "label": "Microsoft critical products (end 2027)",
       "warm": true,
       "id": "microsoft-2029",
       "see": "watch",
-      "title": "Microsoft's target for its products and services",
-      "when": "2029",
+      "title": "Microsoft's target for its critical products and services",
+      "when": "End of 2027 (was 2029)",
       "dates": [
        [
         "Aug 2025",
@@ -1115,12 +1121,18 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
        [
         "8 Dec 2026",
         "Microsoft's president warns AI could bring the encryption-breaking date forward and asks Congress for AI safety laws in the first half of 2027 [^ms-aisafety]."
+       ],
+       [
+        "18 Dec 2026",
+        "Microsoft reportedly brings its target for critical products and services forward to the end of 2027; a roadmap is due in late January [^cyberscoop-ms]."
        ]
       ],
-      "text": "In June 2026 Microsoft set 2029 as the goal for its products and services, as it said the risk timeline had shifted [^ms-2029]. Its earlier roadmap aimed to complete by 2033 [^ms-2025]. For a bank running Microsoft software, these dates set the pace for much of the estate. Microsoft is named here as an example, not an endorsement.",
+      "text": "Microsoft now reportedly aims to move its critical products and services to post-quantum encryption by the end of 2027 [^cyberscoop-ms]. In June 2026 it had set 2029 [^ms-2029], and its earlier roadmap aimed to complete by 2033 [^ms-2025]. For a bank running Microsoft software, these dates set the pace for much of the estate. Microsoft is named here as an example, not an endorsement.",
       "related": [
        "pqc",
-       "crypto-agility"
+       "crypto-agility",
+       "hybrid",
+       "pqca"
       ]
      }
     ]
@@ -1149,6 +1161,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "18 Dec 2026",
+   "cls": "high",
+   "label": "Reported",
+   "topic": "Suppliers",
+   "title": "Microsoft brings its post-quantum deadline forward two years, to the end of 2027",
+   "text": "Microsoft says it will move its critical products and services to [[pqc|post-quantum encryption]] by the end of 2027, according to two news reports [^cyberscoop-ms] [^cb-ms-2027]. In June it had set 2029 as the goal [^ms-2029].\n\n**Why.** Mark Russinovich, the chief technology officer of Microsoft's Azure cloud, linked the change to \"an AI-accelerated threat landscape\" [^cyberscoop-ms]. This follows the AI labs' finding that AI can discover new attacks on today's encryption maths [^cyberscoop-ms].\n\n**How.** Microsoft says it will use [[hybrid|hybrid]] protection, running today's and the new methods together during the move [^cyberscoop-ms]. It has joined the [[pqca|Post-Quantum Cryptography Alliance]], a Linux Foundation group working on ways to change encryption by settings rather than code rewrites [^cyberscoop-ms] [^lf-pqca].\n\n**What is not yet known.** Microsoft has not said which products count as critical. It says it will publish its plan and roadmap in late January [^cyberscoop-ms]. This page has not yet retrieved Microsoft's own announcement, so details rest on press reports.",
+   "so": "**So what:** much of a bank's estate runs on Microsoft software, so this date sets the pace for many internal systems. Ask which of your Microsoft products are in scope, and plan testing and upgrades for 2027."
+  },
   {
    "date": "18 Dec 2026",
    "cls": "med",
@@ -1839,6 +1860,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "Fiserv's promised details on partners and timing for its post-quantum service, and whether other core banking and payment suppliers publish dated plans [^fiserv-pqc]."
   },
   {
+   "date": "Late Jan 2027",
+   "text": "Microsoft's promised detailed post-quantum plan and roadmap: which products count as critical, and the dates for each [^cyberscoop-ms]."
+  },
+  {
    "date": "1 Jul 2027",
    "text": "JPMorgan's reported target for adopting post-quantum encryption in some areas; whether other banks or suppliers publicly match it [^reuters-jpm-july]."
   },
@@ -2045,7 +2070,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "2029",
-   "text": "Microsoft's target for moving its products and services [^ms-2029]. India: RBI committee's proposed date for full post-quantum adoption in finance [^reuters-rbi]. Denmark: recommended date for high-priority systems (end-2029) [^dk-roadmap]."
+   "text": "Microsoft's earlier target for moving its products and services, now reportedly brought forward to the end of 2027 [^ms-2029] [^cyberscoop-ms]. India: RBI committee's proposed date for full post-quantum adoption in finance [^reuters-rbi]. Denmark: recommended date for high-priority systems (end-2029) [^dk-roadmap]."
   },
   {
    "date": "2030–2031",
@@ -4049,9 +4074,52 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "Quantum Safe Financial Forum",
     "QSFF"
    ]
+  },
+  "pqca": {
+   "group": "fix",
+   "title": "Post-Quantum Cryptography Alliance (PQCA)",
+   "short": "An open-source group, run by the Linux Foundation, that builds and shares reliable post-quantum encryption software.",
+   "plain": "The Linux Foundation is a non-profit that hosts open-source software projects. In February 2024 it launched this alliance to produce well-tested, ready-to-use software for the new [[pqc|post-quantum]] standards [^lf-pqca].",
+   "bank": "Much commercial software quietly uses open-source encryption code. Ask suppliers which libraries they rely on and when those libraries gain post-quantum support. Membership of the alliance is not a product promise.",
+   "deep": "Founding members included AWS, Cisco, Google, IBM, NVIDIA and the University of Waterloo [^lf-pqca]. Its projects include Open Quantum Safe, started at Waterloo in 2014, and a package of production-ready code beginning with ML-KEM [^lf-pqca].\n\nIn December 2026 Microsoft reportedly joined, to help set a common way to change encryption through configuration rather than rewriting applications [^cyberscoop-ms]. That idea is called [[crypto-agility|crypto-agility]].",
+   "related": [
+    "pqc",
+    "crypto-agility",
+    "ml-kem",
+    "hybrid"
+   ],
+   "aliases": [
+    "Post-Quantum Cryptography Alliance",
+    "PQCA",
+    "Open Quantum Safe"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "cyberscoop-ms",
+   "pub": "CyberScoop",
+   "title": "Microsoft joins tech industry push for faster post-quantum encryption adoption",
+   "date": "18 Dec 2026",
+   "url": "https://cyberscoop.com/microsoft-accelerates-post-quantum-cryptography-2027-linux-foundation/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "cb-ms-2027",
+   "pub": "Crypto Briefing",
+   "title": "Microsoft to transition to post-quantum cryptography by end of 2027",
+   "date": "18 Dec 2026",
+   "url": "https://cryptobriefing.com/microsoft-to-transition-to-post-quantum-cryptography-by-end-of-2027/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "lf-pqca",
+   "pub": "Linux Foundation",
+   "title": "Post-Quantum Cryptography Alliance Launches to Advance Post-Quantum Cryptography",
+   "date": "6 Feb 2024",
+   "url": "https://www.linuxfoundation.org/press/announcing-the-post-quantum-cryptography-alliance-pqca",
+   "tag": "Primary"
+  },
   {
    "id": "cbs-amodei",
    "pub": "CBS News",
@@ -7468,6 +7536,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Ask every certificate supplier to confirm that new and renewed certificates no longer use P-256 issuers; a 90-day certificate issued from 15 December outlasts the 15 March cut-off [^hurst-ca].",
      "List certificates you upload to content-delivery and cloud providers; Cloudflare requires P-256 chains replaced before 23 February 2027 [^cf-pqdomain].",
      "Turn on hybrid key exchange at load balancers, CDNs and VPNs; move to [[tls|TLS 1.3]].",
+     "Plan 2027 testing windows for Microsoft systems: its critical products reportedly move to post-quantum encryption by the end of 2027, using hybrid protection [^cyberscoop-ms].",
      "Ask [[hsm|HSM]] vendors which models get post-quantum firmware, and which hold [[validation|FIPS 140-3]] approval covering it; few do yet [^hurst-fips].",
      "Plan internal CA moves to P-384, RSA-3072 or ML-DSA.",
      "Name the key type in every script that creates [[ssh|SSH]] login keys: OpenSSH's default is changing to P-384, and some services may not accept it [^gbh-openssh] [^devto-openssh].",
@@ -7598,6 +7667,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Add PQC questions to vendor due diligence and renewals.",
      "Require dated roadmaps for ML-KEM, ML-DSA and hybrid support.",
      "Ask critical suppliers whether they could support a mid-2027 date for priority systems. A large US bank is reportedly working with its vendors towards 1 July 2027, so supplier capacity may be squeezed [^reuters-jpm-july].",
+     "Ask large platform suppliers to confirm which of your products fall within their new dates. Microsoft reportedly now targets the end of 2027 for critical products, with a roadmap due in late January [^cyberscoop-ms].",
      "Separate advisory offers from product commitments. Core banking and payment suppliers have begun selling post-quantum services, but without dates for their own platforms [^fiserv-pqc]. Ask for both.",
      "Write migration commitments into contracts with critical suppliers; BaFin expects this by end-2028 [^bafin-am].",
      "Prioritise suppliers that hold long-lived data or sign software.",
@@ -7888,6 +7958,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      ],
      [
       "Open Quantum Safe: open-source libraries for testing [^oqs]",
+      ""
+     ],
+     [
+      "Microsoft reportedly targets the end of 2027 for post-quantum protection in its critical products, and has joined the Linux Foundation's open-source alliance [^cyberscoop-ms] [^lf-pqca].",
       ""
      ]
     ],
@@ -8190,24 +8264,29 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-18T07:37:22Z",
+   "from": "2026-12-18T15:33:58Z",
    "items": [
     {
-     "tag": "Official",
-     "text": "Fiserv, a large supplier of core banking and payment systems to US banks and credit unions, launched a post-quantum security service on 18 December [^fiserv-pqc]."
+     "tag": "Reported",
+     "text": "Microsoft has brought forward its deadline for moving critical products and services to [[pqc|post-quantum encryption]], from 2029 to the end of 2027, citing \"an AI-accelerated threat landscape\" [^cyberscoop-ms] [^cb-ms-2027]."
     },
     {
-     "tag": "Official",
-     "text": "Fiserv says the service covers readiness checks, upgrades and testing, including clients' own systems and links to other providers. It is first open only to existing clients [^fiserv-pqc]."
+     "tag": "Reported",
+     "text": "Microsoft says it will run today's and the new methods side by side during the move, and will publish its detailed plan and roadmap in late January [^cyberscoop-ms]. No product list has been given yet [^cyberscoop-ms]."
     },
     {
-     "tag": "Official",
-     "text": "No launch date or product dates were given. Fiserv says partner and timing details will follow early in 2027 [^fiserv-pqc]."
+     "tag": "Reported",
+     "text": "Microsoft has also joined the [[pqca|Post-Quantum Cryptography Alliance]], an open-source group run mainly by the Linux Foundation, to help make it possible to change encryption by settings rather than by rewriting software [^cyberscoop-ms] [^lf-pqca]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "18 Dec, 17:00 UTC",
+     "tag": "Reported",
+     "text": "Microsoft moves its post-quantum deadline for critical products and services forward to the end of 2027; a detailed roadmap is due in late January [^cyberscoop-ms] [^cb-ms-2027]."
+    },
     {
      "when": "18 Dec, 14:00 UTC",
      "tag": "Official",
@@ -8221,9 +8300,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   },
   "audio": {
-   "recorded": "2026-12-18T15:36:19Z",
-   "update": 57,
-   "v": "57-1536",
+   "recorded": "2026-12-18T17:41:58Z",
+   "update": 58,
+   "v": "58-1741",
    "voices": [
     "emma",
     "boss"
@@ -8486,7 +8565,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ],
   "note": "Examples from public sources, not endorsements or a ranking. Absence from this list says nothing about a firm's readiness."
  }
-}</script>
+}
+</script>
 
 <script>
 {
