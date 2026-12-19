@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-19T09:34:02Z",
-  "lastMaterial": "2026-12-18T17:41:58Z",
-  "update": 58,
+  "updated": "2026-12-19T11:40:30Z",
+  "lastMaterial": "2026-12-19T11:40:30Z",
+  "update": 59,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-19",
+   "title": "Bank of Canada letter to payment firms; Spanish–Portuguese QReadyFinance portal",
+   "body": "Two new event cards (Bank of Canada letter to payment service providers, 17 Dec; QReadyFinance portal from the Banco de España and Banco de Portugal, 16 Dec). What's new, watch list, payments and PMO team steps and links updated. New explainers: Bank of Canada; QReadyFinance and IBERQ. Four new sources."
+  },
   {
    "date": "2026-12-18",
    "title": "Microsoft brings its post-quantum deadline forward to the end of 2027",
@@ -1191,6 +1196,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "17 Dec 2026",
    "cls": "med",
    "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "Bank of Canada tells payment firms to start moving to post-quantum encryption",
+   "text": "The [[boc|Bank of Canada]] has written to payment service providers, the firms that move money for customers, about threats to widely used encryption [^boc-psp-letter]. It reminds them that Canada's retail payments law requires them to protect the confidentiality and integrity of their systems [^boc-psp-letter].\n\n**What it asks.** Map where encryption is used and what depends on it, rank migrations, work with suppliers and build [[crypto-agility|crypto-agility]] [^boc-psp-letter]. It also lists protecting data collected now against later decryption, and interim measures while the move happens [^boc-psp-letter].\n\n**Dates.** The letter points to the [[cccs|Cyber Centre]]'s guidance: high-priority systems by 2031 and the rest by 2035 [^boc-psp-letter].\n\n**The threat.** It says AI advances have sped up research into code-breaking, but finds no sign encryption is broken in practice [^boc-psp-letter].",
+   "so": "**So what:** after Canada's bank supervisor last week, payment firms there now have the same message. Expect payment partners to ask about your plans, and to be asked about theirs."
+  },
+  {
+   "date": "16 Dec 2026",
+   "cls": "low",
+   "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "Spain's and Portugal's central banks launch a shared post-quantum resource portal",
+   "text": "The Banco de España and the Banco de Portugal have launched [[qreadyfinance|QReadyFinance]], a free portal of best practice, training, planning material and technical guidance [^bde-qready]. It aims to support a coordinated move by both countries' financial sectors [^bde-qready-page].\n\n**What comes next.** It is the first step of a three-phase programme. Later phases will assess shared dependencies, readiness and priorities, then test interoperability [^bde-qready]. No dates have been given [^bde-qready].",
+   "so": "**So what:** another sign that supervisors want banks to move together rather than alone. The material is public and can help any bank's planning team."
+  },
+  {
+   "date": "17 Dec 2026",
+   "cls": "med",
+   "label": "Confirmed",
    "topic": "Finance",
    "title": "Europol forum asks banks to move to quantum-safe encryption together, with three dates for each service",
    "text": "[[qsff|Europol]], the EU's police agency, published a report on 17 December called \"Towards coordinated quantum security in the financial sector\" [^europol-coord]. It comes from its Quantum Safe Financial Forum. The lead authors work at Santander, Bank of Montreal, Wells Fargo and Bank of Ireland [^europol-coord].\n\n**Two problems.** The first is delay, which the report calls \"crypto-procrastination\" [^europol-coord]. The second is firms moving at different speeds. Those who move early may have to keep old encryption running for partners who have not, or risk shared systems failing to connect [^europol-coord].\n\n**What it proposes.** For each use, such as websites, payment systems or messages between banks, the sector would agree three milestones [^europol-coord]:\n\n**1. Start:** firms can begin using [[pqc|post-quantum cryptography]].\n\n**2. Sunset:** new projects stop being built on vulnerable encryption.\n\n**3. Switch-off:** the old encryption is retired [^europol-coord].\n\nIt works one example, for websites: started by end-2025, sunset by end-2028 and switch-off by end-2031. The report says these dates are illustrative, not suggested deadlines [^europol-coord]. It gives no dates for payments or messages between banks.\n\n**What it asks of authorities.** Existing 2030 and 2035 targets \"lack enforceability\", it says [^europol-coord]. It wants authorities to help identify the critical uses, encourage milestones for each, and keep countries consistent [^europol-coord]. The report is not binding and is not formal regulatory guidance [^europol-coord].",
@@ -1758,7 +1781,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Canada",
-    "Canadian Centre for Cyber Security roadmap for federal departments [^ca-cccs-roadmap]. OSFI sets out five readiness phases banks \"can consider\" [^ca-osfi-bulletin]. On 11 December OSFI told regulated firms to \"immediately accelerate\" and build migration roadmaps with milestones, owners and priorities; it sets no deadline and will check progress in supervision [^osfi-pqc-letter]. OSFI's head said it will consult on AI-related guidance, including cryptographic standards, and supervise against it from 2027 [^thelogic-osfi]",
+    "Canadian Centre for Cyber Security roadmap for federal departments [^ca-cccs-roadmap]. OSFI sets out five readiness phases banks \"can consider\" [^ca-osfi-bulletin]. On 11 December OSFI told regulated firms to \"immediately accelerate\" and build migration roadmaps with milestones, owners and priorities; it sets no deadline and will check progress in supervision [^osfi-pqc-letter]. OSFI's head said it will consult on AI-related guidance, including cryptographic standards, and supervise against it from 2027 [^thelogic-osfi]. On 17 December the Bank of Canada told payment service providers to start migrating, citing the same 2031 and 2035 dates [^boc-psp-letter]",
     "Federal: high-priority systems by end 2031; all by end 2035 [^ca-cccs-roadmap]; OSFI's earlier goal for banks: core systems by 2031, all by 2035 [^thelogic-osfi]"
    ],
    [
@@ -1834,10 +1857,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  ],
  "watch": [
-  {
-   "date": "18 Dec 2026",
-   "text": "India: digital-signature issuers' revised certificate requests due to their regulator; compliance reports follow by 30 December [^pq-cca] [^newstoday-cca]."
-  },
   {
    "date": "19 Dec 2026",
    "text": "US: deadline for a proposed rule on encryption for government contractors, including who counts as a \"covered contractor\" [^fortune-far] [^wiley-eo]."
@@ -2111,6 +2130,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "Open",
    "open": true,
    "text": "California's technology department directive on weak encryption, due around 14 December; not yet seen [^ca-n1626]."
+  },
+  {
+   "date": "Open",
+   "open": true,
+   "text": "When Spain's and Portugal's central banks start the next phase of their joint programme, assessing shared dependencies and readiness; no date given [^bde-qready]."
   }
  ],
  "groups": [
@@ -4092,9 +4116,75 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "PQCA",
     "Open Quantum Safe"
    ]
+  },
+  "boc": {
+   "group": "events",
+   "title": "Bank of Canada",
+   "short": "Canada's central bank, which also supervises payment firms under Canada's retail payments law.",
+   "plain": "The Bank of Canada sets interest rates and oversees key payment systems. It also supervises payment service providers, the firms that move money for customers, such as payment apps and processors [^boc-psp-letter].",
+   "bank": "Banks that work with Canadian payment firms, or run their own payment services there, can expect those firms to ask about post-quantum plans [^boc-psp-letter].",
+   "deep": "On 17 December 2026 it wrote to payment service providers about threats to widely used encryption [^boc-psp-letter]. It reminded them that the law requires them to manage risks to the confidentiality and integrity of their systems [^boc-psp-letter].\n\nIt asked them to map where encryption is used, rank migrations, engage suppliers and build [[crypto-agility|crypto-agility]] [^boc-psp-letter]. It pointed to the [[cccs|Cyber Centre]] dates of 2031 for high-priority systems and 2035 for the rest [^boc-psp-letter].",
+   "related": [
+    "cccs",
+    "osfi",
+    "crypto-agility",
+    "inventory"
+   ],
+   "aliases": [
+    "Bank of Canada"
+   ]
+  },
+  "qreadyfinance": {
+   "group": "events",
+   "title": "QReadyFinance and IBERQ",
+   "short": "A shared post-quantum resource portal from the central banks of Spain and Portugal.",
+   "plain": "QReadyFinance is a website of guidance, training and planning material for financial firms preparing for post-quantum encryption [^bde-qready]. It is the first output of IBERQ, the two central banks' joint quantum-resilience programme [^bde-qready].",
+   "bank": "It is free public material that any bank's planning team can use, not only Spanish or Portuguese firms [^bde-qready-page].",
+   "deep": "The Banco de España and the Banco de Portugal launched the portal on 16 December 2026 [^bde-qready]. It is in English and Spanish, with Portuguese to follow [^bde-qready].\n\nIBERQ has three phases: sharing information and methods; assessing shared dependencies, readiness and priorities; and testing and interoperability [^bde-qready]. No dates have been given for the later phases [^bde-qready].",
+   "related": [
+    "inventory",
+    "crypto-agility",
+    "qsff"
+   ],
+   "aliases": [
+    "QReadyFinance",
+    "IBERQ"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "boc-psp-letter",
+   "pub": "Bank of Canada",
+   "title": "Letter to industry: Preparing for threats to widely used cryptographic methods",
+   "date": "17 Dec 2026",
+   "url": "https://www.bankofcanada.ca/2026/12/letter-to-industry-preparing-for-threats-to-widely-used-cryptographic-methods/",
+   "tag": "Primary"
+  },
+  {
+   "id": "ffnews-boc",
+   "pub": "FF News",
+   "title": "Bank of Canada issues urgent post-quantum cryptography migration warning for payment providers",
+   "date": "18 Dec 2026",
+   "url": "https://ffnews.com/news/letter-to-industry-preparing-for-threats-to-widely-used-cryptographic-methods-2d5d3b53",
+   "tag": "Secondary"
+  },
+  {
+   "id": "bde-qready",
+   "pub": "Banco de España",
+   "title": "The Banco de España and the Banco de Portugal launch a portal to facilitate the financial sector's coordinated transition to post-quantum cryptography (press release)",
+   "date": "16 Dec 2026",
+   "url": "https://www.bde.es/f/webbe/GAP/Secciones/SalaPrensa/NotasInformativas/26/presbe2026-119en.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "bde-qready-page",
+   "pub": "Banco de España",
+   "title": "Post-quantum transition portal (QReadyFinance)",
+   "date": "16 Dec 2026",
+   "url": "https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/portal-transicion-poscuantica.html",
+   "tag": "Primary"
+  },
   {
    "id": "cyberscoop-ms",
    "pub": "CyberScoop",
@@ -7467,6 +7557,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.ncsc.gov.uk/blogs/supporting-the-uk-through-the-migration-to-post-quantum-cryptography",
       "Official",
       "What new guidance is coming in early 2027, and when."
+     ],
+     [
+      "Banco de España and Banco de Portugal: QReadyFinance portal (16 Dec 2026)",
+      "https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/portal-transicion-poscuantica.html",
+      "Official",
+      "Central banks' shared best practice, training and planning material."
      ]
     ]
    },
@@ -7726,9 +7822,16 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Plan for slower post-quantum signatures and joint testing with payment-system operators [^bis-leap2].",
      "Use the yearly PCI DSS encryption review (requirement 12.3.3) to list where card systems use encryption and how you would respond to a weakness [^pq-pci].",
      "Agree who can suspend card, mobile or online payments for security, and prepare customer messages. Denmark's supervisor has told the public to expect short interruptions [^dfsa-pr].",
-     "Ask payment networks and main counterparties when they will start, sunset and switch off. Europol's report gives no dates for payments, so these need agreeing [^europol-coord]."
+     "Ask payment networks and main counterparties when they will start, sunset and switch off. Europol's report gives no dates for payments, so these need agreeing [^europol-coord].",
+     "If you work with Canadian payment firms, expect questions shaped by the Bank of Canada's 17 December letter: inventory, priorities, suppliers and crypto-agility [^boc-psp-letter]."
     ],
     "links": [
+     [
+      "Bank of Canada: letter to payment service providers on cryptographic threats (17 Dec 2026)",
+      "https://www.bankofcanada.ca/2026/12/letter-to-industry-preparing-for-threats-to-widely-used-cryptographic-methods/",
+      "Official",
+      "What a payments supervisor now expects: inventory, priorities, suppliers, agility."
+     ],
      [
       "BIS Project Leap phase 2: quantum-proofing payment systems",
       "https://www.bis.org/publ/othp107.htm",
@@ -8263,19 +8366,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-18T15:33:58Z",
+   "from": "2026-12-18T17:41:58Z",
    "items": [
     {
-     "tag": "Reported",
-     "text": "Microsoft has brought forward its deadline for moving critical products and services to [[pqc|post-quantum encryption]], from 2029 to the end of 2027, citing \"an AI-accelerated threat landscape\" [^cyberscoop-ms] [^cb-ms-2027]."
+     "tag": "Official",
+     "text": "The [[boc|Bank of Canada]] has told payment firms to start moving to [[pqc|post-quantum encryption]]: map where encryption is used, rank the work, engage suppliers and build [[crypto-agility|crypto-agility]] [^boc-psp-letter]."
     },
     {
-     "tag": "Reported",
-     "text": "Microsoft says it will run today's and the new methods side by side during the move, and will publish its detailed plan and roadmap in late January [^cyberscoop-ms]. No product list has been given yet [^cyberscoop-ms]."
+     "tag": "Official",
+     "text": "Its letter, dated 17 December, points to Canadian government dates of 2031 for high-priority systems and 2035 for the rest [^boc-psp-letter]. It says AI has sped up code-breaking research, but nothing is broken in practice [^boc-psp-letter]."
     },
     {
-     "tag": "Reported",
-     "text": "Microsoft has also joined the [[pqca|Post-Quantum Cryptography Alliance]], an open-source group run mainly by the Linux Foundation, to help make it possible to change encryption by settings rather than by rewriting software [^cyberscoop-ms] [^lf-pqca]."
+     "tag": "Official",
+     "text": "The central banks of Spain and Portugal have launched [[qreadyfinance|QReadyFinance]], a free portal of guidance, training and planning material for a coordinated move by their financial sectors [^bde-qready] [^bde-qready-page]."
     }
    ]
   },
@@ -8294,9 +8397,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   },
   "audio": {
-   "recorded": "2026-12-19T07:36:24Z",
-   "update": 58,
-   "v": "58-0736",
+   "recorded": "2026-12-19T11:43:09Z",
+   "update": 59,
+   "v": "59-1143",
    "voices": [
     "emma",
     "boss"
