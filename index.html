@@ -474,19 +474,25 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   <div class="dbody" id="dbody"></div>
 </aside>
 
-<script type="application/json" id="data">{
+<script type="application/json" id="data">
+{
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-19T17:37:32Z",
-  "lastMaterial": "2026-12-19T11:40:30Z",
-  "update": 59,
+  "updated": "2026-12-19T19:34:43Z",
+  "lastMaterial": "2026-12-19T19:34:43Z",
+  "update": 60,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-19",
+   "title": "Canton Network switches on post-quantum signatures",
+   "body": "New event card on the Canton Network's ML-DSA-65 activation (19 Dec). What's new refreshed; watch list updated (US contractor rule now overdue/open; Canton July 2027). Payments team step added. New explainer: Canton Network. Four new sources."
+  },
   {
    "date": "2026-12-19",
    "title": "Bank of Canada letter to payment firms; Spanish–Portuguese QReadyFinance portal",
@@ -1165,6 +1171,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "19 Dec 2026",
+   "cls": "med",
+   "label": "Confirmed",
+   "topic": "Market infrastructure",
+   "title": "Canton, a blockchain network for financial institutions, switches on post-quantum signatures",
+   "text": "The [[canton|Canton Network]], a shared ledger built for institutional finance, said on 19 December that post-quantum signing is live on its main network [^cryptotimes-canton]. It uses [[ml-dsa|ML-DSA-65]], one of the new NIST signature standards [^cryptotimes-canton].\n\n**How it was done.** Every node had to install new software by the switch, or stop working [^cryptonews-canton]. The network moved the date forward and did it in about 11 days [^cryptotimes-canton]. At launch, post-quantum keys are an option, described as experimental, not the default [^panews-canton].\n\n**What comes next.** It plans more post-quantum signatures, [[hybrid|hybrid encryption]] and stronger symmetric encryption in the first half of 2027, aiming for full support by July 2027 [^panews-canton]. Coverage names securities settlement and collateral management among its uses [^cryptonews-canton].",
+   "so": "**So what:** shared financial networks can switch quickly when every member must upgrade by a set date. Ask the networks and platforms a bank uses when post-quantum keys become the default, not just available."
+  },
   {
    "date": "18 Dec 2026",
    "cls": "high",
@@ -1858,10 +1873,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "watch": [
   {
-   "date": "19 Dec 2026",
-   "text": "US: deadline for a proposed rule on encryption for government contractors, including who counts as a \"covered contractor\" [^fortune-far] [^wiley-eo]."
-  },
-  {
    "date": "22 Dec 2026",
    "text": "India: deadline for feedback on the RBI committee's post-quantum report [^adgully-niti]; whether the RBI, SEBI and TRAI ask firms to run NITI Aayog's risk assessment [^adgully-niti]."
   },
@@ -1884,6 +1895,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "1 Jul 2027",
    "text": "JPMorgan's reported target for adopting post-quantum encryption in some areas; whether other banks or suppliers publicly match it [^reuters-jpm-july]."
+  },
+  {
+   "date": "Jul 2027",
+   "text": "Canton Network's planned full post-quantum support, and when post-quantum keys become its default rather than an option [^panews-canton]."
+  },
+  {
+   "date": "Open",
+   "open": true,
+   "text": "Publication of the overdue US proposed rule on encryption for government contractors, due by 19 December, and who counts as a \"covered contractor\" [^fortune-far] [^wiley-eo]."
   },
   {
    "date": "Open",
@@ -4150,9 +4170,57 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "QReadyFinance",
     "IBERQ"
    ]
+  },
+  "canton": {
+   "group": "events",
+   "title": "Canton Network",
+   "short": "A blockchain network built for banks and other financial institutions, now offering post-quantum signatures.",
+   "plain": "Canton is a shared ledger (a blockchain) designed for institutional finance. It keeps each transaction's details visible only to the parties involved [^cryptonews-canton]. It is used for things like securities settlement and collateral management [^cryptonews-canton].",
+   "bank": "It is one of the first live financial-market networks to offer a [[ml-dsa|NIST post-quantum signature]] in production [^cryptotimes-canton]. Banks that use it, or similar networks, should ask when post-quantum keys become the default.",
+   "deep": "The Canton Foundation, which governs the network, scheduled the switch for 19 December 2026; the network said on that day that post-quantum signing was live [^cryptotimes-canton]. Every node had to install new software, or stop working [^cryptonews-canton].\n\nAt launch, ML-DSA-65 signing keys are an option for participants, described as experimental [^panews-canton]. The network plans further steps in the first half of 2027: more signature types, hybrid and post-quantum encryption, and a move from AES-128 to AES-256, aiming for full support by July 2027 [^panews-canton].",
+   "related": [
+    "ml-dsa",
+    "crypto-assets",
+    "crypto-agility"
+   ],
+   "aliases": [
+    "Canton Network"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "cryptotimes-canton",
+   "pub": "The Crypto Times",
+   "title": "Canton Network activates post-quantum signing on mainnet in just 11 days",
+   "date": "20 Dec 2026",
+   "url": "https://www.cryptotimes.io/2026/12/20/canton-network-activates-post-quantum-signing-on-mainnet-in-just-11-days/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "cryptonews-canton",
+   "pub": "crypto.news",
+   "title": "Canton Network sets Dec. 19 for post-quantum signature upgrade",
+   "date": "Dec 2026",
+   "url": "https://crypto.news/canton-network-post-quantum-signature-upgrade-december/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "panews-canton",
+   "pub": "PANews",
+   "title": "Canton Network to activate post-quantum signatures on mainnet on Dec. 19, full-stack post-quantum cryptography support by July 2027",
+   "date": "9 Dec 2026",
+   "url": "https://panews.io/articles/01a25819-f715-77a8-953a-60535c9e0e0c",
+   "tag": "Secondary"
+  },
+  {
+   "id": "cb-weidai",
+   "pub": "Crypto Briefing",
+   "title": "Wei Dai says AI-found elliptic curve attack likely goes beyond a cube-root approach",
+   "date": "19 Dec 2026",
+   "url": "https://cryptobriefing.com/wei-dai-ai-elliptic-curve-attack/",
+   "tag": "Secondary"
+  },
   {
    "id": "boc-psp-letter",
    "pub": "Bank of Canada",
@@ -7823,7 +7891,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Use the yearly PCI DSS encryption review (requirement 12.3.3) to list where card systems use encryption and how you would respond to a weakness [^pq-pci].",
      "Agree who can suspend card, mobile or online payments for security, and prepare customer messages. Denmark's supervisor has told the public to expect short interruptions [^dfsa-pr].",
      "Ask payment networks and main counterparties when they will start, sunset and switch off. Europol's report gives no dates for payments, so these need agreeing [^europol-coord].",
-     "If you work with Canadian payment firms, expect questions shaped by the Bank of Canada's 17 December letter: inventory, priorities, suppliers and crypto-agility [^boc-psp-letter]."
+     "If you work with Canadian payment firms, expect questions shaped by the Bank of Canada's 17 December letter: inventory, priorities, suppliers and crypto-agility [^boc-psp-letter].",
+     "Ask market-infrastructure and shared-ledger networks when post-quantum keys become the default. Canton made all nodes upgrade by a set date in December 2026 [^cryptotimes-canton] [^cryptonews-canton]."
     ],
     "links": [
      [
@@ -8366,35 +8435,45 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-18T17:41:58Z",
+   "from": "2026-12-19T11:40:30Z",
    "items": [
     {
-     "tag": "Official",
-     "text": "The [[boc|Bank of Canada]] has told payment firms to start moving to [[pqc|post-quantum encryption]]: map where encryption is used, rank the work, engage suppliers and build [[crypto-agility|crypto-agility]] [^boc-psp-letter]."
+     "tag": "Confirmed",
+     "text": "The [[canton|Canton Network]], a blockchain network built for financial institutions, switched on post-quantum signatures on 19 December, using the NIST standard [[ml-dsa|ML-DSA-65]] [^cryptotimes-canton]. Every node had to upgrade or stop working [^cryptonews-canton]."
     },
     {
-     "tag": "Official",
-     "text": "Its letter, dated 17 December, points to Canadian government dates of 2031 for high-priority systems and 2035 for the rest [^boc-psp-letter]. It says AI has sped up code-breaking research, but nothing is broken in practice [^boc-psp-letter]."
+     "tag": "Confirmed",
+     "text": "At launch the new keys are optional and described as experimental. The network plans post-quantum encryption and more signature types in the first half of 2027, aiming for full support by July [^panews-canton]."
     },
     {
-     "tag": "Official",
-     "text": "The central banks of Spain and Portugal have launched [[qreadyfinance|QReadyFinance]], a free portal of guidance, training and planning material for a coordinated move by their financial sectors [^bde-qready] [^bde-qready-page]."
+     "tag": "Analysis",
+     "text": "19 December was the deadline for a proposed US rule on encryption for government contractors [^fortune-far]. No published proposal had been found when this page was checked."
     }
    ]
   },
   "day": {
    "items": [
     {
-     "when": "",
+     "when": "19 Dec",
      "tag": "Confirmed",
-     "text": "No new official statements in the last 24 hours."
+     "text": "The Canton Network said post-quantum signing is live on its main network, using ML-DSA-65 [^cryptotimes-canton]."
+    },
+    {
+     "when": "19 Dec, 03:28 UTC",
+     "tag": "Unverified",
+     "text": "A cryptographer, Wei Dai, reportedly believes the AI-found elliptic-curve attack exploits more of the curves' structure than a simple speed-up would. This is his view, not a disclosure [^cb-weidai]."
+    },
+    {
+     "when": "19 Dec",
+     "tag": "Analysis",
+     "text": "The deadline for a proposed US rule on encryption for government contractors passed with no published proposal found when this page was checked [^fortune-far]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-19T17:37:32Z",
-   "update": 59,
-   "v": "59-1737",
+   "recorded": "2026-12-19T19:37:12Z",
+   "update": 60,
+   "v": "60-1937",
    "voices": [
     "emma",
     "boss"
@@ -8657,7 +8736,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ],
   "note": "Examples from public sources, not endorsements or a ranking. Absence from this list says nothing about a firm's readiness."
  }
-}</script>
+}
+</script>
 
 <script>
 {
