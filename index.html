@@ -479,15 +479,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-20T19:33:56Z",
-  "lastMaterial": "2026-12-19T19:34:43Z",
-  "update": 60,
+  "updated": "2026-12-21T07:45:18Z",
+  "lastMaterial": "2026-12-21T07:45:18Z",
+  "update": 61,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-21",
+   "title": "Hong Kong sets up a quantum finance expert group; South Korea calls a sector meeting",
+   "body": "Two new event cards: the HKMA's Quantum Finance Expert Group and open toolkit licence (21 Dec), and South Korea's 23 December sector meeting with the top-100 bank login scan. What's new, known, watch list, rules, peers and team steps updated. Kiltz follow-up paper added to the elliptic-curve card and explainer. New explainer: Financial Services Commission (South Korea). Eleven new sources."
+  },
   {
    "date": "2026-12-19",
    "title": "Canton Network switches on post-quantum signatures",
@@ -824,7 +829,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography, and that an attack would cost hundreds of millions to billions of dollars: nation-state territory, not everyday criminals [^theblock-ecc] [^ct-ecc-cost]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are starting to restrict code-breaking uses of their models [^claude-crypto-policy]. Separately, a new AI-written public paper claims a shortcut against elliptic curves in theory; experts say it is far from practical [^theblock-zhang] [^ct-zhang]. An Ethereum Foundation researcher says a stronger attack has been found, but it is unpublished and unverified [^theblock-drake]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 [^reuters-hkma], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -1172,6 +1177,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "events": [
   {
+   "date": "21 Dec 2026",
+   "cls": "med",
+   "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "Hong Kong's banking regulator sets up a quantum expert group and opens its migration toolkit to all",
+   "text": "The [[hkma|Hong Kong Monetary Authority]], which supervises Hong Kong's banks, announced a Quantum Finance Expert Group on 21 December [^standard-qfeg]. Members include large international and local banks, other financial regulators, technology firms and 12 academics [^longbridge-qfeg].\n\n**What it will do.** The group will develop and pilot plans for phasing in [[pqc|post-quantum cryptography]], and for making encryption [[crypto-agility|easier to change]] [^panews-qfeg]. It will also test [[qkd|quantum key distribution]], which shares keys using physics, weighing the cost and network changes needed [^panews-qfeg]. A third strand looks at using quantum computers for tasks such as risk modelling [^panews-qfeg].\n\n**A free toolkit for more firms.** The HKMA will offer its post-quantum toolkit under an open licence [^tokenpost-qfeg]. Insurers, brokers, their service providers and firms in other industries can use, adapt and share it at no cost [^tokenpost-qfeg].\n\n**Reported, not confirmed.** A Hong Kong newspaper, citing unnamed sources, says the HKMA told all banks to recheck their cyber security at once after recent attacks and leaks [^unwire-hkma]. The HKMA confirmed only the expert group [^unwire-hkma]. We found no new post-quantum deadline; the HKMA's goal remains full readiness by 2030 [^reuters-hkma].",
+   "so": "**So what:** regulators are moving from warnings to shared, tested plans. Any bank can use the toolkit as a free checklist, and can point smaller suppliers and partners to it."
+  },
+  {
+   "date": "20–23 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
+   "topic": "Regulators",
+   "title": "South Korea calls its first sector-wide meeting on post-quantum finance; a scan compares the world's largest banks",
+   "text": "South Korea's [[fsc-kr|Financial Services Commission]], its top financial regulator, will hold a quantum security meeting on 23 December, chaired by Chairman Lee Eok-won [^boannews-fsc]. Government agencies and associations from each part of finance will attend [^boannews-fsc]. Korean media call it the first time the whole sector has discussed a joint response [^sentv-fsc].\n\n**On the agenda.** Officials are expected to discuss common standards and a shared timeline [^sentv-fsc]. Firms would first find where they use encryption, then rank systems and plan in phases [^sentv-fsc]. No decisions have been reported yet.\n\n**How large banks compare.** PostQuantumSecurity.org, a research group, scans the public websites of the world's 100 largest banks twice a month [^pqs-tracker]. On 15 December, 53 of 97 online-banking logins offered [[hybrid|hybrid post-quantum key exchange]], one more than two weeks earlier [^pqs-tracker]. None used a post-quantum [[certificates|certificate]] [^pqs-tracker].\n\nSouth Korea's five largest banks still use [[tls|TLS 1.2]] for online banking, which cannot carry the hybrid method [^sedaily-top100]. They cite older customer devices and the need to move together with linked institutions [^sedaily-top100].\n\n**Read the scan with care.** It sees only the first connection from a customer's browser [^pqs-report]. Internal systems, mobile apps and payment networks were not tested [^pqs-report]. The group also promotes its own scanning tool.",
+   "so": "**So what:** half of the largest banks already protect the customer's first connection, so a bank that does not will increasingly stand out. Check your own login pages this week. A good result there says nothing about payments, suppliers or internal systems."
+  },
+  {
    "date": "19 Dec 2026",
    "cls": "med",
    "label": "Confirmed",
@@ -1289,12 +1312,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "so": "**So what:** \"supported\" does not mean \"switched on\". Ask which databases and Java versions each critical system runs, and who will schedule the change. Systems on Java 8 or 11 may wait until late 2027, so decide now whether to upgrade them or protect them another way."
   },
   {
-   "date": "3–16 Dec 2026",
+   "date": "3–17 Dec 2026",
    "cls": "med",
    "label": "Theoretical",
    "topic": "Research",
    "title": "New public papers claim faster attacks on elliptic curves in theory; experts say today's keys are not at practical risk",
-   "text": "Kaiyi Zhang, a researcher at China's Tsinghua University, published a paper dated 16 December on the maths problem that protects [[ecc|elliptic-curve cryptography]] [^zhang-ecdlp] [^theblock-zhang]. It claims a method, for ordinary computers, whose cost grows much more slowly with key size than the best known general attack [^zhang-ecdlp]. This matters because the safety of elliptic curves rests on the belief that [[discrete-log|no such shortcut exists]].\n\n**It is not a practical attack.** The paper itself predicts no key size at which the method would win [^zhang-ecdlp]. Bitcoin cryptographer Tim Ruffing estimated, with help from an AI model, that it would beat the standard attack only above about 20,000 bits, and probably well above 100,000 [^theblock-zhang]. The curves in common use are mostly 256 bits. Cryptographer Alfred Menezes put its theoretical cost at millions of times that of existing attacks on a 256-bit curve, but said the method may be improved [^ct-zhang]. The author's own rough estimate is similar: about 2^151 steps on a 256-bit curve, against about 2^128 for the best existing attack [^aaronson-zhang]. That is roughly eight million times slower.\n\n**It is not yet verified.** OpenAI's Codex, an AI coding tool, contributed substantially to the algorithm, proofs and writing [^theblock-zhang]. The paper says no part has been \"both checked and understood by a human\" [^zhang-ecdlp]. A computer proof checker has confirmed only a weaker version, which gives no exact cost [^zhang-ecdlp]. It has not been peer reviewed [^biggo-zhang].\n\n**It is not alone.** On 3 December a team mostly from Ruhr University Bochum in Germany submitted a paper with a similar kind of result [^bochum-ecdl]. They estimate it overtakes existing attacks only far above the sizes of deployed curves, including [[p-256|P-256]], [[p-384|P-521]] and Ed25519 [^bochum-ecdl].\n\nBitcoin developer Matt Corallo called the new paper a \"very substantial theoretical chink in the armor\" [^theblock-zhang]. He warned that such advances often lead to better attacks, but saw no link to the weaknesses OpenAI and Anthropic found [^theblock-zhang]. Neither lab has published its method, so no link can be confirmed or ruled out [^ct-zhang].",
+   "text": "Kaiyi Zhang, a researcher at China's Tsinghua University, published a paper dated 16 December on the maths problem that protects [[ecc|elliptic-curve cryptography]] [^zhang-ecdlp] [^theblock-zhang]. It claims a method, for ordinary computers, whose cost grows much more slowly with key size than the best known general attack [^zhang-ecdlp]. This matters because the safety of elliptic curves rests on the belief that [[discrete-log|no such shortcut exists]].\n\n**It is not a practical attack.** The paper itself predicts no key size at which the method would win [^zhang-ecdlp]. Bitcoin cryptographer Tim Ruffing estimated, with help from an AI model, that it would beat the standard attack only above about 20,000 bits, and probably well above 100,000 [^theblock-zhang]. The curves in common use are mostly 256 bits. Cryptographer Alfred Menezes put its theoretical cost at millions of times that of existing attacks on a 256-bit curve, but said the method may be improved [^ct-zhang]. The author's own rough estimate is similar: about 2^151 steps on a 256-bit curve, against about 2^128 for the best existing attack [^aaronson-zhang]. That is roughly eight million times slower.\n\n**It is not yet verified.** OpenAI's Codex, an AI coding tool, contributed substantially to the algorithm, proofs and writing [^theblock-zhang]. The paper says no part has been \"both checked and understood by a human\" [^zhang-ecdlp]. A computer proof checker has confirmed only a weaker version, which gives no exact cost [^zhang-ecdlp]. It has not been peer reviewed [^biggo-zhang].\n\n**It is not alone.** On 3 December a team mostly from Ruhr University Bochum in Germany submitted a paper with a similar kind of result [^bochum-ecdl]. They estimate it overtakes existing attacks only far above the sizes of deployed curves, including [[p-256|P-256]], [[p-384|P-521]] and Ed25519 [^bochum-ecdl].\n\nBitcoin developer Matt Corallo called the new paper a \"very substantial theoretical chink in the armor\" [^theblock-zhang]. He warned that such advances often lead to better attacks, but saw no link to the weaknesses OpenAI and Anthropic found [^theblock-zhang]. Neither lab has published its method, so no link can be confirmed or ruled out [^ct-zhang].\n\n**A quick follow-up.** Within about a day, cryptographer Eike Kiltz published an improvement on the Zhang result, security expert Bruce Schneier wrote on 17 December [^schneier-kiltz]. Commentary he quotes says it would matter greatly if it holds. It adds that a large hidden cost still rules the attack out as stated [^schneier-kiltz].",
    "so": "**So what:** nothing needs switching off today, and this paper alone is no reason to change key sizes. It does weaken the case for relying on bigger elliptic curves as a long-term answer. Treat P-384 as a stopgap and keep moving to [[ml-kem|ML-KEM]] and [[ml-dsa|ML-DSA]]."
   },
   {
@@ -1615,6 +1638,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "Hong Kong's HKMA has set up a Quantum Finance Expert Group to develop and pilot post-quantum transition plans, and will license its toolkit openly to other firms. No new deadline was found [^standard-qfeg] [^panews-qfeg] [^tokenpost-qfeg].",
+   "More than half of the world's largest banks now offer hybrid post-quantum protection on their online-banking login: 53 of 97 in a 15 December scan. The scan does not cover internal systems, apps or payment networks [^pqs-tracker] [^pqs-report].",
    "Europol's finance forum has proposed three milestones for each financial service: start, sunset and switch-off. It is advice, and sets no deadlines [^europol-coord].",
    "The UK's National Cyber Security Centre will publish post-quantum guidance on low-risk first steps and supplier questions early in 2027, and updated technical guidance in February. It set no new deadline [^ncsc-support].",
    "Denmark's financial supervisor says the sector's move to quantum-safe encryption is too slow; fewer than a third of surveyed firms have dealt with it at board level [^dfsa-pr]. It points firms to national target dates of end-2029 and end-2034 [^dfsa-report].",
@@ -1709,6 +1734,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ],
   "points": [
    "**The industry is behind.** In a European Banking Authority survey, only 8% of EU banks had an operational migration roadmap, and 73% had no documented view of their suppliers' plans [^eba-rar]. Europol's finance forum adds that the sector has no shared definition of which services are critical, and no agreed dates for each [^europol-coord].",
+   "**The front door is ahead of the rest.** About half of the largest banks' online-banking logins already offer hybrid post-quantum protection [^pqs-tracker]. That covers only the customer's first connection, not the systems behind it [^pqs-report].",
    "**Cost is material.** Boston Consulting Group estimates about $12 billion industry-wide for an orderly switch, up to $25 billion if rushed [^pymnts].",
    "**Peers are setting near dates.** JPMorgan is reported to be aiming for post-quantum encryption in some areas by 1 July 2027, and working with its suppliers to match [^reuters-jpm-july].",
    "**The risk owner is shifting.** The head of the Bank of England's Prudential Regulation Authority said the risk may now arise from frontier AI rather than quantum computing [^pymnts], and told MPs she was \"very concerned\" [^reuters-pra].",
@@ -1766,7 +1792,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Hong Kong",
-    "[[hkma|HKMA]] readiness review [^techtarget]; 8 Dec 2026 call to assess exposure, build an inventory and draft a roadmap [^reuters-hkma]; free PQC Toolkit [^hkma-toolkit]; 13 Dec 2026: government departments told to build cryptographic inventories for a phased post-quantum move [^scmp-hk-sun]",
+    "[[hkma|HKMA]] readiness review [^techtarget]; 8 Dec 2026 call to assess exposure, build an inventory and draft a roadmap [^reuters-hkma]; free PQC Toolkit [^hkma-toolkit]; 13 Dec 2026: government departments told to build cryptographic inventories for a phased post-quantum move [^scmp-hk-sun]; 21 Dec 2026: Quantum Finance Expert Group set up to develop and pilot transition plans [^standard-qfeg] [^panews-qfeg]",
     "Sector readiness 2.3/10 (Jul 2026) [^techtarget]; the HKMA says 5 to 6 is possible by its next survey in Q2 2028 (reported) [^pq-hkma2028]; full readiness by 2030 [^reuters-hkma]"
    ],
    [
@@ -1811,7 +1837,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "South Korea",
-    "The National Intelligence Service has reportedly brought forward its target for critical systems (unverified) [^kr-eweek]. Government funding pilot projects in five sectors including finance; some banks and payment firms already using or testing post-quantum cryptography (reported) [^joongang-kr]. Draft government migration guide for private companies published 9 Dec 2026 (reported) [^sedaily-kr]",
+    "The National Intelligence Service has reportedly brought forward its target for critical systems (unverified) [^kr-eweek]. Government funding pilot projects in five sectors including finance; some banks and payment firms already using or testing post-quantum cryptography (reported) [^joongang-kr]. Draft government migration guide for private companies published 9 Dec 2026 (reported) [^sedaily-kr]; [[fsc-kr|Financial Services Commission]] sector-wide meeting on 23 Dec 2026 (reported) [^boannews-fsc]",
     "Critical systems by 2031, from 2035 (reported) [^kr-eweek] [^joongang-kr]"
    ],
    [
@@ -1877,6 +1903,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "India: deadline for feedback on the RBI committee's post-quantum report [^adgully-niti]; whether the RBI, SEBI and TRAI ask firms to run NITI Aayog's risk assessment [^adgully-niti]."
   },
   {
+   "date": "23 Dec 2026",
+   "text": "South Korea: the Financial Services Commission's first sector-wide meeting on post-quantum finance, and whether it sets common standards or dates [^boannews-fsc] [^sentv-fsc]."
+  },
+  {
    "date": "31 Dec 2026",
    "text": "Cloudflare's promised option to refuse connections that cannot use post-quantum encryption, due before the end of December [^cf-pqdomain]."
   },
@@ -1899,6 +1929,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Jul 2027",
    "text": "Canton Network's planned full post-quantum support, and when post-quantum keys become its default rather than an option [^panews-canton]."
+  },
+  {
+   "date": "Dec 2026 – Jan 2027",
+   "text": "Hong Kong: reported first meeting of the HKMA's Quantum Finance Expert Group, and any transition plans or dates it proposes [^unwire-hkma] [^panews-qfeg]."
   },
   {
    "date": "Open",
@@ -2449,7 +2483,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The protocol behind the browser padlock, protecting most internet traffic.",
    "plain": "TLS sets up the encrypted connection between a browser or app and a server: key exchange, certificate check, then fast shared-key encryption.",
    "bank": "Older systems and business-to-business links still on TLS 1.2 or earlier block post-quantum upgrades.",
-   "deep": "Post-quantum hybrids need TLS 1.3. The NSA's 1 December advisory recommends moving to TLS 1.3 alongside inventory, root-of-trust updates and certificate replacement [^darkreading].",
+   "deep": "Post-quantum hybrids need TLS 1.3. The NSA's 1 December advisory recommends moving to TLS 1.3 alongside inventory, root-of-trust updates and certificate replacement [^darkreading].\n\n**Why the version matters.** The hybrid post-quantum method works only with TLS 1.3 [^sedaily-top100]. In a 15 December 2026 scan of the 100 largest banks, 32 of the hosts tested still went no higher than TLS 1.2 [^pqs-tracker].",
    "related": [
     "key-exchange",
     "certificates",
@@ -3372,8 +3406,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "title": "Hong Kong Monetary Authority (HKMA)",
    "short": "Hong Kong's central banking institution, which also supervises its banks.",
    "plain": "The HKMA wants Hong Kong banks to be fully ready for [[pqc|post-quantum cryptography]] by 2030 [^reuters-hkma]. It scored the sector's readiness at 2.3 out of 10 in July 2026 [^techtarget].",
-   "bank": "Banks in Hong Kong are asked to assess their quantum exposure, build a cryptographic [[inventory|inventory]] and draft a transition roadmap [^reuters-hkma]. A free toolkit from the HKMA and a local university helps with each step [^hkma-toolkit].",
-   "deep": "In a statement to Reuters on 8 December 2026, the HKMA said banks' current encryption \"remain[s] secure and effective\" [^reuters-hkma]. It warned that weakened safeguards could disrupt services and undermine trust [^reuters-hkma].\n\nIts PQC Toolkit, launched with the Hong Kong University of Science and Technology on 2 November 2026, covers governance, exposure assessment, supplier engagement and transition timelines [^hkma-toolkit]. It is written for Hong Kong banks but usable by any bank as a checklist.\n\nIn a 2 November circular, the HKMA said the sector could reach 5 to 6 out of 10 by its next readiness survey, due in the second quarter of 2028, a specialist site reports [^pq-hkma2028]. Banks named reliance on suppliers as their main obstacle [^pq-hkma2028].",
+   "bank": "Banks in Hong Kong are asked to assess their quantum exposure, build a cryptographic [[inventory|inventory]] and draft a transition roadmap [^reuters-hkma]. A free toolkit from the HKMA and a local university helps with each step [^hkma-toolkit]. From December 2026 the toolkit is also being opened to other firms under a free licence [^tokenpost-qfeg].",
+   "deep": "In a statement to Reuters on 8 December 2026, the HKMA said banks' current encryption \"remain[s] secure and effective\" [^reuters-hkma]. It warned that weakened safeguards could disrupt services and undermine trust [^reuters-hkma].\n\nIts PQC Toolkit, launched with the Hong Kong University of Science and Technology on 2 November 2026, covers governance, exposure assessment, supplier engagement and transition timelines [^hkma-toolkit]. It is written for Hong Kong banks but usable by any bank as a checklist.\n\nIn a 2 November circular, the HKMA said the sector could reach 5 to 6 out of 10 by its next readiness survey, due in the second quarter of 2028, a specialist site reports [^pq-hkma2028]. Banks named reliance on suppliers as their main obstacle [^pq-hkma2028].\n\n**Expert group.** On 21 December 2026 the HKMA set up a Quantum Finance Expert Group [^standard-qfeg]. Its first work covers post-quantum transition plans, pilots of [[qkd|quantum key distribution]], and practical uses of quantum computing [^panews-qfeg]. Members include banks, the insurance, securities and pension regulators, technology firms and academics [^longbridge-qfeg]. A first meeting is reportedly due by January 2027 [^unwire-hkma].",
    "related": [
     "inventory",
     "crypto-agility",
@@ -3381,7 +3415,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    "aliases": [
     "HKMA",
-    "Hong Kong Monetary Authority"
+    "Hong Kong Monetary Authority",
+    "Quantum Finance Expert Group"
    ]
   },
   "fdic": {
@@ -3450,7 +3485,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "inventory",
     "hybrid",
     "crypto-agility",
-    "hndl"
+    "hndl",
+    "fsc-kr"
    ],
    "aliases": [
     "KISA",
@@ -3985,7 +4021,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The puzzle that protects elliptic-curve keys, and the target of new theoretical attacks in December 2026.",
    "plain": "An elliptic-curve public key is made by repeating one simple step a secret number of times. Going forwards is quick. Working out how many steps were taken is the hard part, called the discrete logarithm problem.\n\nUntil now the best general attack on well-chosen curves, Pollard's rho, has been little better than organised guessing. Each extra bit of key made it steadily and predictably harder. A \"subexponential\" attack is one whose cost grows more slowly than that, so larger keys buy less extra safety than expected.",
    "bank": "Nothing practical changes today: the new methods are slower than existing attacks at the sizes banks use [^bochum-ecdl] [^ct-zhang]. The lesson is about planning. Choosing a bigger curve is a stopgap, not a destination.",
-   "deep": "**Bochum paper (submitted 3 December 2026).** Eight authors, most at Ruhr University Bochum, describe a classical algorithm with an expected subexponential running time over prime fields [^bochum-ecdl]. They estimate that it overtakes Pollard's rho only far above the sizes of P-256, P-521 and Ed25519 [^bochum-ecdl].\n\n**Zhang paper (dated 16 December 2026).** It claims a deterministic method for any elliptic curve over a finite field, with a stated time bound written L[1/2, √12] [^zhang-ecdlp]. A machine-checked proof, in a tool called Lean, covers only the existence of some such bound, not the stated constant [^zhang-ecdlp]. The author says \"neither time bound predicts a practical crossover\" [^zhang-ecdlp].\n\n**What outsiders say.** Tim Ruffing's preliminary estimate puts the break-even point above about 20,000 bits [^theblock-zhang]. An unreviewed note by MachineFi Labs estimates about 2^1,490 operations against Bitcoin's 256-bit curve, compared with about 2^126.5 for Pollard's rho [^biggo-zhang].\n\n[[shor|Shor's algorithm]] on a large [[quantum-computer|quantum computer]] would solve the same problem efficiently. That remains the main long-term reason to move to [[pqc|post-quantum cryptography]].\n\nThe author's own loose estimate is about 2^151 operations on a 256-bit curve, against about 2^128 for Pollard's rho [^aaronson-zhang]. That is far lower than the MachineFi figure, which shows how uncertain these early estimates are.\n\n**Unpublished claim.** On 16 December Justin Drake of the Ethereum Foundation said seven of its researchers had found a \"much more devastating attack\" on elliptic curves [^theblock-drake]. No paper, curve or cost has been released [^btccom-drake].",
+   "deep": "**Bochum paper (submitted 3 December 2026).** Eight authors, most at Ruhr University Bochum, describe a classical algorithm with an expected subexponential running time over prime fields [^bochum-ecdl]. They estimate that it overtakes Pollard's rho only far above the sizes of P-256, P-521 and Ed25519 [^bochum-ecdl].\n\n**Zhang paper (dated 16 December 2026).** It claims a deterministic method for any elliptic curve over a finite field, with a stated time bound written L[1/2, √12] [^zhang-ecdlp]. A machine-checked proof, in a tool called Lean, covers only the existence of some such bound, not the stated constant [^zhang-ecdlp]. The author says \"neither time bound predicts a practical crossover\" [^zhang-ecdlp].\n\n**What outsiders say.** Tim Ruffing's preliminary estimate puts the break-even point above about 20,000 bits [^theblock-zhang]. An unreviewed note by MachineFi Labs estimates about 2^1,490 operations against Bitcoin's 256-bit curve, compared with about 2^126.5 for Pollard's rho [^biggo-zhang].\n\n[[shor|Shor's algorithm]] on a large [[quantum-computer|quantum computer]] would solve the same problem efficiently. That remains the main long-term reason to move to [[pqc|post-quantum cryptography]].\n\nThe author's own loose estimate is about 2^151 operations on a 256-bit curve, against about 2^128 for Pollard's rho [^aaronson-zhang]. That is far lower than the MachineFi figure, which shows how uncertain these early estimates are.\n\n**Unpublished claim.** On 16 December Justin Drake of the Ethereum Foundation said seven of its researchers had found a \"much more devastating attack\" on elliptic curves [^theblock-drake]. No paper, curve or cost has been released [^btccom-drake].\n\n**Kiltz follow-up (17 December 2026).** Eike Kiltz published an improvement on Zhang's method [^schneier-kiltz]. A commentator quoted by Bruce Schneier says the lower constant could bring the attack closer to the curves in everyday use. He adds that a large hidden cost rules it out as stated [^schneier-kiltz].",
    "related": [
     "ecc",
     "p-256",
@@ -4185,6 +4221,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    "aliases": [
     "Canton Network"
+   ]
+  },
+  "fsc-kr": {
+   "group": "events",
+   "title": "Financial Services Commission (South Korea)",
+   "short": "South Korea's top financial regulator, which sets policy for banks, insurers, card firms and markets.",
+   "plain": "The commission is bringing the whole Korean financial sector together on 23 December 2026 to discuss [[pqc|post-quantum cryptography]] [^boannews-fsc]. Korean media call it the first joint discussion of its kind [^sentv-fsc].",
+   "bank": "Financial systems are linked, so one bank cannot safely change its encryption alone [^sentv-fsc]. Common standards and a shared timeline would help every firm plan, and could be a model elsewhere.",
+   "deep": "The meeting is chaired by Chairman Lee Eok-won, with government agencies and industry associations [^boannews-fsc]. Expected steps are to identify the encryption in use, rank systems by importance, and move in phases [^sentv-fsc].\n\nSouth Korea aims to move its national encryption by 2035, with critical systems brought forward to about 2031 [^sentv-fsc]. A guide from the science ministry and [[kisa|KISA]] gives finance and payment systems high priority [^sentv-fsc]. The five largest banks are each running their own technical tests [^boannews-fsc].",
+   "related": [
+    "kisa",
+    "pqc",
+    "inventory",
+    "hybrid",
+    "tls"
+   ],
+   "aliases": [
+    "Financial Services Commission"
    ]
   }
  },
@@ -7388,6 +7442,94 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "18 Dec 2026",
    "url": "https://www.pymnts.com/cybersecurity/2026/jpmorgan-targets-july-for-post-quantum-encryption-as-banks-race-to-respond/",
    "tag": "Secondary"
+  },
+  {
+   "id": "standard-qfeg",
+   "pub": "The Standard (Hong Kong)",
+   "title": "HKMA establishes Quantum Finance Expert Group",
+   "date": "21 Dec 2026",
+   "url": "https://www.thestandard.com.hk/finance/article/351935/HKMA-establishes-Quantum-Finance-Expert-Group",
+   "tag": "Secondary"
+  },
+  {
+   "id": "longbridge-qfeg",
+   "pub": "Longbridge",
+   "title": "HKMA Announces Establishment of Quantum Finance Expert Group",
+   "date": "21 Dec 2026",
+   "url": "https://longbridge.com/en/news/309338072",
+   "tag": "Secondary"
+  },
+  {
+   "id": "panews-qfeg",
+   "pub": "PANews",
+   "title": "HKMA Establishes Quantum Finance Expert Group",
+   "date": "21 Dec 2026",
+   "url": "https://panews.io/articles/01a29733-5687-7058-9047-062a65bb7d67",
+   "tag": "Secondary"
+  },
+  {
+   "id": "tokenpost-qfeg",
+   "pub": "TokenPost",
+   "title": "HKMA Forms Quantum Finance Panel, Plans Open License for Toolkit",
+   "date": "21 Dec 2026",
+   "url": "https://www.tokenpost.com/news/technology/79359",
+   "tag": "Secondary"
+  },
+  {
+   "id": "unwire-hkma",
+   "pub": "unwire.hk",
+   "title": "HKMA reportedly orders all Hong Kong banks to recheck cyber security (in Chinese)",
+   "date": "21 Dec 2026",
+   "url": "https://unwire.hk/2026/12/21/hkma-hong-kong-bank-cybersecurity-post-quantum/tech-secure/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "boannews-fsc",
+   "pub": "Boannews",
+   "title": "Financial sector to respond jointly to quantum threats (in Korean)",
+   "date": "20 Dec 2026",
+   "url": "https://www.boannews.com/news/articleView.html?idxno=148114",
+   "tag": "Secondary"
+  },
+  {
+   "id": "sentv-fsc",
+   "pub": "Seoul Economic TV",
+   "title": "Finance sector prepares for the quantum era and a new encryption system (in Korean)",
+   "date": "20 Dec 2026",
+   "url": "https://www.sentv.co.kr/article/view/sentv202612200016",
+   "tag": "Secondary"
+  },
+  {
+   "id": "sedaily-top100",
+   "pub": "Seoul Economic Daily",
+   "title": "Half of Global Big Banks Ready for Quantum Security; Korean Banks Lag",
+   "date": "21 Dec 2026",
+   "url": "https://en.sedaily.com/finance/2026/12/21/half-of-global-big-banks-ready-for-quantum-security-korean",
+   "tag": "Secondary"
+  },
+  {
+   "id": "pqs-tracker",
+   "pub": "PostQuantumSecurity.org",
+   "title": "Are the World's Largest Banks Quantum-Safe? (live tracker)",
+   "date": "15 Dec 2026",
+   "url": "https://www.postquantumsecurity.org/trackers/bank-adoption.html",
+   "tag": "Primary"
+  },
+  {
+   "id": "pqs-report",
+   "pub": "PostQuantumSecurity.org",
+   "title": "Is Your Bank Ready for Quantum Computers? We Checked the World's 100 Largest",
+   "date": "Oct 2026",
+   "url": "https://www.postquantumsecurity.org/publications/top100banks-pqc-report.html",
+   "tag": "Primary"
+  },
+  {
+   "id": "schneier-kiltz",
+   "pub": "Schneier on Security",
+   "title": "New Cryptanalytic Results Against ECC",
+   "date": "17 Dec 2026",
+   "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -7612,7 +7754,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "HKMA and HKUST PQC Toolkit",
       "https://www.hkma.gov.hk/eng/news-and-media/press-releases/2026/11/20261102-6/",
       "Official",
-      "Templates for inventory, priorities, suppliers and timelines, from Hong Kong's regulator."
+      "Templates for inventory, priorities, suppliers and timelines, from Hong Kong's regulator; an open licence for other firms was announced on 21 December."
      ],
      [
       "PostQuantum.com: elliptic-curve playbook for banks with six months' warning",
@@ -7696,6 +7838,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "who": "Runs networks, certificates, key vaults and edge services.",
     "steps": [
      "Check every public and mobile-app certificate chain for [[p-256|P-256]] issuers before 15 January 2027 (Apple, new certificates), 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge, Firefox, Apple devices) [^pbx-apple] [^mozilla-p256].",
+     "Check that every public login page supports [[tls|TLS 1.3]] and offers hybrid key exchange. TLS 1.2 cannot carry it, and about half of the largest banks' logins already do this [^pqs-tracker] [^pqs-report].",
      "Ask every certificate supplier to confirm that new and renewed certificates no longer use P-256 issuers; a 90-day certificate issued from 15 December outlasts the 15 March cut-off [^hurst-ca].",
      "List certificates you upload to content-delivery and cloud providers; Cloudflare requires P-256 chains replaced before 23 February 2027 [^cf-pqdomain].",
      "Turn on hybrid key exchange at load balancers, CDNs and VPNs; move to [[tls|TLS 1.3]].",
@@ -7838,7 +7981,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "If the bank supplies the US government, check whether the proposed contractor rule, due by 19 December, could cover it [^fortune-far].",
      "Order replacement routers, firewalls and VPN gateways early: one research firm expects a wave of replacement, and prices are already rising [^sdx-trendforce].",
      "Do not assume contracts already cover this. Only one of 21 Danish financial firms had required quantum-safe encryption from suppliers [^dfsa-report].",
-     "Keep one accurate list of technology suppliers, with the date each expects post-quantum support. The UK's NCSC names this as a step to take now, and plans advice on supplier questions early in 2027 [^ncsc-support]."
+     "Keep one accurate list of technology suppliers, with the date each expects post-quantum support. The UK's NCSC names this as a step to take now, and plans advice on supplier questions early in 2027 [^ncsc-support].",
+     "Point smaller suppliers without a plan to a free starting kit: the HKMA says its toolkit will be openly licensed for service providers and other industries [^tokenpost-qfeg]."
     ],
     "links": [
      [
@@ -8435,40 +8579,54 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-19T11:40:30Z",
+   "from": "2026-12-19T19:34:43Z",
    "items": [
     {
      "tag": "Confirmed",
-     "text": "The [[canton|Canton Network]], a blockchain network built for financial institutions, switched on post-quantum signatures on 19 December, using the NIST standard [[ml-dsa|ML-DSA-65]] [^cryptotimes-canton]. Every node had to upgrade or stop working [^cryptonews-canton]."
+     "text": "Hong Kong's banking regulator, the [[hkma|HKMA]], set up a Quantum Finance Expert Group on 21 December [^standard-qfeg]. It will develop and pilot phased plans for moving financial firms to [[pqc|post-quantum cryptography]] [^panews-qfeg]."
     },
     {
      "tag": "Confirmed",
-     "text": "At launch the new keys are optional and described as experimental. The network plans post-quantum encryption and more signature types in the first half of 2027, aiming for full support by July [^panews-canton]."
+     "text": "The HKMA will also offer its free migration toolkit under an open licence. Insurers, brokers, service providers and firms in other industries may use, adapt and share it [^tokenpost-qfeg]."
+    },
+    {
+     "tag": "Reported",
+     "text": "South Korea's [[fsc-kr|Financial Services Commission]] will hold a first sector-wide meeting on 23 December about moving finance to post-quantum encryption [^boannews-fsc]. Common standards and a shared timeline are expected topics [^sentv-fsc]."
     },
     {
      "tag": "Analysis",
-     "text": "19 December was the deadline for a proposed US rule on encryption for government contractors [^fortune-far]. No published proposal had been found when this page was checked."
+     "text": "A 15 December scan of the world's 100 largest banks found that 53 of 97 online-banking logins offer [[hybrid|hybrid post-quantum protection]] [^pqs-tracker]. It tests only the public connection, not a bank's internal systems [^pqs-report]."
     }
    ]
   },
   "day": {
    "items": [
     {
-     "when": "19 Dec",
+     "when": "21 Dec",
      "tag": "Confirmed",
-     "text": "The Canton Network said post-quantum signing is live on its main network, using ML-DSA-65 [^cryptotimes-canton]."
+     "text": "The HKMA announced its Quantum Finance Expert Group. Members include large banks, other regulators, technology firms and 12 academics [^longbridge-qfeg]."
     },
     {
-     "when": "19 Dec",
-     "tag": "Analysis",
-     "text": "The deadline for a proposed US rule on encryption for government contractors passed with no published proposal found when this page was checked [^fortune-far]."
+     "when": "21 Dec",
+     "tag": "Confirmed",
+     "text": "The HKMA said it will open its post-quantum toolkit to non-bank financial firms and their suppliers at no charge [^standard-qfeg]."
+    },
+    {
+     "when": "21 Dec",
+     "tag": "Unverified",
+     "text": "The HKMA has reportedly told all banks to recheck their cyber security at once, after recent attacks and data leaks. The report cites unnamed sources, and the HKMA has not confirmed the order [^unwire-hkma]."
+    },
+    {
+     "when": "20 Dec, 21:00 UTC",
+     "tag": "Reported",
+     "text": "A Korean newspaper highlighted that South Korea's five largest banks still run online banking on [[tls|TLS 1.2]], an older connection standard that cannot carry the new hybrid protection [^sedaily-top100]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-20T07:41:50Z",
-   "update": 60,
-   "v": "60-0741",
+   "recorded": "2026-12-21T07:45:18Z",
+   "update": 61,
+   "v": "61-0745",
    "voices": [
     "emma",
     "boss"
@@ -8639,6 +8797,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "lead": "Public statements show where the industry is. Few banks have published dates; most public work is pilots, research and industry groups.",
   "rows": [
    [
+    "World's 100 largest banks (independent scan)",
+    "53 of 97 online-banking logins offer hybrid post-quantum key exchange, and 65 of 100 homepages. None shows a post-quantum certificate. Public connections only [^pqs-tracker].",
+    "15 Dec 2026"
+   ],
+   [
     "HSBC",
     "Used [[qkd|quantum key distribution]] to protect a €30m currency trade [^hsbc-fx-2023]. Piloted post-quantum cryptography for tokenised gold [^hsbc-gold-2024]. Says protect data still valuable in 5–10 years first [^hsbc-blog-2025].",
     "Dec 2023 – Apr 2025"
@@ -8715,7 +8878,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "South Korean banks and payment firms (including KB Kookmin, Shinhan, Hana, Woori, NH NongHyup, Toss Payments, Naver Pay, Suhyup Bank)",
-    "Some payment firms have introduced post-quantum cryptography in parts of their systems; Suhyup Bank plans it for corporate internet banking [^joongang-kr]. KB Kookmin has finished technical tests; Hana, Shinhan, Woori and NH NongHyup plan pilots or rollout from 2027 [^jkn-kr]. Large banks are raising 2027 security budgets [^joongang-kr].",
+    "Some payment firms have introduced post-quantum cryptography in parts of their systems; Suhyup Bank plans it for corporate internet banking [^joongang-kr]. KB Kookmin has finished technical tests; Hana, Shinhan, Woori and NH NongHyup plan pilots or rollout from 2027 [^jkn-kr]. Large banks are raising 2027 security budgets [^joongang-kr]. The five largest still use TLS 1.2 for online banking [^sedaily-top100].",
     "Dec 2026 (reported)"
    ],
    [
