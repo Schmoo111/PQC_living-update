@@ -479,15 +479,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-21T11:38:36Z",
-  "lastMaterial": "2026-12-21T09:45:26Z",
-  "update": 62,
+  "updated": "2026-12-21T13:37:15Z",
+  "lastMaterial": "2026-12-21T13:37:15Z",
+  "update": 63,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-21",
+   "title": "ECB supervisor tells banks to act on post-quantum encryption as quickly as possible",
+   "body": "New top event card on the ECB's published interview with Anneli Tuominen (21 Dec). What's new, bottom line, known facts, EU rules row, ECB explainer, and risk and vendor team steps updated. Two new sources."
+  },
   {
    "date": "2026-12-21",
    "title": "BSI and ANSSI advise replacing 256-bit elliptic curves with 384-bit ones",
@@ -834,7 +839,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography, and that an attack would cost hundreds of millions to billions of dollars: nation-state territory, not everyday criminals [^theblock-ecc] [^ct-ecc-cost]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are starting to restrict code-breaking uses of their models [^claude-crypto-policy]. Separately, a new AI-written public paper claims a shortcut against elliptic curves in theory; experts say it is far from practical [^theblock-zhang] [^ct-zhang]. An Ethereum Foundation researcher says a stronger attack has been found, but it is unpublished and unverified [^theblock-drake]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson] and one of its supervisors says they must act \"as quickly as possible\" [^ecb-tuominen], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -1181,6 +1186,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "21 Dec 2026",
+   "cls": "high",
+   "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "ECB supervisor tells banks to act on post-quantum encryption \"as quickly as possible\"",
+   "text": "Anneli Tuominen sits on the board that supervises the eurozone's largest banks at the [[ecb|European Central Bank]]. She spoke to the German newspaper Handelsblatt on 14 December, and the ECB published the interview on 21 December [^ecb-tuominen].\n\n**On encryption.** Criminals can already capture encrypted data and unlock it later with a quantum computer, she said ([[hndl|harvest now, decrypt later]]) [^ecb-tuominen]. She cited the European Commission's recommendation: [[pqc|post-quantum cryptography]] for critical services by 2030 at the latest, and for lower-risk uses by 2035 [^ecb-tuominen]. Banks must also be able to change their encryption quickly when needed ([[crypto-agility|crypto-agility]]) [^ecb-tuominen].\n\n**What is not new.** Those dates come from the existing EU roadmap [^a-team]. They are a recommendation, and she did not announce a new ECB deadline [^ecb-tuominen].\n\n**On cyber attacks.** Incidents reported to the ECB by banks doubled in 2026, from 45 to 90 [^ecb-tuominen]. The ECB is reviewing banks' plans for major AI-related attacks. It finds the picture mixed, with larger banks generally further along [^ecb-tuominen]. Around 40% of all operational incidents trace back to outside suppliers [^ecb-tuominen]. She expects more short outages while banks test and install security updates, but said nobody need fear losing money [^ecb-tuominen] [^dpa-tuominen].",
+   "so": "**So what:** a eurozone supervisor is now repeating the 2030 date in public. Be ready to show a dated plan for critical services, and to explain how suppliers will meet it."
+  },
   {
    "date": "18 Dec 2026",
    "cls": "high",
@@ -1652,6 +1666,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "A senior ECB supervisor says banks must act on post-quantum encryption \"as quickly as possible\". She cited the European Commission's recommended dates of 2030 for critical services and 2035 for lower-risk uses. She set no new ECB deadline [^ecb-tuominen].",
    "Germany's BSI and France's ANSSI advise at least 384-bit elliptic curves as a stopgap where post-quantum encryption is not yet possible. ANSSI adds RSA of at least 3,072 bits. Neither set a deadline [^bsi-384] [^anssi-384].",
    "Hong Kong's HKMA has set up a Quantum Finance Expert Group to develop and pilot post-quantum transition plans, and will license its toolkit openly to other firms. No new deadline was found [^standard-qfeg] [^panews-qfeg] [^tokenpost-qfeg].",
    "More than half of the world's largest banks now offer hybrid post-quantum protection on their online-banking login: 53 of 97 in a 15 December scan. The scan does not cover internal systems, apps or payment networks [^pqs-tracker] [^pqs-report].",
@@ -1782,7 +1797,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "European Union",
-    "EU coordinated roadmap [^a-team]; ECB reportedly writing to largest eurozone banks to speed up [^pymnts], and has started assessing banks' readiness, with findings due Q1 2027 (Reuters) [^reuters-ecb-elderson]; Italy finishing its national strategy, timeline may speed up (reported) [^reuters-italy]; [[eba|EBA]] survey (Nov 2026): 8% of EU banks have an operational roadmap, two-thirds aim to migrate high-risk uses by 2030 [^eba-rar]; the Commission's proposed [[quantum-act|Quantum Act]] (25 Nov 2026, not yet law) could allow binding migration dates [^ec-quantum-act] [^eh-qa]; on 14 Dec 2026 the EU's technology chief said it would let the Commission impose targets if progress is too slow (reported) [^tpp-eu]; [[qsff|Europol's finance forum]], 17 Dec 2026: three milestones for each financial service, as advice and not a rule [^europol-coord]",
+    "EU coordinated roadmap [^a-team]; ECB reportedly writing to largest eurozone banks to speed up [^pymnts], and has started assessing banks' readiness, with findings due Q1 2027 (Reuters) [^reuters-ecb-elderson]; on 21 Dec 2026 an ECB supervisor told banks to act \"as quickly as possible\", citing the Commission's 2030 and 2035 dates [^ecb-tuominen]; Italy finishing its national strategy, timeline may speed up (reported) [^reuters-italy]; [[eba|EBA]] survey (Nov 2026): 8% of EU banks have an operational roadmap, two-thirds aim to migrate high-risk uses by 2030 [^eba-rar]; the Commission's proposed [[quantum-act|Quantum Act]] (25 Nov 2026, not yet law) could allow binding migration dates [^ec-quantum-act] [^eh-qa]; on 14 Dec 2026 the EU's technology chief said it would let the Commission impose targets if progress is too slow (reported) [^tpp-eu]; [[qsff|Europol's finance forum]], 17 Dec 2026: three milestones for each financial service, as advice and not a rule [^europol-coord]",
     "Start by end-2026; high-risk 2030; medium-risk 2035 [^a-team]. Not law; one lawmaker asked for 2027, no change made (reported) [^tpp-eu]"
    ],
    [
@@ -3523,7 +3538,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The euro area's central bank, which also directly supervises the largest eurozone banks.",
    "plain": "The ECB sets interest rates for the euro and, through its banking supervision arm, directly oversees the largest banks in the euro area. In December 2026 it began assessing how prepared those banks are for AI and quantum threats to encryption [^reuters-ecb-elderson].",
    "bank": "A bank supervised by the ECB should expect questions on its [[pqc|post-quantum]] plan, its cryptographic [[inventory|inventory]] and its suppliers. The ECB says it will publish sector-wide observations in early 2027 [^reuters-ecb-elderson].",
-   "deep": "In July 2026 the ECB asked the chief executives of major banks for cyber security action plans, which it is now analysing [^reuters-ecb-elderson]. On 9 December 2026 its supervisory vice-chair, Frank Elderson, said banks cannot take a \"wait-and-see\" approach, and that the ECB has \"started interacting with banks\" on their preparedness [^reuters-ecb-elderson]. It plans a second industry workshop early in 2027 and sector-wide observations in the first quarter of 2027 [^reuters-ecb-elderson]. The same day, ECB President Christine Lagarde said the ECB's own encryption must be \"as threat-proof as possible\", and that key vendors and supervised banks should also be ready [^ip-lagarde]. Earlier press reports said the ECB was preparing a letter to the largest eurozone banks urging faster encryption upgrades [^pymnts]. On 11 December 2026 Executive Board member Piero Cipollone said AI suggests cracking encryption \"can become a recurring event\", and that the [[digital-euro|digital euro]] would be quantum-safe from the start and may be built to change algorithms easily [^reuters-ecb-cipollone].",
+   "deep": "In July 2026 the ECB asked the chief executives of major banks for cyber security action plans, which it is now analysing [^reuters-ecb-elderson]. On 9 December 2026 its supervisory vice-chair, Frank Elderson, said banks cannot take a \"wait-and-see\" approach, and that the ECB has \"started interacting with banks\" on their preparedness [^reuters-ecb-elderson]. It plans a second industry workshop early in 2027 and sector-wide observations in the first quarter of 2027 [^reuters-ecb-elderson]. The same day, ECB President Christine Lagarde said the ECB's own encryption must be \"as threat-proof as possible\", and that key vendors and supervised banks should also be ready [^ip-lagarde]. Earlier press reports said the ECB was preparing a letter to the largest eurozone banks urging faster encryption upgrades [^pymnts]. On 11 December 2026 Executive Board member Piero Cipollone said AI suggests cracking encryption \"can become a recurring event\", and that the [[digital-euro|digital euro]] would be quantum-safe from the start and may be built to change algorithms easily [^reuters-ecb-cipollone].\n\nOn 21 December 2026 the ECB published an interview with Supervisory Board member Anneli Tuominen. She said banks must act on post-quantum encryption \"as quickly as possible\", and cited the European Commission's recommended dates of 2030 and 2035 [^ecb-tuominen]. She said reported cyber incidents had doubled in a year, from 45 to 90 [^ecb-tuominen].",
    "related": [
     "eba",
     "bafin",
@@ -7653,6 +7668,22 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "17 Dec 2026",
    "url": "https://www.schneier.com/blog/archives/2026/12/new-cryptanalytic-results-against-ecc.html",
    "tag": "Secondary"
+  },
+  {
+   "id": "ecb-tuominen",
+   "pub": "ECB Banking Supervision",
+   "title": "Interview with Handelsblatt (Anneli Tuominen)",
+   "date": "21 Dec 2026",
+   "url": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+   "tag": "Primary"
+  },
+  {
+   "id": "dpa-tuominen",
+   "pub": "dpa (via Yahoo Finance)",
+   "title": "ECB advises keeping cash on hand in case of cyberattacks on banks",
+   "date": "21 Dec 2026",
+   "url": "https://finance.yahoo.com/economy/policy/articles/ecb-advises-keeping-cash-hand-114830281.html",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -7729,7 +7760,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Add PQC to the risk taxonomy, with data shelf-life as the key factor (the [[mosca|Mosca test]]).",
      "Map each market's expectations: deadlines table above.",
      "Score and rank systems by quantum risk; India's new government framework is one public example of a simple 18-question scoring method [^theprint-niti] [^itv-niti].",
-     "Prepare evidence for supervisors who now check readiness directly, such as the ECB: a dated plan, inventory coverage and supplier commitments [^reuters-ecb-elderson].",
+     "Prepare evidence for supervisors who now check readiness directly, such as the ECB: a dated plan, inventory coverage and supplier commitments [^reuters-ecb-elderson]. An ECB supervisor now cites 2030 for critical services [^ecb-tuominen].",
      "Do not wait for a US supervisory date: regulators offered none on 15 December [^cb-senate] [^tp-senate]. Record which other dates your plan follows instead, and why.",
      "If you operate in the US, ask your government contacts whether a classified briefing for banks is available, and who could attend [^nyt-star].",
      "Track supervisor surveys and letters (EBA, ECB, BaFin, AMF, Bank of England and PRA, FINMA, HKMA, APRA, MAS, OSFI, NYDFS, FDIC, FSOC, RBI, Riksbank) [^sidley-nydfs] [^bafin-am] [^boursorama-amf].",
@@ -8129,7 +8160,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Order replacement routers, firewalls and VPN gateways early: one research firm expects a wave of replacement, and prices are already rising [^sdx-trendforce].",
      "Do not assume contracts already cover this. Only one of 21 Danish financial firms had required quantum-safe encryption from suppliers [^dfsa-report].",
      "Keep one accurate list of technology suppliers, with the date each expects post-quantum support. The UK's NCSC names this as a step to take now, and plans advice on supplier questions early in 2027 [^ncsc-support].",
-     "Point smaller suppliers without a plan to a free starting kit: the HKMA says its toolkit will be openly licensed for service providers and other industries [^tokenpost-qfeg]."
+     "Point smaller suppliers without a plan to a free starting kit: the HKMA says its toolkit will be openly licensed for service providers and other industries [^tokenpost-qfeg].",
+     "Rank suppliers by the critical services they support. Around 40% of the operational incidents banks report to the ECB trace back to outside suppliers [^ecb-tuominen]."
     ],
     "links": [
      [
@@ -8726,28 +8758,29 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-21T07:45:18Z",
+   "from": "2026-12-21T09:45:26Z",
    "items": [
     {
      "tag": "Official",
-     "text": "Germany's cyber agency, the [[bsi|BSI]], advises replacing 256-bit [[ecc|elliptic curves]], such as [[p-256|P-256]], with curves of at least 384 bits. This applies where a post-quantum move cannot happen soon [^bsi-384]. The advice is dated 18 December."
+     "text": "A senior [[ecb|European Central Bank]] supervisor, Anneli Tuominen, says banks must act on [[pqc|post-quantum encryption]] \"as quickly as possible\" [^ecb-tuominen]. She cited the European Commission's recommended dates: 2030 at the latest for critical services, and 2035 for lower-risk ones [^ecb-tuominen]."
     },
     {
      "tag": "Official",
-     "text": "France's cyber agency, [[bsi|ANSSI]], gave matching advice the same day: at least 384 bits for elliptic curves and 3,072 bits for [[rsa|RSA]] [^anssi-384]. Both agencies say larger keys are a stopgap, not a substitute for [[pqc|post-quantum encryption]] [^bsi-384] [^anssi-384]."
-    },
-    {
-     "tag": "Confirmed",
-     "text": "Microsoft's own announcement confirms its end-2027 target for critical products, using [[hybrid|hybrid]] protection [^ms-accel]. Windows 11 24H2 and Windows Server 2025 already support the new standards [^ms-windows-pq]."
+     "text": "Cyber incidents reported to the ECB by banks doubled in 2026, from 45 to 90 [^ecb-tuominen]. Banks' plans for major AI-related attacks are still mixed, with larger banks generally further along [^ecb-tuominen]."
     },
     {
      "tag": "Official",
-     "text": "Norway's security authority set national dates in a 15 December roadmap: plans before 2028, high-risk systems before 2031 and the rest before 2035 [^nsm-roadmap]. Ireland published a similar roadmap, aiming for 2030 and 2035 [^irishlegal-pqc]."
+     "text": "Around 40% of all operational incidents banks report to the ECB trace back to outside suppliers [^ecb-tuominen]. Customers should expect more short outages while banks test and install security updates [^ecb-tuominen] [^dpa-tuominen]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "21 Dec",
+     "tag": "Official",
+     "text": "A senior [[ecb|European Central Bank]] supervisor, Anneli Tuominen, says banks must act on [[pqc|post-quantum encryption]] \"as quickly as possible\" [^ecb-tuominen]. She cited the European Commission's recommended dates: 2030 at the latest for critical services, and 2035 for lower-risk ones [^ecb-tuominen]."
+    },
     {
      "when": "21 Dec",
      "tag": "Confirmed",
@@ -8776,9 +8809,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   },
   "audio": {
-   "recorded": "2026-12-21T09:45:26Z",
-   "update": 62,
-   "v": "62-0945",
+   "recorded": "2026-12-21T13:37:15Z",
+   "update": 63,
+   "v": "63-1337",
    "voices": [
     "emma",
     "boss"
