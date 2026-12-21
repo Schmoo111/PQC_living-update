@@ -479,15 +479,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-21T17:32:00Z",
-  "lastMaterial": "2026-12-21T13:37:15Z",
-  "update": 63,
+  "updated": "2026-12-21T19:50:51Z",
+  "lastMaterial": "2026-12-21T19:50:51Z",
+  "update": 64,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-21",
+   "title": "Saudi Arabia's new quantum-safe encryption standard; US contractor rule overdue",
+   "body": "New event cards on Saudi Arabia's NCS-2:2026 standard (13 Dec, missed by earlier runs) and on the overdue US contractor rule with the FS-ISAC supplier advisory. OpenAI's cryptography policy (17 Dec) and Lagarde's 17 December remarks added to existing cards. What's new, bottom line, known facts, Saudi, US and EU rules rows, watch list, and vendor, risk and architecture steps updated. New explainers: NCA (Saudi Arabia); FS-ISAC. Seven new sources."
+  },
   {
    "date": "2026-12-21",
    "title": "ECB supervisor tells banks to act on post-quantum encryption as quickly as possible",
@@ -839,7 +844,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography, and that an attack would cost hundreds of millions to billions of dollars: nation-state territory, not everyday criminals [^theblock-ecc] [^ct-ecc-cost]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are starting to restrict code-breaking uses of their models [^claude-crypto-policy]. Separately, a new AI-written public paper claims a shortcut against elliptic curves in theory; experts say it is far from practical [^theblock-zhang] [^ct-zhang]. An Ethereum Foundation researcher says a stronger attack has been found, but it is unpublished and unverified [^theblock-drake]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson] and one of its supervisors says they must act \"as quickly as possible\" [^ecb-tuominen], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson] and one of its supervisors says they must act \"as quickly as possible\" [^ecb-tuominen], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Saudi Arabia's new national standard says encryption must be quantum-safe, without giving a date [^sa-ncs2]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -1196,6 +1201,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "so": "**So what:** a eurozone supervisor is now repeating the 2030 date in public. Be ready to show a dated plan for critical services, and to explain how suppliers will meet it."
   },
   {
+   "date": "13 Dec 2026",
+   "cls": "high",
+   "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "Saudi Arabia's new encryption standard requires quantum-safe systems and drops the most common elliptic curves",
+   "text": "Saudi Arabia's [[nca-sa|National Cybersecurity Authority]] has published a new version of its National Cryptographic Standards, called NCS-2:2026 [^sa-ncs2]. It replaces the 2020 version and sets minimum encryption rules for \"national entities\" [^sa-ncs2]. We added it on 21 December; earlier updates of this page missed it.\n\n**What it requires.** \"All cryptographic systems or solutions must be quantum-safe\" [^sa-ncs2]. New [[pqc|post-quantum]] methods must run alongside approved older ones, a [[hybrid|hybrid]] approach [^sa-ncs2]. Every [[certificates|certificate]] must carry a post-quantum signature from its issuer [^sa-ncs2].\n\n**What it drops.** The [[ecc|elliptic curves]] [[p-256|P-256]] and Curve25519 are no longer accepted. [[rsa|RSA]] keys must be at least 3,072 bits, and a later version will drop RSA altogether [^sa-ncs2].\n\n**Why that matters.** Most websites that already offer hybrid protection pair [[ml-kem|ML-KEM]] with Curve25519. One vendor's reading is that this pairing would not qualify, but a pairing with [[p-384|P-384]] could [^sa-ncs2-tls]. The authority has not confirmed that reading.\n\n**What is not known.** The standard gives no deadline or transition period, and does not name banks [^sa-ncs2].",
+   "so": "**So what:** countries are starting to disagree on which hybrid settings are acceptable. A bank active in Saudi Arabia should ask whether it counts as a national entity. Every bank should choose systems that can switch between approved settings by country."
+  },
+  {
+   "date": "16–20 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
+   "topic": "United States",
+   "title": "US misses its date for contractor encryption rules; finance threat-sharing body presses firms on suppliers",
+   "text": "**Contractor rule.** [[eo-14412|June's executive order]] called for a proposed rule by 19 December. It would make government contractors meet the new encryption standards. No proposal had been published by 20 December [^sitg-far].\n\nA US government list dated 18 December now shows an open case on it, FAR Case 2027-002. A team was told on 16 December to draft the rule and must report by 20 January 2027 [^sitg-far]. The date for contractors to comply, 31 December 2030, has not changed [^sitg-far].\n\n**Supplier advisory.** [[fs-isac|FS-ISAC]], where financial firms share threat information, issued a sector risk advisory on 18 December [^sitg-weekly]. It asks firms to confirm that critical suppliers can meet the firm's own migration dates [^sitg-weekly]. If they cannot make credible commitments, firms should assess other products, providers or safeguards [^sitg-weekly]. It is industry guidance, not a rule. We read a consultancy's summary of both items, not the originals.",
+   "so": "**So what:** do not wait for the US rule to start asking suppliers for dates. Set your own dates first, then ask each critical supplier to commit to them in writing."
+  },
+  {
    "date": "18 Dec 2026",
    "cls": "high",
    "label": "Confirmed",
@@ -1398,8 +1421,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "cls": "high",
    "label": "Confirmed",
    "topic": "United States",
-   "title": "US regulators' council urges investment; California sets a 72-hour order; contractor rule due by 19 December",
-   "text": "The [[fsoc|Financial Stability Oversight Council]], which brings together the main US financial regulators, published its annual report on 10 December [^fsoc-2026]. It notes \"the critical need of quantum-resistant cryptography\" and encourages financial firms to prioritise and invest in the move [^fsoc-2026]. It says capable quantum computers could emerge within five to ten years, while migration may take five to fifteen years or more [^fsoc-2026]. This is encouragement, not a rule.\n\nOn 11 December California's governor signed Executive Order N-16-26 [^ca-n1626]. It gave the state's Department of Technology 72 hours to direct state bodies to retire \"known and suspected weak encryption\" [^ca-n1626]. Replacements must be robust to AI and quantum attacks [^ca-n1626]. The window closed around 14 December; we have not seen the directive itself. The order sets no date for finishing, and does not bind private firms [^ppc-ca].\n\nFederal suppliers are next. Fortune reports that the council that writes US government buying rules has until 19 December to propose encryption requirements for \"covered contractors\" [^fortune-far]. They would have until 31 December 2030 to comply [^fortune-far]. This follows [[eo-14412|June's executive order]], which does not define \"covered contractors\" [^wiley-eo].",
+   "title": "US regulators' council urges investment; California sets a 72-hour order; contractor rule was due by 19 December",
+   "text": "The [[fsoc|Financial Stability Oversight Council]], which brings together the main US financial regulators, published its annual report on 10 December [^fsoc-2026]. It notes \"the critical need of quantum-resistant cryptography\" and encourages financial firms to prioritise and invest in the move [^fsoc-2026]. It says capable quantum computers could emerge within five to ten years, while migration may take five to fifteen years or more [^fsoc-2026]. This is encouragement, not a rule.\n\nOn 11 December California's governor signed Executive Order N-16-26 [^ca-n1626]. It gave the state's Department of Technology 72 hours to direct state bodies to retire \"known and suspected weak encryption\" [^ca-n1626]. Replacements must be robust to AI and quantum attacks [^ca-n1626]. The window closed around 14 December; we have not seen the directive itself. The order sets no date for finishing, and does not bind private firms [^ppc-ca].\n\nFederal suppliers are next. Fortune reports that the council that writes US government buying rules had until 19 December to propose encryption requirements for \"covered contractors\" [^fortune-far]. They would have until 31 December 2030 to comply [^fortune-far]. This follows [[eo-14412|June's executive order]], which does not define \"covered contractors\" [^wiley-eo].\n\nThat date passed without a proposal; drafting now runs to 20 January 2027 [^sitg-far].",
    "so": "**So what:** US supervisors now jointly say firms should be spending on this, not only planning. A bank that sells services to the US government should check whether the contractor rule could cover it."
   },
   {
@@ -1475,12 +1498,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "so": "**So what:** the defence world now treats the AI risk to encryption as near-term, alongside central banks. It adds weight to the case for funding migration now, but changes no bank deadline."
   },
   {
-   "date": "9–11 Dec 2026",
+   "date": "9–17 Dec 2026",
    "cls": "high",
    "label": "Reported",
    "topic": "Regulators",
    "title": "ECB checks every bank's plan; an ECB board member says AI may make broken encryption \"a recurring event\"",
-   "text": "The [[ecb|European Central Bank]] has begun assessing how prepared the banks it supervises are for AI and quantum threats to encryption, Reuters reports [^reuters-ecb-elderson]. Frank Elderson, vice-chair of its supervisory board, said banks cannot take a \"wait-and-see\" approach, because the move to [[pqc|post-quantum cryptography]] takes years [^reuters-ecb-elderson].\n\nOn 10 December Elderson said the ECB had now received the cyber action plans it asked for in July from all the banks it supervises [^reuters-ecb-plans]. It is assessing them, engaging banks one by one, and expects to publish good practices during 2027 [^reuters-ecb-plans]. He said the warnings from US authorities and AI firms mean banks also need the agility to change encryption quickly as AI models grow stronger [^reuters-ecb-plans]. It plans a second industry workshop early next year and will publish sector-wide findings in the first quarter of 2027 [^reuters-ecb-elderson].\n\nThe same day, ECB President Christine Lagarde told a London conference that the central bank must make its encryption \"as threat-proof as possible\" [^ip-lagarde]. She said key vendors and supervised banks should also be ready [^ip-lagarde].\n\nOn 11 December ECB Executive Board member Piero Cipollone said \"cracking cryptography protection algorithms can become a recurring event\", Reuters reports [^reuters-ecb-cipollone]. He said systems need \"the inbuilt ability to continually update\" their protection [^reuters-ecb-cipollone]. He said the planned [[digital-euro|digital euro]] would be quantum-safe from the start, and the ECB is considering making it crypto-agile too [^reuters-ecb-cipollone] [^ct-ecb-cryptoagility]. A pilot is planned for the second half of 2027 [^ct-ecb-cryptoagility].\n\nSeparately, the [[bdf|Banque de France]]'s First Deputy Governor, Denis Beau, told banks that \"waiting is not a neutral strategy\" [^bdf-beau]. His remarks, given on 27 November and republished by the BIS on 11 December, ask firms to complete a cryptographic inventory, including suppliers, within a year [^bdf-beau] [^bis-beau].",
+   "text": "The [[ecb|European Central Bank]] has begun assessing how prepared the banks it supervises are for AI and quantum threats to encryption, Reuters reports [^reuters-ecb-elderson]. Frank Elderson, vice-chair of its supervisory board, said banks cannot take a \"wait-and-see\" approach, because the move to [[pqc|post-quantum cryptography]] takes years [^reuters-ecb-elderson].\n\nOn 10 December Elderson said the ECB had now received the cyber action plans it asked for in July from all the banks it supervises [^reuters-ecb-plans]. It is assessing them, engaging banks one by one, and expects to publish good practices during 2027 [^reuters-ecb-plans]. He said the warnings from US authorities and AI firms mean banks also need the agility to change encryption quickly as AI models grow stronger [^reuters-ecb-plans]. It plans a second industry workshop early next year and will publish sector-wide findings in the first quarter of 2027 [^reuters-ecb-elderson].\n\nThe same day, ECB President Christine Lagarde told a London conference that the central bank must make its encryption \"as threat-proof as possible\" [^ip-lagarde]. She said key vendors and supervised banks should also be ready [^ip-lagarde].\n\nOn 17 December she said the ECB's own post-quantum work, with 2030 as \"the regular calendar\", is being brought forward [^ecb-dec-qa]. She gave no new date, and said more work with banks is under way in its supervision arm [^ecb-dec-qa].\n\nOn 11 December ECB Executive Board member Piero Cipollone said \"cracking cryptography protection algorithms can become a recurring event\", Reuters reports [^reuters-ecb-cipollone]. He said systems need \"the inbuilt ability to continually update\" their protection [^reuters-ecb-cipollone]. He said the planned [[digital-euro|digital euro]] would be quantum-safe from the start, and the ECB is considering making it crypto-agile too [^reuters-ecb-cipollone] [^ct-ecb-cryptoagility]. A pilot is planned for the second half of 2027 [^ct-ecb-cryptoagility].\n\nSeparately, the [[bdf|Banque de France]]'s First Deputy Governor, Denis Beau, told banks that \"waiting is not a neutral strategy\" [^bdf-beau]. His remarks, given on 27 November and republished by the BIS on 11 December, ask firms to complete a cryptographic inventory, including suppliers, within a year [^bdf-beau] [^bis-beau].",
    "so": "**So what:** eurozone central bankers now treat encryption changes as something that will keep happening, not a one-off. Expect supervisors to ask whether a bank can switch algorithms quickly ([[crypto-agility|crypto-agility]]), as well as for a dated plan and an inventory."
   },
   {
@@ -1556,12 +1579,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "so": "**So what:** another government now gives firms a step-by-step method, and a working payment pilot. It supports the same order everywhere: inventory, priorities, hybrid pilots, then wider rollout."
   },
   {
-   "date": "6–9 Dec 2026",
+   "date": "6–17 Dec 2026",
    "cls": "high",
    "label": "Reported",
    "topic": "Government",
    "title": "AI labs restrict code-breaking work; NSA reportedly weighs curbs but says it is not slowing AI",
-   "text": "Reuters, citing two unnamed sources, reports that the NSA is weighing broad restrictions on cryptography research by AI companies [^theblock-nsa]. Options include government security clearances for staff doing sensitive work, an NSA first look at significant findings, and limits on commercial AI's ability to find flaws in algorithms [^theblock-nsa] [^unite-nsa].\n\nGoogle, OpenAI and Anthropic have reportedly already paused this research at the NSA's request: Anthropic since October, Google since November [^theblock-nsa]. It is unclear whether the proposals will become formal rules or who would enforce them [^theblock-nsa]. Critics note that foreign labs are free to pursue the same work [^unite-nsa].\n\nThe New York Times added that the NSA asked Anthropic and OpenAI to keep the work within small, dedicated teams and to coordinate with it [^sbs-ecc]. A US official said the agency lacks the legal authority to impose binding restrictions [^sbs-ecc].\n\nOn 8 December the NSA said it is working with AI developers against foreign intelligence threats [^upi-nsa]. In a statement to Axios it said it \"is not slowing down advances in technology, contrary to reports\" [^upi-nsa].\n\nOn 8 December Anthropic changed its usage policy: Claude may not be used to develop new or improved methods to break widely used cryptography, including the post-quantum replacements [^claude-crypto-policy]. The rule applies to all customers, including vetted security researchers [^claude-crypto-policy]. Adding encryption to software and fixing weak settings remain allowed [^claude-crypto-policy].\n\nChinese AI firm MiniMax said on 7 December it is limiting its M4 model's advanced code-breaking abilities to qualified researchers and has delayed releasing the model openly [^lds-minimax] [^scmp-minimax]. The schemes it broke were candidate and academic designs; MiniMax says deployed standards are not affected [^minimax-blog].",
+   "text": "Reuters, citing two unnamed sources, reports that the NSA is weighing broad restrictions on cryptography research by AI companies [^theblock-nsa]. Options include government security clearances for staff doing sensitive work, an NSA first look at significant findings, and limits on commercial AI's ability to find flaws in algorithms [^theblock-nsa] [^unite-nsa].\n\nGoogle, OpenAI and Anthropic have reportedly already paused this research at the NSA's request: Anthropic since October, Google since November [^theblock-nsa]. It is unclear whether the proposals will become formal rules or who would enforce them [^theblock-nsa]. Critics note that foreign labs are free to pursue the same work [^unite-nsa].\n\nThe New York Times added that the NSA asked Anthropic and OpenAI to keep the work within small, dedicated teams and to coordinate with it [^sbs-ecc]. A US official said the agency lacks the legal authority to impose binding restrictions [^sbs-ecc].\n\nOn 8 December the NSA said it is working with AI developers against foreign intelligence threats [^upi-nsa]. In a statement to Axios it said it \"is not slowing down advances in technology, contrary to reports\" [^upi-nsa].\n\nOn 8 December Anthropic changed its usage policy: Claude may not be used to develop new or improved methods to break widely used cryptography, including the post-quantum replacements [^claude-crypto-policy]. The rule applies to all customers, including vetted security researchers [^claude-crypto-policy]. Adding encryption to software and fixing weak settings remain allowed [^claude-crypto-policy].\n\nOpenAI followed on 17 December. Its policy now bars using its services for \"developing or improving attacks on cryptography widely used to protect real-world systems\" [^openai-usage]. Explaining published work and designing new encryption are still allowed [^openai-usage].\n\nChinese AI firm MiniMax said on 7 December it is limiting its M4 model's advanced code-breaking abilities to qualified researchers and has delayed releasing the model openly [^lds-minimax] [^scmp-minimax]. The schemes it broke were candidate and academic designs; MiniMax says deployed standards are not affected [^minimax-blog].",
    "so": "**So what:** details of the weakness may stay secret for longer, and AI firms are now limiting this work themselves. Banks should not wait for disclosure before acting; assume capable adversaries may find the same flaws."
   },
   {
@@ -1667,6 +1690,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "known": {
   "yes": [
    "A senior ECB supervisor says banks must act on post-quantum encryption \"as quickly as possible\". She cited the European Commission's recommended dates of 2030 for critical services and 2035 for lower-risk uses. She set no new ECB deadline [^ecb-tuominen].",
+   "Saudi Arabia's new national standard requires quantum-safe encryption for \"national entities\", and no longer accepts the P-256 or Curve25519 elliptic curves. It gives no deadline and does not name banks [^sa-ncs2].",
+   "The US missed its 19 December date to propose encryption rules for government contractors; a drafting team is due to report by 20 January 2027 (reported) [^sitg-far].",
    "Germany's BSI and France's ANSSI advise at least 384-bit elliptic curves as a stopgap where post-quantum encryption is not yet possible. ANSSI adds RSA of at least 3,072 bits. Neither set a deadline [^bsi-384] [^anssi-384].",
    "Hong Kong's HKMA has set up a Quantum Finance Expert Group to develop and pilot post-quantum transition plans, and will license its toolkit openly to other firms. No new deadline was found [^standard-qfeg] [^panews-qfeg] [^tokenpost-qfeg].",
    "More than half of the world's largest banks now offer hybrid post-quantum protection on their online-banking login: 53 of 97 in a 15 December scan. The scan does not cover internal systems, apps or payment networks [^pqs-tracker] [^pqs-report].",
@@ -1713,7 +1738,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "Microsoft says AI could bring forward the date when today's encryption can be broken, and wants US limits on AI built to break encryption [^ms-aisafety].",
    "Only 8% of EU banks surveyed by the EBA have an operational post-quantum roadmap [^eba-rar].",
    "An expert committee of the [[rbi|Reserve Bank of India]] proposes full post-quantum adoption by 2029; it is advice, not yet rules [^reuters-rbi].",
-   "Anthropic bars use of Claude to develop new ways to break widely used cryptography; MiniMax restricts its model's code-breaking abilities to vetted researchers [^claude-crypto-policy] [^lds-minimax].",
+   "Anthropic and OpenAI both bar use of their services to develop new attacks on widely used cryptography; MiniMax restricts its model's code-breaking abilities to vetted researchers [^claude-crypto-policy] [^openai-usage] [^lds-minimax].",
    "The payment card industry's standards council has no current plans to change the encryption it accepts, but says preparation is more urgent (reported) [^pq-pci]."
   ],
   "no": [
@@ -1783,7 +1808,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    [
     "United States",
     "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]; the [[fdic|FDIC]] is consulting on how its IT exams should assess post-quantum migration [^fdic-rfi], and its chairman says the move \"needs to speed up dramatically\" [^reuters-hill]; the [[fed|Federal Reserve]] chair said on 9 Dec 2026 the Fed is working with banks on preparedness and resilience, with no specific post-quantum expectation [^national-warsh] [^benzinga-warsh]; after a classified briefing from OpenAI and Anthropic on 9 Dec 2026, House Homeland Security members from both parties backed a faster federal shift, and a funding law signed on 12 Dec 2026 adds $2 billion for Pentagon cyber security and AI [^nextgov-briefing] [^wh-hr1520] [^afa-cr]; the [[fsoc|Financial Stability Oversight Council]]'s annual report, 10 Dec 2026, encourages financial firms to prioritise and invest in migration [^fsoc-2026]; California's order of 11 Dec 2026 covers state bodies only [^ca-n1626] [^ppc-ca]; at a Senate hearing on 15 Dec 2026, Federal Reserve and [[fdic|FDIC]] leaders gave no deadline for banks (reported) [^cb-senate] [^tp-senate]; the Federal Reserve is drafting messages to banks on cyber resilience [^fedscoop-senate]",
-    "Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs]; proposed rule for government contractors due by 19 Dec 2026, with compliance by 31 Dec 2030 [^fortune-far] [^wiley-eo]; no federal bank regulator date (reported, 15 Dec 2026) [^cb-senate] [^tp-senate]"
+    "Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs]; proposed rule for government contractors missed its 19 Dec 2026 date; drafting team reports by 20 Jan 2027, with compliance still by 31 Dec 2030 (reported) [^sitg-far] [^wiley-eo]; no federal bank regulator date (reported, 15 Dec 2026) [^cb-senate] [^tp-senate]"
    ],
    [
     "US national security",
@@ -1797,7 +1822,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "European Union",
-    "EU coordinated roadmap [^a-team]; ECB reportedly writing to largest eurozone banks to speed up [^pymnts], and has started assessing banks' readiness, with findings due Q1 2027 (Reuters) [^reuters-ecb-elderson]; on 21 Dec 2026 an ECB supervisor told banks to act \"as quickly as possible\", citing the Commission's 2030 and 2035 dates [^ecb-tuominen]; Italy finishing its national strategy, timeline may speed up (reported) [^reuters-italy]; [[eba|EBA]] survey (Nov 2026): 8% of EU banks have an operational roadmap, two-thirds aim to migrate high-risk uses by 2030 [^eba-rar]; the Commission's proposed [[quantum-act|Quantum Act]] (25 Nov 2026, not yet law) could allow binding migration dates [^ec-quantum-act] [^eh-qa]; on 14 Dec 2026 the EU's technology chief said it would let the Commission impose targets if progress is too slow (reported) [^tpp-eu]; [[qsff|Europol's finance forum]], 17 Dec 2026: three milestones for each financial service, as advice and not a rule [^europol-coord]",
+    "EU coordinated roadmap [^a-team]; ECB reportedly writing to largest eurozone banks to speed up [^pymnts], and has started assessing banks' readiness, with findings due Q1 2027 (Reuters) [^reuters-ecb-elderson]; on 21 Dec 2026 an ECB supervisor told banks to act \"as quickly as possible\", citing the Commission's 2030 and 2035 dates [^ecb-tuominen]; the ECB is also bringing forward its own post-quantum work, with no new date given [^ecb-dec-qa]; Italy finishing its national strategy, timeline may speed up (reported) [^reuters-italy]; [[eba|EBA]] survey (Nov 2026): 8% of EU banks have an operational roadmap, two-thirds aim to migrate high-risk uses by 2030 [^eba-rar]; the Commission's proposed [[quantum-act|Quantum Act]] (25 Nov 2026, not yet law) could allow binding migration dates [^ec-quantum-act] [^eh-qa]; on 14 Dec 2026 the EU's technology chief said it would let the Commission impose targets if progress is too slow (reported) [^tpp-eu]; [[qsff|Europol's finance forum]], 17 Dec 2026: three milestones for each financial service, as advice and not a rule [^europol-coord]",
     "Start by end-2026; high-risk 2030; medium-risk 2035 [^a-team]. Not law; one lawmaker asked for 2027, no change made (reported) [^tpp-eu]"
    ],
    [
@@ -1882,8 +1907,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Saudi Arabia",
-    "SAMA circular reportedly requires a quantum risk assessment, an inventory and migration plans; not yet verified on SAMA's rulebook [^sa-pqcom]. NCA standards include a post-quantum appendix [^sa-nca-ncs]",
-    "Reported: inventory by 31 Dec 2026; risk assessment by end Q1 2027 (unverified) [^sa-pqcom]"
+    "[[nca-sa|National Cybersecurity Authority]] standard NCS-2:2026, 13 Dec 2026: national entities' encryption must be quantum-safe and hybrid; P-256 and Curve25519 no longer accepted; RSA at least 3,072 bits [^sa-ncs2]. SAMA, the central bank, reportedly requires a quantum risk assessment, an inventory and migration plans; not yet verified on SAMA's rulebook [^sa-pqcom]",
+    "NCS-2:2026 gives no deadline [^sa-ncs2]. Reported: inventory by 31 Dec 2026; risk assessment by end Q1 2027 (unverified) [^sa-pqcom]"
    ],
    [
     "Israel",
@@ -1958,6 +1983,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "text": "Fiserv's promised details on partners and timing for its post-quantum service, and whether other core banking and payment suppliers publish dated plans [^fiserv-pqc]."
   },
   {
+   "date": "20 Jan 2027",
+   "text": "US drafting team due to report on the overdue encryption rule for government contractors (FAR Case 2027-002) [^sitg-far]; then when the proposal is published, and who counts as a \"covered contractor\" [^wiley-eo]."
+  },
+  {
    "date": "Late Jan 2027",
    "text": "Microsoft's promised detailed post-quantum plan and roadmap: which products count as critical, and the dates for each [^ms-accel]."
   },
@@ -1972,11 +2001,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Dec 2026 – Jan 2027",
    "text": "Hong Kong: reported first meeting of the HKMA's Quantum Finance Expert Group, and any transition plans or dates it proposes [^unwire-hkma] [^panews-qfeg]."
-  },
-  {
-   "date": "Open",
-   "open": true,
-   "text": "Publication of the overdue US proposed rule on encryption for government contractors, due by 19 December, and who counts as a \"covered contractor\" [^fortune-far] [^wiley-eo]."
   },
   {
    "date": "Open",
@@ -2228,6 +2252,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "Open",
    "open": true,
    "text": "When Spain's and Portugal's central banks start the next phase of their joint programme, assessing shared dependencies and readiness; no date given [^bde-qready]."
+  },
+  {
+   "date": "Open",
+   "open": true,
+   "text": "Saudi Arabia: whether the authority sets dates for its new standard, confirms which hybrid settings qualify, and says how it applies to banks [^sa-ncs2] [^sa-ncs2-tls]."
   }
  ],
  "groups": [
@@ -2442,7 +2471,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The most common elliptic-curve lock on the web, and the main suspect after December's warnings.",
    "plain": "P-256 is a specific elliptic curve standardised by NIST. Many certificate issuers sign certificates with P-256 keys.\n\nGoogle will make Chrome stop trusting certificate issuers that use P-256 keys from 15 March 2027 [^google-chrome]. Microsoft Edge and Mozilla's Firefox follow on the same date [^mozilla-p256], and Windows drops P-256 root certificates on 23 February 2027 [^ctlogs]. Apple reportedly blocks P-256 issuers on its devices from 15 March 2027 and bars new website certificates from them from 15 January [^pbx-apple]; Android will follow a similar timeline [^google-android-pqc]. Google has not said this is linked to the AI discovery [^bleeping].",
    "bank": "Every public domain, login page and subdomain must be checked, including ones a CDN or hosting provider manages. Unfixed sites get a full-page browser warning.",
-   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag]. On 10 December about 3.57 million certificates from Chrome-trusted P-256 issuers were still valid past 15 March 2027, 98.5% of them issued by Amazon Trust Services [^ctlogs].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].\n\nGoogle Trust Services, Google's own certificate issuer, is moving away from P-256 issuing certificates towards P-384 and RSA [^google-android-pqc].\n\nMozilla has asked issuers to tell customers that P-256 \"is insecure\" and to guide them to P-384 or RSA-3072 [^mozilla-p256]. It has not said which weakness, if any, prompted this wording.\n\nFrom 15 December 2026, new 90-day certificates outlast the 15 March 2027 cut-off, so issuers were urged to stop using P-256 chains before then [^hurst-ca].\n\nOn 18 December 2026 Germany's BSI advised replacing 256-bit curves with at least 384-bit ones, as a precaution, where a post-quantum move must wait [^bsi-384]. France's ANSSI gave similar advice [^anssi-384].\n\nIndia's licensed digital-signature issuers may no longer issue certificates with P-256 keys from 1 January 2027 [^pq-cca] [^newstoday-cca].",
+   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag]. On 10 December about 3.57 million certificates from Chrome-trusted P-256 issuers were still valid past 15 March 2027, 98.5% of them issued by Amazon Trust Services [^ctlogs].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].\n\nGoogle Trust Services, Google's own certificate issuer, is moving away from P-256 issuing certificates towards P-384 and RSA [^google-android-pqc].\n\nMozilla has asked issuers to tell customers that P-256 \"is insecure\" and to guide them to P-384 or RSA-3072 [^mozilla-p256]. It has not said which weakness, if any, prompted this wording.\n\nFrom 15 December 2026, new 90-day certificates outlast the 15 March 2027 cut-off, so issuers were urged to stop using P-256 chains before then [^hurst-ca].\n\nOn 18 December 2026 Germany's BSI advised replacing 256-bit curves with at least 384-bit ones, as a precaution, where a post-quantum move must wait [^bsi-384]. France's ANSSI gave similar advice [^anssi-384].\n\nIndia's licensed digital-signature issuers may no longer issue certificates with P-256 keys from 1 January 2027 [^pq-cca] [^newstoday-cca].\n\nSaudi Arabia's December 2026 national standard no longer accepts P-256 [^sa-ncs2].",
    "related": [
     "certificates",
     "ecc",
@@ -2634,7 +2663,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "AI systems finding new flaws in encryption maths: the accelerant of 2026.",
    "plain": "In July 2026 an Anthropic model broke a test version of HAWK, a candidate signature scheme, and sped up an attack on a weakened AES [^thn-confirm]. In December the US government said AI labs had disclosed discoveries affecting cryptography in use [^konfirmity]; OpenAI and Anthropic then confirmed they each found weaknesses while testing unreleased models [^thn-confirm].\n\nThe labs say the weaknesses \"have always existed\" in the maths; they are withholding methods and adding safeguards so their models cannot help build attacks [^thn-confirm].",
    "bank": "The threat may arrive without a quantum computer, and attackers will use AI too. Expect further findings; this is why timelines are compressing.",
-   "deep": "Officially unknown: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 1 December she was \"very concerned\" about cryptography weaknesses [^reuters-pra]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 9 December the paper reported that Anthropic researchers estimated an attack would cost hundreds of millions to billions of dollars on ordinary computers, putting it within reach of nation-states [^ct-ecc-cost] [^cb-ecc-cost]; one summary adds they said China was likely close to similar findings, which is unverified [^aiweekly-china]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety]. The same day Anthropic barred use of Claude to develop new or improved methods to break widely used cryptography, for all customers [^claude-crypto-policy]. On 7 December Chinese AI firm MiniMax said it was restricting its M4 model's advanced cryptanalysis to qualified researchers and delaying its open release [^lds-minimax]; the schemes it broke were candidates and academic designs, not deployed standards [^minimax-blog]. On 11 December cryptography researchers (42 at launch, more than 200 by 13 December and more than 280 by 14 December, according to reports [^sulat-letter] [^tnw-letter]), including Martin Hellman, Bruce Schneier and Dan Boneh, asked Anthropic and OpenAI to give defenders controlled access to state-of-the-art models under narrow safeguards [^crypto-letter].\n\nOn 13 December Anthropic's chief executive, Dario Amodei, told CBS that AI models had found that today's codes \"were never as secure as we thought they were\" [^cbs-amodei]. He dated Anthropic's discoveries to \"roughly September\", earlier than the October date in press reports [^clash-amodei] [^sbs-ecc]. He predicted Chinese models would reach the same point 6 to 12 months later [^clash-amodei]. He did not name a method or curve [^biggo-amodei].\n\nOn 16 December a Tsinghua University researcher published a largely AI-generated paper claiming a faster theoretical attack on elliptic curves [^zhang-ecdlp]. It is unreviewed, and outside experts say it is far from practical [^theblock-zhang] [^ct-zhang]. Bitcoin developer Matt Corallo saw no link to the AI labs' undisclosed findings [^theblock-zhang].\n\nThe same day an Ethereum Foundation researcher said colleagues had found a \"much more devastating\" attack on elliptic curves [^theblock-drake]. It is unpublished and unverified, and any link to the AI labs' findings is unknown [^btccom-drake].",
+   "deep": "Officially unknown: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 1 December she was \"very concerned\" about cryptography weaknesses [^reuters-pra]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 9 December the paper reported that Anthropic researchers estimated an attack would cost hundreds of millions to billions of dollars on ordinary computers, putting it within reach of nation-states [^ct-ecc-cost] [^cb-ecc-cost]; one summary adds they said China was likely close to similar findings, which is unverified [^aiweekly-china]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety]. The same day Anthropic barred use of Claude to develop new or improved methods to break widely used cryptography, for all customers [^claude-crypto-policy]. OpenAI adopted a similar ban on 17 December [^openai-usage]. On 7 December Chinese AI firm MiniMax said it was restricting its M4 model's advanced cryptanalysis to qualified researchers and delaying its open release [^lds-minimax]; the schemes it broke were candidates and academic designs, not deployed standards [^minimax-blog]. On 11 December cryptography researchers (42 at launch, more than 200 by 13 December and more than 280 by 14 December, according to reports [^sulat-letter] [^tnw-letter]), including Martin Hellman, Bruce Schneier and Dan Boneh, asked Anthropic and OpenAI to give defenders controlled access to state-of-the-art models under narrow safeguards [^crypto-letter].\n\nOn 13 December Anthropic's chief executive, Dario Amodei, told CBS that AI models had found that today's codes \"were never as secure as we thought they were\" [^cbs-amodei]. He dated Anthropic's discoveries to \"roughly September\", earlier than the October date in press reports [^clash-amodei] [^sbs-ecc]. He predicted Chinese models would reach the same point 6 to 12 months later [^clash-amodei]. He did not name a method or curve [^biggo-amodei].\n\nOn 16 December a Tsinghua University researcher published a largely AI-generated paper claiming a faster theoretical attack on elliptic curves [^zhang-ecdlp]. It is unreviewed, and outside experts say it is far from practical [^theblock-zhang] [^ct-zhang]. Bitcoin developer Matt Corallo saw no link to the AI labs' undisclosed findings [^theblock-zhang].\n\nThe same day an Ethereum Foundation researcher said colleagues had found a \"much more devastating\" attack on elliptic curves [^theblock-drake]. It is unpublished and unverified, and any link to the AI labs' findings is unknown [^btccom-drake].",
    "related": [
     "cirg",
     "lattices",
@@ -3069,7 +3098,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The most widely used elliptic-curve method for agreeing a session key on the web. Fast and safe today, not quantum-safe.",
    "plain": "X25519 is how most browsers and servers agree a fresh secret key at the start of a secure connection. It is the classical half of today's leading [[hybrid|hybrid]] scheme, X25519MLKEM768, which pairs it with [[ml-kem|ML-KEM]].",
    "bank": "Seeing X25519 alone in network scans means traffic is exposed to harvest now, decrypt later. Seeing X25519MLKEM768 means the connection already has post-quantum protection.",
-   "deep": "Its sister signature scheme is Ed25519. Both sit outside the NSA's preferred P-384 and P-521 curves, so they appear on its December inventory list of methods to track [^cyble].",
+   "deep": "Its sister signature scheme is Ed25519. Both sit outside the NSA's preferred P-384 and P-521 curves, so they appear on its December inventory list of methods to track [^cyble].\n\nSaudi Arabia's December 2026 standard removed Curve25519 from its accepted curves [^sa-ncs2]. One vendor reads this as ruling out X25519MLKEM768 there [^sa-ncs2-tls].",
    "related": [
     "ecc",
     "hybrid",
@@ -3087,7 +3116,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "Larger NIST elliptic curves. The NSA's preferred classical curves, but still not quantum-safe.",
    "plain": "Bigger cousins of [[p-256|P-256]]. They give more security margin against ordinary attacks, so the NSA prefers them for classical use during the transition.",
    "bank": "Moving from P-256 to P-384 can be a sensible interim step for long-lived certificates, but it does not remove the quantum risk. The end state is ML-KEM and ML-DSA.",
-   "deep": "The NSA's December advisory asks organisations to inventory elliptic curves other than P-384 or P-521 [^cyble].\n\nGermany's BSI and France's ANSSI now recommend at least 384-bit curves as a stopgap [^bsi-384] [^anssi-384]. The BSI warns that 384-bit curves could also fall below its safety target if new research is confirmed and improved [^bsi-384].\n\nNew theoretical work in December 2026 suggests larger curves may add less safety than assumed, if the maths holds [^ct-zhang]. The authors of one paper still place the break-even point far above P-521 [^bochum-ecdl]. Use these curves as an interim step only.",
+   "deep": "The NSA's December advisory asks organisations to inventory elliptic curves other than P-384 or P-521 [^cyble].\n\nGermany's BSI and France's ANSSI now recommend at least 384-bit curves as a stopgap [^bsi-384] [^anssi-384]. The BSI warns that 384-bit curves could also fall below its safety target if new research is confirmed and improved [^bsi-384].\n\nNew theoretical work in December 2026 suggests larger curves may add less safety than assumed, if the maths holds [^ct-zhang]. The authors of one paper still place the break-even point far above P-521 [^bochum-ecdl]. Use these curves as an interim step only.\n\nSaudi Arabia's December 2026 standard makes P-384 the smallest NIST curve it accepts [^sa-ncs2].",
    "related": [
     "p-256",
     "ecc",
@@ -3538,7 +3567,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The euro area's central bank, which also directly supervises the largest eurozone banks.",
    "plain": "The ECB sets interest rates for the euro and, through its banking supervision arm, directly oversees the largest banks in the euro area. In December 2026 it began assessing how prepared those banks are for AI and quantum threats to encryption [^reuters-ecb-elderson].",
    "bank": "A bank supervised by the ECB should expect questions on its [[pqc|post-quantum]] plan, its cryptographic [[inventory|inventory]] and its suppliers. The ECB says it will publish sector-wide observations in early 2027 [^reuters-ecb-elderson].",
-   "deep": "In July 2026 the ECB asked the chief executives of major banks for cyber security action plans, which it is now analysing [^reuters-ecb-elderson]. On 9 December 2026 its supervisory vice-chair, Frank Elderson, said banks cannot take a \"wait-and-see\" approach, and that the ECB has \"started interacting with banks\" on their preparedness [^reuters-ecb-elderson]. It plans a second industry workshop early in 2027 and sector-wide observations in the first quarter of 2027 [^reuters-ecb-elderson]. The same day, ECB President Christine Lagarde said the ECB's own encryption must be \"as threat-proof as possible\", and that key vendors and supervised banks should also be ready [^ip-lagarde]. Earlier press reports said the ECB was preparing a letter to the largest eurozone banks urging faster encryption upgrades [^pymnts]. On 11 December 2026 Executive Board member Piero Cipollone said AI suggests cracking encryption \"can become a recurring event\", and that the [[digital-euro|digital euro]] would be quantum-safe from the start and may be built to change algorithms easily [^reuters-ecb-cipollone].\n\nOn 21 December 2026 the ECB published an interview with Supervisory Board member Anneli Tuominen. She said banks must act on post-quantum encryption \"as quickly as possible\", and cited the European Commission's recommended dates of 2030 and 2035 [^ecb-tuominen]. She said reported cyber incidents had doubled in a year, from 45 to 90 [^ecb-tuominen].",
+   "deep": "In July 2026 the ECB asked the chief executives of major banks for cyber security action plans, which it is now analysing [^reuters-ecb-elderson]. On 9 December 2026 its supervisory vice-chair, Frank Elderson, said banks cannot take a \"wait-and-see\" approach, and that the ECB has \"started interacting with banks\" on their preparedness [^reuters-ecb-elderson]. It plans a second industry workshop early in 2027 and sector-wide observations in the first quarter of 2027 [^reuters-ecb-elderson]. The same day, ECB President Christine Lagarde said the ECB's own encryption must be \"as threat-proof as possible\", and that key vendors and supervised banks should also be ready [^ip-lagarde]. Earlier press reports said the ECB was preparing a letter to the largest eurozone banks urging faster encryption upgrades [^pymnts]. On 11 December 2026 Executive Board member Piero Cipollone said AI suggests cracking encryption \"can become a recurring event\", and that the [[digital-euro|digital euro]] would be quantum-safe from the start and may be built to change algorithms easily [^reuters-ecb-cipollone].\n\nOn 17 December 2026 Lagarde said the ECB's own post-quantum work, planned for 2030, is being brought forward. She gave no new date [^ecb-dec-qa].\n\nOn 21 December 2026 the ECB published an interview with Supervisory Board member Anneli Tuominen. She said banks must act on post-quantum encryption \"as quickly as possible\", and cited the European Commission's recommended dates of 2030 and 2035 [^ecb-tuominen]. She said reported cyber incidents had doubled in a year, from 45 to 90 [^ecb-tuominen].",
    "related": [
     "eba",
     "bafin",
@@ -3879,7 +3908,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The June 2026 US order that sets post-quantum deadlines for federal agencies and starts a rule for their suppliers.",
    "plain": "The order requires US federal agencies to move key exchange by the end of 2030 and signatures by the end of 2031 [^konfirmity]. It also told the council that writes federal buying rules to propose requirements for \"covered contractors\" within 180 days [^wiley-eo].",
    "bank": "The order does not bind private banks [^csis]. A bank that supplies services to the US government could still be affected by the contractor rule, depending on how it is defined.",
-   "deep": "The proposed rule is due by 19 December 2026, Fortune reports [^fortune-far]. Covered contractors would have to meet NIST's standards by 31 December 2030 [^wiley-eo] [^fortune-far]. The order does not define \"covered contractors\" [^wiley-eo]. A July 2024 government estimate put the cost of moving priority federal systems at $7.1 billion from 2025 to 2035, excluding national security systems [^fortune-far].",
+   "deep": "The proposed rule was due by 19 December 2026 [^fortune-far]. None had been published by 20 December. It is now FAR Case 2027-002, and a drafting team must report by 20 January 2027 [^sitg-far]. Covered contractors would have to meet NIST's standards by 31 December 2030 [^wiley-eo] [^fortune-far]. The order does not define \"covered contractors\" [^wiley-eo]. A July 2024 government estimate put the cost of moving priority federal systems at $7.1 billion from 2025 to 2035, excluding national security systems [^fortune-far].",
    "related": [
     "nist",
     "pqc",
@@ -4314,9 +4343,100 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "NSM"
    ]
+  },
+  "nca-sa": {
+   "group": "events",
+   "title": "NCA (Saudi Arabia) and NCS-2:2026",
+   "short": "Saudi Arabia's cyber security authority, and its new national encryption standard.",
+   "plain": "The National Cybersecurity Authority sets cyber security rules in Saudi Arabia. Its National Cryptographic Standards say which encryption methods national entities may use. The 2026 version, NCS-2:2026, says all cryptographic systems must be quantum-safe [^sa-ncs2].",
+   "bank": "The standard covers \"national entities\" and does not name banks [^sa-ncs2]. A bank active in the country should ask whether it, or its public-sector clients, must follow it.",
+   "deep": "Each entity chooses one of two strength levels, MODERATE or ADVANCED [^sa-ncs2]. For agreeing keys, MODERATE accepts [[ml-kem|ML-KEM-768]] and ADVANCED needs ML-KEM-1024. For signatures the choices are [[ml-dsa|ML-DSA-65]] and ML-DSA-87 [^sa-ncs2].\n\nPost-quantum methods must be combined with an approved older method in a [[hybrid|hybrid]] scheme [^sa-ncs2]. [[p-256|P-256]] and Curve25519 were deleted from the accepted curves; [[p-384|P-384]] is the starting point [^sa-ncs2]. RSA is accepted only at MODERATE, with at least 3,072 bits [^sa-ncs2].\n\nThe standard does not list web connection settings by name. One vendor reads it as ruling out the common X25519MLKEM768 pairing and allowing SecP384r1MLKEM1024 at ADVANCED [^sa-ncs2-tls]. That is an interpretation, not an official ruling. No transition period is given [^sa-ncs2].",
+   "related": [
+    "hybrid",
+    "x25519",
+    "p-384",
+    "ml-kem"
+   ],
+   "aliases": [
+    "NCS-2:2026",
+    "National Cybersecurity Authority",
+    "SecP384r1MLKEM1024"
+   ]
+  },
+  "fs-isac": {
+   "group": "events",
+   "title": "FS-ISAC",
+   "short": "The finance industry's own body for sharing cyber threat information.",
+   "plain": "FS-ISAC is a member organisation through which financial firms share warnings and good practice on cyber threats. It has a working group on the [[pqc|post-quantum]] move and publishes papers on it [^fsisac-cards].",
+   "bank": "Its guidance is not a rule. Supervisors and auditors may still use it as a yardstick, so it is a sensible check on your supplier programme.",
+   "deep": "A sector risk advisory dated 18 December 2026 asks firms to confirm that critical suppliers can meet their migration milestones. Where suppliers cannot commit credibly, it says to assess alternatives or safeguards [^sitg-weekly]. We read a consultancy's summary, not the advisory itself.\n\nEarlier FS-ISAC papers cover the migration timeline, [[crypto-agility|crypto-agility]] and payment cards [^fsisac-cards].",
+   "related": [
+    "crypto-agility",
+    "inventory",
+    "emv"
+   ],
+   "aliases": [
+    "FS-ISAC"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "sa-ncs2",
+   "pub": "National Cybersecurity Authority, Saudi Arabia",
+   "title": "National Cryptographic Standards (NCS-2:2026)",
+   "date": "13 Dec 2026",
+   "url": "https://cdn.nca.gov.sa/api/public/cms/files/a97b87a7-6e9b-420b-b353-a2da2c0dedd0_NCS-2-en_13-12-2026-.pdf",
+   "tag": "Primary"
+  },
+  {
+   "id": "sa-ncs2-tls",
+   "pub": "DEV Community (vendor author)",
+   "title": "Your default TLS setting may not pass Saudi Arabia's new crypto rules",
+   "date": "15 Dec 2026",
+   "url": "https://dev.to/dr_delta234/your-default-tls-setting-may-not-pass-saudi-arabias-new-crypto-rules-1enc",
+   "tag": "Secondary"
+  },
+  {
+   "id": "ecb-dec-qa",
+   "pub": "European Central Bank",
+   "title": "Monetary policy statement, with questions and answers",
+   "date": "17 Dec 2026",
+   "url": "https://www.ecb.europa.eu/press/press_conference/monetary-policy-statement/2026/html/ecb.is261217~6ec8abb070.en.html",
+   "tag": "Primary"
+  },
+  {
+   "id": "openai-usage",
+   "pub": "OpenAI",
+   "title": "Usage policies",
+   "date": "17 Dec 2026",
+   "url": "https://openai.com/policies/usage-policies/",
+   "tag": "Primary"
+  },
+  {
+   "id": "sitg-far",
+   "pub": "SITG Consulting",
+   "title": "Executive Order 14412: Buyers Move First",
+   "date": "20 Dec 2026",
+   "url": "https://www.sitg-consulting.com/post/executive-order-14412-day-180-suppliers",
+   "tag": "Secondary"
+  },
+  {
+   "id": "sitg-weekly",
+   "pub": "SITG Consulting",
+   "title": "Quantum weekly: 14–20 December 2026",
+   "date": "20 Dec 2026",
+   "url": "https://www.sitg-consulting.com/post/quantum-weekly-the-global-signals-that-actually-mattered-14-20-december-2026",
+   "tag": "Secondary"
+  },
+  {
+   "id": "cnn-race",
+   "pub": "CNN (via Yahoo Finance)",
+   "title": "Banks 'race against time' to keep your money safe from AI-powered cyberattacks",
+   "date": "21 Dec 2026",
+   "url": "https://finance.yahoo.com/technology/ai/articles/banks-race-against-time-keep-090021247.html",
+   "tag": "Secondary"
+  },
   {
    "id": "nttdata-pqc",
    "pub": "NTT DATA",
@@ -7767,7 +7887,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Set audit tests for inventory completeness and vendor roadmaps.",
      "Add India's short dates to your deadline map: 1 January 2027 for signature certificates and 15 January 2027 for Aadhaar links [^newstoday-cca] [^uidai-c12].",
      "If you operate in the EU, test your plan against the roadmap dates of 2026, 2030 and 2035 becoming binding, or moving earlier [^tpp-eu] [^eh-qa].",
-     "Use the Danish supervisor's survey findings as a quick self-test: board attention, ranked systems, a dated plan and supplier clauses [^dfsa-report]."
+     "Use the Danish supervisor's survey findings as a quick self-test: board attention, ranked systems, a dated plan and supplier clauses [^dfsa-report].",
+     "If you operate in Saudi Arabia, ask whether the new national encryption standard applies to you, and record the gaps against it [^sa-ncs2]."
     ],
     "links": [
      [
@@ -7853,6 +7974,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://cdn.finanstilsynet.dk/finanstilsynet/Media/639330294904758162/er-finanssektoren-kvanteklar-endelig-rapport.pdf",
       "Official",
       "Survey of 21 firms, with the gaps found and what the supervisor recommends."
+     ],
+     [
+      "Saudi Arabia: National Cryptographic Standards NCS-2:2026",
+      "https://cdn.nca.gov.sa/api/public/cms/files/a97b87a7-6e9b-420b-b353-a2da2c0dedd0_NCS-2-en_13-12-2026-.pdf",
+      "Official",
+      "Approved algorithms, key sizes and curves, with quantum-safe requirements."
      ]
     ]
    },
@@ -7945,7 +8072,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Use [[hybrid|hybrid]] modes during transition; check where full [[cnsa2|CNSA 2.0]] is required.",
      "Design for [[crypto-agility|crypto-agility]]: central crypto services, policy-driven choices.",
      "Watch the [[cirg|CIRG]] and NIST for changes after the December findings.",
-     "Where post-quantum encryption must wait, set 384-bit curves (or RSA-3072) as the interim minimum, as the BSI and ANSSI advise. Give each use an end date, with ML-KEM and ML-DSA as the destination [^bsi-384] [^anssi-384]."
+     "Where post-quantum encryption must wait, set 384-bit curves (or RSA-3072) as the interim minimum, as the BSI and ANSSI advise. Give each use an end date, with ML-KEM and ML-DSA as the destination [^bsi-384] [^anssi-384].",
+     "Do not hard-code one hybrid pairing. Saudi Arabia's new standard no longer accepts Curve25519, which today's most common pairing uses; keep a P-384 option ready [^sa-ncs2] [^sa-ncs2-tls]."
     ],
     "links": [
      [
@@ -8156,12 +8284,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Write migration commitments into contracts with critical suppliers; BaFin expects this by end-2028 [^bafin-am].",
      "Prioritise suppliers that hold long-lived data or sign software.",
      "Track answers in the inventory so gaps are visible.",
-     "If the bank supplies the US government, check whether the proposed contractor rule, due by 19 December, could cover it [^fortune-far].",
+     "If the bank supplies the US government, check whether the planned contractor rule could cover it. The proposal is overdue; a drafting team reports by 20 January 2027 [^sitg-far].",
      "Order replacement routers, firewalls and VPN gateways early: one research firm expects a wave of replacement, and prices are already rising [^sdx-trendforce].",
      "Do not assume contracts already cover this. Only one of 21 Danish financial firms had required quantum-safe encryption from suppliers [^dfsa-report].",
      "Keep one accurate list of technology suppliers, with the date each expects post-quantum support. The UK's NCSC names this as a step to take now, and plans advice on supplier questions early in 2027 [^ncsc-support].",
      "Point smaller suppliers without a plan to a free starting kit: the HKMA says its toolkit will be openly licensed for service providers and other industries [^tokenpost-qfeg].",
-     "Rank suppliers by the critical services they support. Around 40% of the operational incidents banks report to the ECB trace back to outside suppliers [^ecb-tuominen]."
+     "Rank suppliers by the critical services they support. Around 40% of the operational incidents banks report to the ECB trace back to outside suppliers [^ecb-tuominen].",
+     "Set your own migration dates first, then ask each critical supplier to confirm it can meet them. If it cannot commit credibly, assess other products, providers or safeguards; FS-ISAC, the sector's threat-sharing body, now advises this [^sitg-weekly]."
     ],
     "links": [
      [
@@ -8758,19 +8887,27 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-21T09:45:26Z",
+   "from": "2026-12-21T13:37:15Z",
    "items": [
     {
      "tag": "Official",
-     "text": "A senior [[ecb|European Central Bank]] supervisor, Anneli Tuominen, says banks must act on [[pqc|post-quantum encryption]] \"as quickly as possible\" [^ecb-tuominen]. She cited the European Commission's recommended dates: 2030 at the latest for critical services, and 2035 for lower-risk ones [^ecb-tuominen]."
+     "text": "[[nca-sa|Saudi Arabia]]'s cyber security authority has published a new encryption standard for \"national entities\". It says all cryptographic systems \"must be quantum-safe\" [^sa-ncs2]. It is dated 13 December and gives no deadline."
     },
     {
      "tag": "Official",
-     "text": "Cyber incidents reported to the ECB by banks doubled in 2026, from 45 to 90 [^ecb-tuominen]. Banks' plans for major AI-related attacks are still mixed, with larger banks generally further along [^ecb-tuominen]."
+     "text": "The Saudi standard also drops two of the most common [[ecc|elliptic curves]], [[p-256|P-256]] and Curve25519 [^sa-ncs2]. One vendor's reading is that the usual web setting for [[hybrid|hybrid]] protection would not qualify [^sa-ncs2-tls]."
+    },
+    {
+     "tag": "Reported",
+     "text": "The US missed its 19 December date to propose encryption rules for government contractors. A drafting team must now report by 20 January 2027 [^sitg-far]."
+    },
+    {
+     "tag": "Reported",
+     "text": "FS-ISAC, the finance industry's threat-sharing body, issued an advisory on 18 December. It asks firms to confirm that critical suppliers can meet their migration dates, and to assess alternatives if not [^sitg-weekly]."
     },
     {
      "tag": "Official",
-     "text": "Around 40% of all operational incidents banks report to the ECB trace back to outside suppliers [^ecb-tuominen]. Customers should expect more short outages while banks test and install security updates [^ecb-tuominen] [^dpa-tuominen]."
+     "text": "ECB President Christine Lagarde said on 17 December that the ECB's own post-quantum work, planned for 2030, is being brought forward. She gave no new date [^ecb-dec-qa]."
     }
    ]
   },
@@ -8780,6 +8917,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "21 Dec",
      "tag": "Official",
      "text": "A senior [[ecb|European Central Bank]] supervisor, Anneli Tuominen, says banks must act on [[pqc|post-quantum encryption]] \"as quickly as possible\" [^ecb-tuominen]. She cited the European Commission's recommended dates: 2030 at the latest for critical services, and 2035 for lower-risk ones [^ecb-tuominen]."
+    },
+    {
+     "when": "21 Dec, 09:00 UTC",
+     "tag": "Reported",
+     "text": "CNN reports that large US banks are auditing suppliers' encryption, and that an unnamed bank executive said they will leave suppliers that fall short. Another executive said \"the digital locks are still working\" [^cnn-race]."
     },
     {
      "when": "21 Dec",
@@ -8800,18 +8942,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "21 Dec",
      "tag": "Unverified",
      "text": "The HKMA has reportedly told all banks to recheck their cyber security at once, after recent attacks and data leaks. The report cites unnamed sources, and the HKMA has not confirmed the order [^unwire-hkma]."
-    },
-    {
-     "when": "20 Dec, 21:00 UTC",
-     "tag": "Reported",
-     "text": "A Korean newspaper highlighted that South Korea's five largest banks still run online banking on [[tls|TLS 1.2]], an older connection standard that cannot carry the new hybrid protection [^sedaily-top100]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-21T13:37:15Z",
-   "update": 63,
-   "v": "63-1337",
+   "recorded": "2026-12-21T19:50:51Z",
+   "update": 64,
+   "v": "64-1950",
    "voices": [
     "emma",
     "boss"
