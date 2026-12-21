@@ -479,15 +479,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-21T07:45:18Z",
-  "lastMaterial": "2026-12-21T07:45:18Z",
-  "update": 61,
+  "updated": "2026-12-21T09:45:26Z",
+  "lastMaterial": "2026-12-21T09:45:26Z",
+  "update": 62,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-21",
+   "title": "BSI and ANSSI advise replacing 256-bit elliptic curves with 384-bit ones",
+   "body": "New event card on the German and French agencies' interim advice (18 Dec), missed by earlier runs. Correction: the architecture step that said not to change key sizes is replaced. Microsoft's end-2027 target now cited to its own announcement, not press reports. Norway and Ireland roadmaps added to rules. NTT DATA template added. New explainer: BSI and ANSSI. Eight new sources."
+  },
   {
    "date": "2026-12-21",
    "title": "Hong Kong sets up a quantum finance expert group; South Korea calls a sector meeting",
@@ -829,7 +834,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography, and that an attack would cost hundreds of millions to billions of dollars: nation-state territory, not everyday criminals [^theblock-ecc] [^ct-ecc-cost]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are starting to restrict code-breaking uses of their models [^claude-crypto-policy]. Separately, a new AI-written public paper claims a shortcut against elliptic curves in theory; experts say it is far from practical [^theblock-zhang] [^ct-zhang]. An Ethereum Foundation researcher says a stronger attack has been found, but it is unpublished and unverified [^theblock-drake]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -1139,10 +1144,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
        ],
        [
         "18 Dec 2026",
-        "Microsoft reportedly brings its target for critical products and services forward to the end of 2027; a roadmap is due in late January [^cyberscoop-ms]."
+        "Microsoft brings its target for critical products and services forward to the end of 2027; a roadmap is due in late January [^ms-accel]."
        ]
       ],
-      "text": "Microsoft now reportedly aims to move its critical products and services to post-quantum encryption by the end of 2027 [^cyberscoop-ms]. In June 2026 it had set 2029 [^ms-2029], and its earlier roadmap aimed to complete by 2033 [^ms-2025]. For a bank running Microsoft software, these dates set the pace for much of the estate. Microsoft is named here as an example, not an endorsement.",
+      "text": "Microsoft now aims to move its critical products and services to hybrid post-quantum protection by the end of 2027 [^ms-accel]. In June 2026 it had set 2029 [^ms-2029], and its earlier roadmap aimed to complete by 2033 [^ms-2025]. For a bank running Microsoft software, these dates set the pace for much of the estate. Microsoft is named here as an example, not an endorsement.",
       "related": [
        "pqc",
        "crypto-agility",
@@ -1177,6 +1182,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "events": [
   {
+   "date": "18 Dec 2026",
+   "cls": "high",
+   "label": "Confirmed",
+   "topic": "Official advice",
+   "title": "Germany's and France's cyber agencies say: replace 256-bit elliptic curves with larger ones while you migrate",
+   "text": "Many of today's digital locks use [[ecc|elliptic curves]], a type of maths. The number of bits is roughly the size of the lock. The most common size is 256 bits, as in [[p-256|P-256]].\n\n**Germany.** The [[bsi|BSI]], the national cyber security agency, updated its advice on 18 December [^bsi-384]. Where a post-quantum move cannot happen soon, it says to replace 256-bit curves with at least 384-bit ones promptly, highest risk first [^bsi-384].\n\n**France.** [[bsi|ANSSI]], its French counterpart, published similar advice the same day [^anssi-384]. It recommends at least 384 bits for elliptic curves and at least 3,072 bits for [[rsa|RSA]] [^anssi-384]. It says to plan changes to [[certificates|certificate]] issuers now, because they take a long time [^anssi-384].\n\n**Why now.** The BSI says AI-assisted research could shorten the life of today's encryption [^bsi-384]. It sees no acute threat. The research is not yet scientifically validated, and the attacks are probably not practical even for very well-resourced attackers [^bsi-384].\n\n**A stopgap only.** If the results are confirmed and improved, even 384-bit curves could fall below the BSI's own safety target [^bsi-384]. Both agencies want a faster move to [[pqc|post-quantum encryption]] [^bsi-384] [^anssi-384]. ANSSI wants [[hybrid|hybrid key exchange]] adopted as soon as possible [^anssi-384]. Neither notice sets a deadline.",
+   "so": "**So what:** this is a practical interim step for systems that must wait. Use 384-bit curves or RSA-3072 for new and renewed certificates, starting with internet-facing and long-lived systems. Do not let it delay the post-quantum programme."
+  },
+  {
    "date": "21 Dec 2026",
    "cls": "med",
    "label": "Confirmed",
@@ -1206,11 +1220,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "18 Dec 2026",
    "cls": "high",
-   "label": "Reported",
+   "label": "Confirmed",
    "topic": "Suppliers",
    "title": "Microsoft brings its post-quantum deadline forward two years, to the end of 2027",
-   "text": "Microsoft says it will move its critical products and services to [[pqc|post-quantum encryption]] by the end of 2027, according to two news reports [^cyberscoop-ms] [^cb-ms-2027]. In June it had set 2029 as the goal [^ms-2029].\n\n**Why.** Mark Russinovich, the chief technology officer of Microsoft's Azure cloud, linked the change to \"an AI-accelerated threat landscape\" [^cyberscoop-ms]. This follows the AI labs' finding that AI can discover new attacks on today's encryption maths [^cyberscoop-ms].\n\n**How.** Microsoft says it will use [[hybrid|hybrid]] protection, running today's and the new methods together during the move [^cyberscoop-ms]. It has joined the [[pqca|Post-Quantum Cryptography Alliance]], a Linux Foundation group working on ways to change encryption by settings rather than code rewrites [^cyberscoop-ms] [^lf-pqca].\n\n**What is not yet known.** Microsoft has not said which products count as critical. It says it will publish its plan and roadmap in late January [^cyberscoop-ms]. This page has not yet retrieved Microsoft's own announcement, so details rest on press reports.",
-   "so": "**So what:** much of a bank's estate runs on Microsoft software, so this date sets the pace for many internal systems. Ask which of your Microsoft products are in scope, and plan testing and upgrades for 2027."
+   "text": "Microsoft says it will move its critical products and services to [[hybrid|hybrid]] protection by the end of 2027 [^ms-accel]. Hybrid means running today's and the [[pqc|post-quantum]] methods together. In June it had set 2029 as the goal [^ms-accel] [^ms-2029].\n\n**Why.** Mark Russinovich, the chief technology officer of Microsoft's Azure cloud, linked the change to \"an AI-accelerated threat landscape\" [^cyberscoop-ms].\n\n**What works today.** Windows 11 version 24H2 and later, and Windows Server 2025, already support [[ml-kem|ML-KEM]] and [[ml-dsa|ML-DSA]] [^ms-windows-pq]. Microsoft suggests starting with [[tls|TLS 1.3]] and hybrid key exchange, and testing compatibility before going wider [^ms-windows-pq].\n\n**What it asks customers to do.** Update old systems, keep a live [[inventory|inventory]] of encryption, and isolate systems that cannot be upgraded in time [^ms-accel]. It has also joined the [[pqca|Post-Quantum Cryptography Alliance]] to help make encryption changeable by settings, not code rewrites [^ms-accel].\n\n**What is not yet known.** Microsoft has not listed which products count as critical. An update to its plan is due in late January [^ms-accel].",
+   "so": "**So what:** much of a bank's estate runs on Microsoft software, so this date sets the pace for many internal systems. Find Windows versions older than 11 24H2 and Server 2025, and plan testing and upgrades for 2027."
   },
   {
    "date": "18 Dec 2026",
@@ -1596,7 +1610,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "label": "Reported",
    "topic": "Regulators",
    "title": "Supervisors, cyber agencies and politicians from France to Japan join the push to move faster",
-   "text": "In France, the financial markets regulator, the [[amf|AMF]], asked the firms it supervises on 4 December to give the post-quantum move \"a high level of priority\" [^boursorama-amf]. It wants an inventory that includes suppliers, a transition plan, and systems that can adapt to later changes [^boursorama-amf]. Executives should budget for it now, and the AMF will check readiness in its supervision [^em-amf]. It points to the goal set by France's cyber agency, [[amf|ANSSI]]: sensitive systems moved by end-2030 [^boursorama-amf]. ANSSI sees no immediate practical impact from the recent AI advances [^boursorama-amf].\n\nIndia's national cyber agency, CERT-In, issued a \"critical\" advisory on 4 December [^varindia]. It asks organisations to build a cryptographic [[inventory|inventory]], move to TLS 1.3, phase out ECDSA [[p-256|P-256]] keys and switch on [[hybrid|hybrid]] key exchange [^varindia]. India is reportedly weighing bringing forward its 2030 deadline and has alerted payments infrastructure operators [^inc42].\n\nThe Bank of Spain's financial stability report warned that a quantum-related disruption could interrupt payments and \"spread across the financial system\" [^star-spain]. It is coordinating a move to [[pqc|post-quantum cryptography]] with Portugal's central bank; no timeline was given [^star-spain].\n\nItaly is finishing its national post-quantum strategy to meet the EU's end-2026 milestone; an official told Reuters, anonymously, that the timeline will probably need to speed up [^reuters-italy].\n\nBulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms [^novinite].\n\nSwitzerland's FINMA said on 3 December that \"action is required at a number of institutions\" [^finma-reuters]. A survey of 60 Swiss firms found many lack concrete migration plans [^finma-reuters].\n\nThe [[cbe|Central Bank of Egypt]] has launched a cybersecurity framework that asks banks to map where they use encryption, plan its replacement and track the changeover [^enterpriseam-cbe]. Banks get a grace period before it takes effect; its length has not been announced [^enterpriseam-cbe].\n\nAustria's financial supervisor, the FMA, put post-quantum preparation among its cyber security priorities for 2027 on 11 December, according to PostQuantum.com [^pq-fma-lv]. It also began a research project with Johannes Kepler University Linz [^pq-fma-lv]. Around 8 December, Latvia's central bank told financial firms to start now and build the work into ICT risk management and supplier contracts [^pq-fma-lv]. Neither set a new deadline [^pq-fma-lv].\n\nOn 6 December Israel's National Cyber Directorate said the move to new encryption must speed up, while seeing no immediate, widespread threat [^toi-incd]. It is building an action plan for critical infrastructure and government, with guidance due in the coming weeks [^ynet-incd]. Israel's banks already follow a January 2025 Bank of Israel directive requiring readiness plans [^ynet-incd].\n\nIn Japan, the ruling Liberal Democratic Party's cyber security headquarters called for an early move after a government briefing on 11 December [^neweconomy-ldp]. Its chair, Masaaki Taira, said he is uneasy about AI's progress in code-breaking [^neweconomy-ldp]. Japan's government aims for about 2035 in general, with a detailed roadmap due in the 2026 financial year [^neweconomy-ldp]. The party set no new date.",
+   "text": "In France, the financial markets regulator, the [[amf|AMF]], asked the firms it supervises on 4 December to give the post-quantum move \"a high level of priority\" [^boursorama-amf]. It wants an inventory that includes suppliers, a transition plan, and systems that can adapt to later changes [^boursorama-amf]. Executives should budget for it now, and the AMF will check readiness in its supervision [^em-amf]. It points to the goal set by France's cyber agency, [[bsi|ANSSI]]: sensitive systems moved by end-2030 [^boursorama-amf]. ANSSI sees no immediate practical impact from the recent AI advances [^boursorama-amf].\n\nIndia's national cyber agency, CERT-In, issued a \"critical\" advisory on 4 December [^varindia]. It asks organisations to build a cryptographic [[inventory|inventory]], move to TLS 1.3, phase out ECDSA [[p-256|P-256]] keys and switch on [[hybrid|hybrid]] key exchange [^varindia]. India is reportedly weighing bringing forward its 2030 deadline and has alerted payments infrastructure operators [^inc42].\n\nThe Bank of Spain's financial stability report warned that a quantum-related disruption could interrupt payments and \"spread across the financial system\" [^star-spain]. It is coordinating a move to [[pqc|post-quantum cryptography]] with Portugal's central bank; no timeline was given [^star-spain].\n\nItaly is finishing its national post-quantum strategy to meet the EU's end-2026 milestone; an official told Reuters, anonymously, that the timeline will probably need to speed up [^reuters-italy].\n\nBulgaria's digital ministry says some state institutions already run systems that support post-quantum algorithms [^novinite].\n\nSwitzerland's FINMA said on 3 December that \"action is required at a number of institutions\" [^finma-reuters]. A survey of 60 Swiss firms found many lack concrete migration plans [^finma-reuters].\n\nThe [[cbe|Central Bank of Egypt]] has launched a cybersecurity framework that asks banks to map where they use encryption, plan its replacement and track the changeover [^enterpriseam-cbe]. Banks get a grace period before it takes effect; its length has not been announced [^enterpriseam-cbe].\n\nAustria's financial supervisor, the FMA, put post-quantum preparation among its cyber security priorities for 2027 on 11 December, according to PostQuantum.com [^pq-fma-lv]. It also began a research project with Johannes Kepler University Linz [^pq-fma-lv]. Around 8 December, Latvia's central bank told financial firms to start now and build the work into ICT risk management and supplier contracts [^pq-fma-lv]. Neither set a new deadline [^pq-fma-lv].\n\nOn 6 December Israel's National Cyber Directorate said the move to new encryption must speed up, while seeing no immediate, widespread threat [^toi-incd]. It is building an action plan for critical infrastructure and government, with guidance due in the coming weeks [^ynet-incd]. Israel's banks already follow a January 2025 Bank of Israel directive requiring readiness plans [^ynet-incd].\n\nIn Japan, the ruling Liberal Democratic Party's cyber security headquarters called for an early move after a government briefing on 11 December [^neweconomy-ldp]. Its chair, Masaaki Taira, said he is uneasy about AI's progress in code-breaking [^neweconomy-ldp]. Japan's government aims for about 2035 in general, with a detailed roadmap due in the 2026 financial year [^neweconomy-ldp]. The party set no new date.",
    "so": "**So what:** the push is now global, not only US and UK. Banks operating in several markets should expect more supervisors to ask for a plan."
   },
   {
@@ -1638,6 +1652,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "Germany's BSI and France's ANSSI advise at least 384-bit elliptic curves as a stopgap where post-quantum encryption is not yet possible. ANSSI adds RSA of at least 3,072 bits. Neither set a deadline [^bsi-384] [^anssi-384].",
    "Hong Kong's HKMA has set up a Quantum Finance Expert Group to develop and pilot post-quantum transition plans, and will license its toolkit openly to other firms. No new deadline was found [^standard-qfeg] [^panews-qfeg] [^tokenpost-qfeg].",
    "More than half of the world's largest banks now offer hybrid post-quantum protection on their online-banking login: 53 of 97 in a 15 December scan. The scan does not cover internal systems, apps or payment networks [^pqs-tracker] [^pqs-report].",
    "Europol's finance forum has proposed three milestones for each financial service: start, sunset and switch-off. It is advice, and sets no deadlines [^europol-coord].",
@@ -1772,13 +1787,18 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Germany",
-    "[[bafin|BaFin]] Supervisory Notice 11/2026, 7 Dec 2026: expectations under [[dora|DORA]] for banks, insurers and other firms; not new law [^bafin-am]",
+    "[[bafin|BaFin]] Supervisory Notice 11/2026, 7 Dec 2026: expectations under [[dora|DORA]] for banks, insurers and other firms; not new law [^bafin-am]; the [[bsi|BSI]], the cyber agency, advised on 18 Dec 2026 replacing 256-bit elliptic curves with at least 384-bit ones where post-quantum must wait [^bsi-384]",
     "Board-approved roadmap 30 Jun 2027; inventory and supplier commitments end-2028; risk assessment and detailed plan end-2029; critical systems end-2030; all end-2035 [^bafin-am]"
    ],
    [
     "France",
-    "[[amf|AMF]] call to supervised firms, 4 Dec 2026: high priority, inventory including suppliers, transition plan and budget (reported) [^boursorama-amf] [^em-amf]; [[bdf|Banque de France]] asks for an inventory within a year [^bdf-beau]",
+    "[[amf|AMF]] call to supervised firms, 4 Dec 2026: high priority, inventory including suppliers, transition plan and budget (reported) [^boursorama-amf] [^em-amf]; [[bdf|Banque de France]] asks for an inventory within a year [^bdf-beau]; [[bsi|ANSSI]] advice of 18 Dec 2026: at least 384-bit elliptic curves and RSA-3072 as a stopgap [^anssi-384]",
     "Sensitive systems by end-2030 (ANSSI goal) [^boursorama-amf]; the AMF set no separate date [^boursorama-amf]"
+   ],
+   [
+    "Ireland",
+    "National roadmap from its cyber security centre, for public bodies and essential or important firms under EU cyber law (reported) [^irishlegal-pqc]",
+    "High-risk uses by end-2030; the rest by end-2035 where feasible [^irishlegal-pqc]"
    ],
    [
     "Switzerland",
@@ -1812,8 +1832,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Sweden and Norway",
-    "Sweden: [[riksbank|Riksbank]] backs its national cyber centre's call to speed up, 8 Dec 2026 [^riksbank-pqc]; the financial supervisor has asked some firms to map their encryption and plan [^pq-nordics]. Norway: industry roadmap from Finans Norge [^finansnorge-pqc]",
-    "Sweden (recommended): long-lived sensitive data by end-2030, all by end-2035 [^rrd-sweden]. Norway (industry target): critical systems by 2030 [^finansnorge-pqc]"
+    "Sweden: [[riksbank|Riksbank]] backs its national cyber centre's call to speed up, 8 Dec 2026 [^riksbank-pqc]; the financial supervisor has asked some firms to map their encryption and plan [^pq-nordics]. Norway: industry roadmap from Finans Norge [^finansnorge-pqc]; [[nsm-no|NSM]] national roadmap, 15 Dec 2026, for organisations under Norway's security laws and recommended to all [^nsm-roadmap]",
+    "Sweden (recommended): long-lived sensitive data by end-2030, all by end-2035 [^rrd-sweden]. Norway (industry target): critical systems by 2030 [^finansnorge-pqc]; Norway (national): plan before 2028, high-risk systems before 2031, all before 2035 [^nsm-roadmap]"
    ],
    [
     "Spain and Portugal",
@@ -1883,7 +1903,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "items": [
     "Build the [[inventory|cryptographic inventory]], ranked by how long data must stay secret.",
     "Demand dated post-quantum roadmaps from core vendors, card schemes, cloud and HSM providers.",
-    "For new internal certificates where post-quantum isn't ready, use stronger interim choices (P-384 or RSA-3072) [^konfirmity].",
+    "Where post-quantum isn't ready, use stronger interim choices (P-384 or RSA-3072) for new certificates, and replace 256-bit curves, highest risk first [^konfirmity] [^bsi-384] [^anssi-384].",
     "Brief supervisors on your plan before they ask."
    ]
   },
@@ -1916,11 +1936,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "Early 2027",
+   "text": "Germany's BSI: next regular update of its encryption guideline, and whether it raises minimum sizes for elliptic curves [^ppc-bsi]. France's ANSSI has also promised updated guides, without a date [^anssi-384]."
+  },
+  {
+   "date": "Early 2027",
    "text": "Fiserv's promised details on partners and timing for its post-quantum service, and whether other core banking and payment suppliers publish dated plans [^fiserv-pqc]."
   },
   {
    "date": "Late Jan 2027",
-   "text": "Microsoft's promised detailed post-quantum plan and roadmap: which products count as critical, and the dates for each [^cyberscoop-ms]."
+   "text": "Microsoft's promised detailed post-quantum plan and roadmap: which products count as critical, and the dates for each [^ms-accel]."
   },
   {
    "date": "1 Jul 2027",
@@ -2142,7 +2166,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "2029",
-   "text": "Microsoft's earlier target for moving its products and services, now reportedly brought forward to the end of 2027 [^ms-2029] [^cyberscoop-ms]. India: RBI committee's proposed date for full post-quantum adoption in finance [^reuters-rbi]. Denmark: recommended date for high-priority systems (end-2029) [^dk-roadmap]."
+   "text": "Microsoft's earlier target for moving its products and services, now brought forward to the end of 2027 [^ms-2029] [^ms-accel]. India: RBI committee's proposed date for full post-quantum adoption in finance [^reuters-rbi]. Denmark: recommended date for high-priority systems (end-2029) [^dk-roadmap]."
   },
   {
    "date": "2030–2031",
@@ -2355,7 +2379,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "A newer, compact family of public-key locks used across modern websites, phones and crypto-assets.",
    "plain": "ECC does the same job as RSA with much smaller keys, so it is fast and popular. Common versions are named P-256, P-384, X25519 and Ed25519.\n\nCounter-intuitively, a quantum computer would find 256-bit ECC easier to break than RSA-2048 [^qutech].",
    "bank": "Much modern web, mobile and API traffic uses it. Since December 2026 it is the main focus of the AI-found weaknesses, according to press reports [^theblock-ecc].",
-   "deep": "The NSA's December advisory asks organisations to inventory DSA, elliptic curves other than P-384 or P-521, EdDSA, older Diffie-Hellman groups and pairing-based cryptography; RSA is not on that list [^cyble]. Cryptographer Filippo Valsorda reads this as pointing at [[p-256|P-256]] and X25519; that is unconfirmed [^cyble].\n\nInterim advice where post-quantum is unavailable: prefer P-384 over P-256 and X25519, and use [[hybrid|hybrid]] key exchange [^cyble].\n\nOn 7 December the New York Times reported that the AI-found weakness is in elliptic-curve cryptography; some sources said it needs no quantum computer, one that only a weaker version is affected [^theblock-ecc] [^sbs-ecc]. This is unconfirmed by officials or the companies [^gizmodo-ecc].\n\nA public paper dated 16 December claims a faster theoretical attack on elliptic curves in general, after a similar result from a Bochum team on 3 December [^zhang-ecdlp] [^bochum-ecdl]. Neither is practical at today's key sizes [^theblock-zhang] [^bochum-ecdl]. See [[discrete-log|the maths problem behind elliptic curves]].\n\nAn Ethereum Foundation researcher said on 16 December that colleagues had found a stronger attack. It is unpublished, and he named no curve or cost [^btccom-drake] [^theblock-drake].",
+   "deep": "The NSA's December advisory asks organisations to inventory DSA, elliptic curves other than P-384 or P-521, EdDSA, older Diffie-Hellman groups and pairing-based cryptography; RSA is not on that list [^cyble]. Cryptographer Filippo Valsorda reads this as pointing at [[p-256|P-256]] and X25519; that is unconfirmed [^cyble].\n\nInterim advice where post-quantum is unavailable: prefer P-384 over P-256 and X25519, and use [[hybrid|hybrid]] key exchange [^cyble].\n\nGermany's BSI and France's ANSSI gave similar advice on 18 December: at least 384-bit curves as a stopgap [^bsi-384] [^anssi-384].\n\nOn 7 December the New York Times reported that the AI-found weakness is in elliptic-curve cryptography; some sources said it needs no quantum computer, one that only a weaker version is affected [^theblock-ecc] [^sbs-ecc]. This is unconfirmed by officials or the companies [^gizmodo-ecc].\n\nA public paper dated 16 December claims a faster theoretical attack on elliptic curves in general, after a similar result from a Bochum team on 3 December [^zhang-ecdlp] [^bochum-ecdl]. Neither is practical at today's key sizes [^theblock-zhang] [^bochum-ecdl]. See [[discrete-log|the maths problem behind elliptic curves]].\n\nAn Ethereum Foundation researcher said on 16 December that colleagues had found a stronger attack. It is unpublished, and he named no curve or cost [^btccom-drake] [^theblock-drake].",
    "related": [
     "ecdsa",
     "how-it-works",
@@ -2403,7 +2427,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The most common elliptic-curve lock on the web, and the main suspect after December's warnings.",
    "plain": "P-256 is a specific elliptic curve standardised by NIST. Many certificate issuers sign certificates with P-256 keys.\n\nGoogle will make Chrome stop trusting certificate issuers that use P-256 keys from 15 March 2027 [^google-chrome]. Microsoft Edge and Mozilla's Firefox follow on the same date [^mozilla-p256], and Windows drops P-256 root certificates on 23 February 2027 [^ctlogs]. Apple reportedly blocks P-256 issuers on its devices from 15 March 2027 and bars new website certificates from them from 15 January [^pbx-apple]; Android will follow a similar timeline [^google-android-pqc]. Google has not said this is linked to the AI discovery [^bleeping].",
    "bank": "Every public domain, login page and subdomain must be checked, including ones a CDN or hosting provider manages. Unfixed sites get a full-page browser warning.",
-   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag]. On 10 December about 3.57 million certificates from Chrome-trusted P-256 issuers were still valid past 15 March 2027, 98.5% of them issued by Amazon Trust Services [^ctlogs].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].\n\nGoogle Trust Services, Google's own certificate issuer, is moving away from P-256 issuing certificates towards P-384 and RSA [^google-android-pqc].\n\nMozilla has asked issuers to tell customers that P-256 \"is insecure\" and to guide them to P-384 or RSA-3072 [^mozilla-p256]. It has not said which weakness, if any, prompted this wording.\n\nFrom 15 December 2026, new 90-day certificates outlast the 15 March 2027 cut-off, so issuers were urged to stop using P-256 chains before then [^hurst-ca].\n\nIndia's licensed digital-signature issuers may no longer issue certificates with P-256 keys from 1 January 2027 [^pq-cca] [^newstoday-cca].",
+   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag]. On 10 December about 3.57 million certificates from Chrome-trusted P-256 issuers were still valid past 15 March 2027, 98.5% of them issued by Amazon Trust Services [^ctlogs].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].\n\nGoogle Trust Services, Google's own certificate issuer, is moving away from P-256 issuing certificates towards P-384 and RSA [^google-android-pqc].\n\nMozilla has asked issuers to tell customers that P-256 \"is insecure\" and to guide them to P-384 or RSA-3072 [^mozilla-p256]. It has not said which weakness, if any, prompted this wording.\n\nFrom 15 December 2026, new 90-day certificates outlast the 15 March 2027 cut-off, so issuers were urged to stop using P-256 chains before then [^hurst-ca].\n\nOn 18 December 2026 Germany's BSI advised replacing 256-bit curves with at least 384-bit ones, as a precaution, where a post-quantum move must wait [^bsi-384]. France's ANSSI gave similar advice [^anssi-384].\n\nIndia's licensed digital-signature issuers may no longer issue certificates with P-256 keys from 1 January 2027 [^pq-cca] [^newstoday-cca].",
    "related": [
     "certificates",
     "ecc",
@@ -3048,7 +3072,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "Larger NIST elliptic curves. The NSA's preferred classical curves, but still not quantum-safe.",
    "plain": "Bigger cousins of [[p-256|P-256]]. They give more security margin against ordinary attacks, so the NSA prefers them for classical use during the transition.",
    "bank": "Moving from P-256 to P-384 can be a sensible interim step for long-lived certificates, but it does not remove the quantum risk. The end state is ML-KEM and ML-DSA.",
-   "deep": "The NSA's December advisory asks organisations to inventory elliptic curves other than P-384 or P-521 [^cyble].\n\nNew theoretical work in December 2026 suggests larger curves may add less safety than assumed, if the maths holds [^ct-zhang]. The authors of one paper still place the break-even point far above P-521 [^bochum-ecdl]. Use these curves as an interim step only.",
+   "deep": "The NSA's December advisory asks organisations to inventory elliptic curves other than P-384 or P-521 [^cyble].\n\nGermany's BSI and France's ANSSI now recommend at least 384-bit curves as a stopgap [^bsi-384] [^anssi-384]. The BSI warns that 384-bit curves could also fall below its safety target if new research is confirmed and improved [^bsi-384].\n\nNew theoretical work in December 2026 suggests larger curves may add less safety than assumed, if the maths holds [^ct-zhang]. The authors of one paper still place the break-even point far above P-521 [^bochum-ecdl]. Use these curves as an interim step only.",
    "related": [
     "p-256",
     "ecc",
@@ -3972,8 +3996,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "crypto-agility"
    ],
    "aliases": [
-    "AMF",
-    "ANSSI"
+    "AMF"
    ]
   },
   "uidai": {
@@ -4160,7 +4183,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "An open-source group, run by the Linux Foundation, that builds and shares reliable post-quantum encryption software.",
    "plain": "The Linux Foundation is a non-profit that hosts open-source software projects. In February 2024 it launched this alliance to produce well-tested, ready-to-use software for the new [[pqc|post-quantum]] standards [^lf-pqca].",
    "bank": "Much commercial software quietly uses open-source encryption code. Ask suppliers which libraries they rely on and when those libraries gain post-quantum support. Membership of the alliance is not a product promise.",
-   "deep": "Founding members included AWS, Cisco, Google, IBM, NVIDIA and the University of Waterloo [^lf-pqca]. Its projects include Open Quantum Safe, started at Waterloo in 2014, and a package of production-ready code beginning with ML-KEM [^lf-pqca].\n\nIn December 2026 Microsoft reportedly joined, to help set a common way to change encryption through configuration rather than rewriting applications [^cyberscoop-ms]. That idea is called [[crypto-agility|crypto-agility]].",
+   "deep": "Founding members included AWS, Cisco, Google, IBM, NVIDIA and the University of Waterloo [^lf-pqca]. Its projects include Open Quantum Safe, started at Waterloo in 2014, and a package of production-ready code beginning with ML-KEM [^lf-pqca].\n\nIn December 2026 Microsoft joined, to help set a common way to change encryption through configuration rather than rewriting applications [^ms-accel]. That idea is called [[crypto-agility|crypto-agility]].",
    "related": [
     "pqc",
     "crypto-agility",
@@ -4240,9 +4263,109 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "Financial Services Commission"
    ]
+  },
+  "bsi": {
+   "group": "events",
+   "title": "BSI and ANSSI",
+   "short": "Germany's and France's national cyber security agencies.",
+   "plain": "The BSI and ANSSI set their countries' technical advice on encryption. Their guidance is widely used by governments and suppliers, but they do not supervise banks. That is the job of regulators such as [[bafin|BaFin]] and the [[bdf|ACPR]].",
+   "bank": "On 18 December 2026 both advised larger keys as a stopgap: at least 384 bits for [[ecc|elliptic curves]] [^bsi-384] [^anssi-384]. ANSSI adds at least 3,072 bits for [[rsa|RSA]] [^anssi-384]. Suppliers in Europe are likely to follow, so expect change notices.",
+   "deep": "**BSI.** Its notice of 15 December was updated on 18 December [^bsi-384]. It aims for a security level of 120 bits, a measure of how much work an attack needs. It says 256-bit and 384-bit curves could both fall below that if recent results are confirmed and improved [^bsi-384]. It sees no acute threat, and names four steps: inventory, risk assessment, ranking and implementation [^bsi-384]. It does not name the research it is assessing [^ppc-bsi].\n\n**ANSSI.** It says post-quantum certificates are not yet mature. It therefore advises moving signatures to larger elliptic curves or RSA keys now, while adopting [[hybrid|hybrid]] key exchange as soon as possible [^anssi-384]. Its goal is to move sensitive systems by the end of 2030 [^boursorama-amf].\n\nNeither agency says larger keys solve the quantum problem; both call them temporary [^bsi-384] [^anssi-384].",
+   "related": [
+    "p-256",
+    "p-384",
+    "ecc",
+    "bafin",
+    "amf",
+    "hybrid"
+   ],
+   "aliases": [
+    "BSI",
+    "ANSSI"
+   ]
+  },
+  "nsm-no": {
+   "group": "events",
+   "title": "NSM (Norway)",
+   "short": "Norway's National Security Authority, which advises on protecting national systems.",
+   "plain": "NSM is the Norwegian government body for security, including encryption. On 15 December 2026 it published a national roadmap for the [[pqc|post-quantum]] move [^nsm-roadmap].",
+   "bank": "The dates apply to organisations under Norway's Security Act and Digital Security Act. NSM recommends that everyone else with systems to protect migrates too [^nsm-roadmap].",
+   "deep": "There are three dates. Finish the inventory, risk assessment and strategy before 1 January 2028. Move high-risk and top-priority systems before 1 January 2031. Finish the rest before 1 January 2035, with systems that are easy to change [^nsm-roadmap].\n\nA cross-sector coordination forum starts in 2027 [^nsm-roadmap].",
+   "related": [
+    "inventory",
+    "crypto-agility",
+    "riksbank"
+   ],
+   "aliases": [
+    "NSM"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "nttdata-pqc",
+   "pub": "NTT DATA",
+   "title": "Post-quantum migration consulting extended to more industries (in Japanese)",
+   "date": "21 Dec 2026",
+   "url": "https://www.nttdata.com/global/ja/news/release/2026/122100/",
+   "tag": "Primary"
+  },
+  {
+   "id": "irishlegal-pqc",
+   "pub": "Irish Legal News",
+   "title": "Roadmap for transition to post-quantum cryptography launched",
+   "date": "18 Dec 2026",
+   "url": "https://www.irishlegal.com/articles/roadmap-for-transition-to-post-quantum-cryptography-launched",
+   "tag": "Secondary"
+  },
+  {
+   "id": "nsm-roadmap",
+   "pub": "NSM (Norway)",
+   "title": "Transition to quantum-safe cryptography: national roadmap (in Norwegian)",
+   "date": "15 Dec 2026",
+   "url": "https://nsm.no/regelverk-og-hjelp/rad-og-anbefalinger/overgang-til-kvantesikker-kryptografi-nasjonalt-veikart",
+   "tag": "Primary"
+  },
+  {
+   "id": "ms-windows-pq",
+   "pub": "Microsoft",
+   "title": "Moving to post-quantum cryptography with Windows",
+   "date": "18 Dec 2026",
+   "url": "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
+   "tag": "Primary"
+  },
+  {
+   "id": "ms-accel",
+   "pub": "Microsoft",
+   "title": "Accelerating the transition to stronger cryptography",
+   "date": "18 Dec 2026",
+   "url": "https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/",
+   "tag": "Primary"
+  },
+  {
+   "id": "ppc-bsi",
+   "pub": "PPC Land",
+   "title": "Germany's BSI tells firms to swap 256-bit curves for 384-bit ones",
+   "date": "Dec 2026",
+   "url": "https://ppc.land/germanys-bsi-tells-firms-to-swap-256-bit-curves-for-384-bit-ones/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "anssi-384",
+   "pub": "ANSSI (France)",
+   "title": "Opinion on elliptic curves and the post-quantum transition (in French)",
+   "date": "18 Dec 2026",
+   "url": "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/",
+   "tag": "Primary"
+  },
+  {
+   "id": "bsi-384",
+   "pub": "BSI (Germany)",
+   "title": "Update: effects of advanced AI models on cryptography (in German)",
+   "date": "18 Dec 2026",
+   "url": "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html",
+   "tag": "Primary"
+  },
   {
    "id": "cryptotimes-canton",
    "pub": "The Crypto Times",
@@ -7773,6 +7896,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.bde.es/wbe/en/noticias-eventos/actualidad-banco-espana/portal-transicion-poscuantica.html",
       "Official",
       "Central banks' shared best practice, training and planning material."
+     ],
+     [
+      "NTT DATA: crypto inventory template (21 Dec 2026, in Japanese)",
+      "https://www.nttdata.com/global/ja/news/release/2026/122100/",
+      "Industry",
+      "Announcement with a free, vendor-neutral spreadsheet for listing where encryption is used."
      ]
     ]
    },
@@ -7785,7 +7914,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Use [[hybrid|hybrid]] modes during transition; check where full [[cnsa2|CNSA 2.0]] is required.",
      "Design for [[crypto-agility|crypto-agility]]: central crypto services, policy-driven choices.",
      "Watch the [[cirg|CIRG]] and NIST for changes after the December findings.",
-     "Do not change key sizes because of the 16 December elliptic-curve paper. Record P-384 as an interim choice with an end date, and ML-KEM and ML-DSA as the destination [^theblock-zhang] [^ct-zhang]."
+     "Where post-quantum encryption must wait, set 384-bit curves (or RSA-3072) as the interim minimum, as the BSI and ANSSI advise. Give each use an end date, with ML-KEM and ML-DSA as the destination [^bsi-384] [^anssi-384]."
     ],
     "links": [
      [
@@ -7793,6 +7922,18 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
       "Official",
       "Standards hold; migration should speed up; a tighter retirement timetable is coming."
+     ],
+     [
+      "BSI: effects of advanced AI models on cryptography (18 Dec 2026, in German)",
+      "https://www.bsi.bund.de/DE/Service-Navi/Presse/Alle-Meldungen-News/Meldungen/2026/KI-Modelle_Kryptografie_261215.html",
+      "Official",
+      "Interim advice on 384-bit curves, and four steps for migration."
+     ],
+     [
+      "ANSSI: opinion on elliptic curves (18 Dec 2026, in French)",
+      "https://cyber.gouv.fr/actualites/courbes-elliptiques-et-transition-post-quantique/",
+      "Official",
+      "Minimum sizes for elliptic curves and RSA, and advice on certificates."
      ],
      [
       "NIST post-quantum cryptography project",
@@ -7842,9 +7983,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Ask every certificate supplier to confirm that new and renewed certificates no longer use P-256 issuers; a 90-day certificate issued from 15 December outlasts the 15 March cut-off [^hurst-ca].",
      "List certificates you upload to content-delivery and cloud providers; Cloudflare requires P-256 chains replaced before 23 February 2027 [^cf-pqdomain].",
      "Turn on hybrid key exchange at load balancers, CDNs and VPNs; move to [[tls|TLS 1.3]].",
-     "Plan 2027 testing windows for Microsoft systems: its critical products reportedly move to post-quantum encryption by the end of 2027, using hybrid protection [^cyberscoop-ms].",
+     "Plan 2027 testing windows for Microsoft systems: its critical products move to hybrid protection by the end of 2027 [^ms-accel]. List Windows versions older than Windows 11 24H2 and Server 2025, which Microsoft names as supporting the new standards [^ms-windows-pq].",
      "Ask [[hsm|HSM]] vendors which models get post-quantum firmware, and which hold [[validation|FIPS 140-3]] approval covering it; few do yet [^hurst-fips].",
-     "Plan internal CA moves to P-384, RSA-3072 or ML-DSA.",
+     "Plan internal certificate issuer moves to P-384, RSA-3072 or ML-DSA now. ANSSI warns that these changes take a long time [^anssi-384].",
      "Name the key type in every script that creates [[ssh|SSH]] login keys: OpenSSH's default is changing to P-384, and some services may not accept it [^gbh-openssh] [^devto-openssh].",
      "If you use Aadhaar identity checks in India, find every firewall, gateway and proxy on that route and test ML-KEM with your connecting agency before 15 January 2027 [^uidai-c12].",
      "List the version of every critical database, and confirm post-quantum connections are switched on, not just installed [^oracle-19c].",
@@ -7887,6 +8028,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://blog.cloudflare.com/pq-2025",
       "Industry",
       "Clear, practical guide to what to switch on."
+     ],
+     [
+      "Microsoft: moving to post-quantum cryptography with Windows (18 Dec 2026)",
+      "https://blogs.windows.com/windowsexperience/2026/12/18/moving-to-post-quantum-cryptography-with-windows/",
+      "Industry",
+      "Which Windows versions and features support the new standards today."
      ],
      [
       "Cloudflare: fully post-quantum in 2027",
@@ -7973,7 +8120,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Add PQC questions to vendor due diligence and renewals.",
      "Require dated roadmaps for ML-KEM, ML-DSA and hybrid support.",
      "Ask critical suppliers whether they could support a mid-2027 date for priority systems. A large US bank is reportedly working with its vendors towards 1 July 2027, so supplier capacity may be squeezed [^reuters-jpm-july].",
-     "Ask large platform suppliers to confirm which of your products fall within their new dates. Microsoft reportedly now targets the end of 2027 for critical products, with a roadmap due in late January [^cyberscoop-ms].",
+     "Ask large platform suppliers to confirm which of your products fall within their new dates. Microsoft now targets the end of 2027 for critical products, with an updated plan due in late January [^ms-accel].",
      "Separate advisory offers from product commitments. Core banking and payment suppliers have begun selling post-quantum services, but without dates for their own platforms [^fiserv-pqc]. Ask for both.",
      "Write migration commitments into contracts with critical suppliers; BaFin expects this by end-2028 [^bafin-am].",
      "Prioritise suppliers that hold long-lived data or sign software.",
@@ -8276,7 +8423,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       ""
      ],
      [
-      "Microsoft reportedly targets the end of 2027 for post-quantum protection in its critical products, and has joined the Linux Foundation's open-source alliance [^cyberscoop-ms] [^lf-pqca].",
+      "Microsoft: Windows 11 24H2 and Windows Server 2025 support ML-KEM and ML-DSA; critical products due to be hybrid by the end of 2027 [^ms-windows-pq] [^ms-accel]",
       ""
      ]
     ],
@@ -8524,7 +8671,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "items": [
      [
       "Use stronger interim classical settings",
-      "Where PQC isn't ready: P-384 or RSA-3072, AES-256 [^konfirmity].",
+      "Where PQC isn't ready: at least 384-bit curves or RSA-3072, and AES-256 [^konfirmity] [^bsi-384] [^anssi-384].",
       "Now"
      ],
      [
@@ -8579,23 +8726,23 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-19T19:34:43Z",
+   "from": "2026-12-21T07:45:18Z",
    "items": [
     {
-     "tag": "Confirmed",
-     "text": "Hong Kong's banking regulator, the [[hkma|HKMA]], set up a Quantum Finance Expert Group on 21 December [^standard-qfeg]. It will develop and pilot phased plans for moving financial firms to [[pqc|post-quantum cryptography]] [^panews-qfeg]."
+     "tag": "Official",
+     "text": "Germany's cyber agency, the [[bsi|BSI]], advises replacing 256-bit [[ecc|elliptic curves]], such as [[p-256|P-256]], with curves of at least 384 bits. This applies where a post-quantum move cannot happen soon [^bsi-384]. The advice is dated 18 December."
+    },
+    {
+     "tag": "Official",
+     "text": "France's cyber agency, [[bsi|ANSSI]], gave matching advice the same day: at least 384 bits for elliptic curves and 3,072 bits for [[rsa|RSA]] [^anssi-384]. Both agencies say larger keys are a stopgap, not a substitute for [[pqc|post-quantum encryption]] [^bsi-384] [^anssi-384]."
     },
     {
      "tag": "Confirmed",
-     "text": "The HKMA will also offer its free migration toolkit under an open licence. Insurers, brokers, service providers and firms in other industries may use, adapt and share it [^tokenpost-qfeg]."
+     "text": "Microsoft's own announcement confirms its end-2027 target for critical products, using [[hybrid|hybrid]] protection [^ms-accel]. Windows 11 24H2 and Windows Server 2025 already support the new standards [^ms-windows-pq]."
     },
     {
-     "tag": "Reported",
-     "text": "South Korea's [[fsc-kr|Financial Services Commission]] will hold a first sector-wide meeting on 23 December about moving finance to post-quantum encryption [^boannews-fsc]. Common standards and a shared timeline are expected topics [^sentv-fsc]."
-    },
-    {
-     "tag": "Analysis",
-     "text": "A 15 December scan of the world's 100 largest banks found that 53 of 97 online-banking logins offer [[hybrid|hybrid post-quantum protection]] [^pqs-tracker]. It tests only the public connection, not a bank's internal systems [^pqs-report]."
+     "tag": "Official",
+     "text": "Norway's security authority set national dates in a 15 December roadmap: plans before 2028, high-risk systems before 2031 and the rest before 2035 [^nsm-roadmap]. Ireland published a similar roadmap, aiming for 2030 and 2035 [^irishlegal-pqc]."
     }
    ]
   },
@@ -8613,6 +8760,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     },
     {
      "when": "21 Dec",
+     "tag": "Confirmed",
+     "text": "NTT DATA, a large technology services firm, published a free spreadsheet template, in Japanese, for listing where encryption is used. It says work with financial firms helped refine it [^nttdata-pqc]."
+    },
+    {
+     "when": "21 Dec",
      "tag": "Unverified",
      "text": "The HKMA has reportedly told all banks to recheck their cyber security at once, after recent attacks and data leaks. The report cites unnamed sources, and the HKMA has not confirmed the order [^unwire-hkma]."
     },
@@ -8624,9 +8776,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   },
   "audio": {
-   "recorded": "2026-12-21T07:45:18Z",
-   "update": 61,
-   "v": "61-0745",
+   "recorded": "2026-12-21T09:45:26Z",
+   "update": 62,
+   "v": "62-0945",
    "voices": [
     "emma",
     "boss"
