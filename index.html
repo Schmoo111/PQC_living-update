@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-22T13:34:08Z",
-  "lastMaterial": "2026-12-22T09:35:45Z",
-  "update": 65,
+  "updated": "2026-12-22T15:44:19Z",
+  "lastMaterial": "2026-12-22T15:44:19Z",
+  "update": 66,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-22",
+   "title": "Meta targets end-2027; WhatsApp post-quantum chats; Nacha payments FAQ",
+   "body": "New event card on Meta's accelerated post-quantum plan and WhatsApp rollout; Meta's cited assessment added to the 30 November lattice card. What's new, known facts, bottom line, watch list, payments and vendor team steps updated; Nacha FAQ added to payments links. New explainer: Nacha. Two new sources."
+  },
   {
    "date": "2026-12-22",
    "title": "OpenAI plans trusted access for cryptography researchers",
@@ -848,7 +853,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
   "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography, and that an attack would cost hundreds of millions to billions of dollars: nation-state territory, not everyday criminals [^theblock-ecc] [^ct-ecc-cost]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are restricting code-breaking uses of their models [^claude-crypto-policy], though OpenAI now plans controlled access for vetted researchers [^openai-gpt62]. Separately, a new AI-written public paper claims a shortcut against elliptic curves in theory; experts say it is far from practical [^theblock-zhang] [^ct-zhang]. An Ethereum Foundation researcher says a stronger attack has been found, but it is unpublished and unverified [^theblock-drake]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson] and one of its supervisors says they must act \"as quickly as possible\" [^ecb-tuominen], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Saudi Arabia's new national standard says encryption must be quantum-safe, without giving a date [^sa-ncs2]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson] and one of its supervisors says they must act \"as quickly as possible\" [^ecb-tuominen], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Saudi Arabia's new national standard says encryption must be quantum-safe, without giving a date [^sa-ncs2]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. Microsoft and Meta have both brought their own targets forward to the end of 2027 [^ms-accel] [^cyberinsider-meta]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -1195,6 +1200,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "21–22 Dec 2026",
+   "cls": "high",
+   "label": "Reported",
+   "topic": "Suppliers",
+   "title": "Meta brings its post-quantum work forward to the end of 2027, and WhatsApp starts post-quantum protection for chats",
+   "text": "Meta, which owns Facebook, Instagram and WhatsApp, says it is speeding up its move to [[pqc|post-quantum]] encryption because of advances in AI-assisted code-breaking. It aims to finish its planned protections by the end of 2027 (reported) [^cyberinsider-meta].\n\n**What is live.** WhatsApp has begun rolling out [[hybrid|hybrid]] post-quantum protection for end-to-end encrypted chats, starting with one-to-one messages on mobile and web. More features and platforms are due in the first half of 2027 (reported) [^cyberinsider-meta].\n\n**What Meta says about risk.** It says attackers cannot currently break widely used encryption, but the research justifies reassessing timelines (reported) [^cyberinsider-meta]. It cites an independent assessment that the theoretical quantum attack in Anthropic's lattice research is impractical against the [[ml-kem|ML-KEM]] and [[ml-dsa|ML-DSA]] sizes in use; the assessor is not named in the report we read [^cyberinsider-meta].\n\n**How it is doing it.** Meta scans its code daily for [[rsa|RSA]] and [[ecc|elliptic-curve]] use, makes reviewed hybrid methods the default for new keys, and uses stopgaps such as moving from [[p-256|P-256]] to [[p-384|P-384]] where post-quantum methods are not yet possible (reported) [^cyberinsider-meta]. It is also working on post-quantum certificates and software signing [^cyberinsider-meta].\n\nWe read a news report of Meta's engineering blog, not the blog itself.",
+   "so": "**So what:** another large technology firm has set end-2027, the same as Microsoft. Banks should expect customers' messaging apps and suppliers to move faster than many bank systems, and can borrow Meta's approach: scan code continuously, default new keys to hybrid, and use larger curves as a stopgap."
+  },
   {
    "date": "11–21 Dec 2026",
    "cls": "med",
@@ -1678,7 +1692,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "label": "Theoretical",
    "topic": "Research",
    "title": "Anthropic publishes a theoretical quantum attack on the maths behind two new standards",
-   "text": "Four papers describe a quantum method that, in theory, attacks some [[lattices|lattice]] problems behind [[ml-kem|ML-KEM]] and [[ml-dsa|ML-DSA]] faster than before, but only at key sizes far beyond real use [^thn-lattice] [^betanews]. An independent panel of 21 cryptographers ([[cirg|CIRG]]) said it falls far short of compromising the standards and that migration should continue [^techzine]. This is unrelated to the 2 December warning [^thn-confirm].\n\nThe UK's [[ncsc|NCSC]] called it \"significant theoretical work\" but said it does not threaten [[ml-kem|ML-KEM]] or [[ml-dsa|ML-DSA]], because a practical attack would need \"enormous\" resources [^ncsc-lattice].",
+   "text": "Four papers describe a quantum method that, in theory, attacks some [[lattices|lattice]] problems behind [[ml-kem|ML-KEM]] and [[ml-dsa|ML-DSA]] faster than before, but only at key sizes far beyond real use [^thn-lattice] [^betanews]. An independent panel of 21 cryptographers ([[cirg|CIRG]]) said it falls far short of compromising the standards and that migration should continue [^techzine]. This is unrelated to the 2 December warning [^thn-confirm].\n\nThe UK's [[ncsc|NCSC]] called it \"significant theoretical work\" but said it does not threaten [[ml-kem|ML-KEM]] or [[ml-dsa|ML-DSA]], because a practical attack would need \"enormous\" resources [^ncsc-lattice].\n\nOn 21 December Meta cited an independent assessment that the attack is impractical against the ML-KEM and ML-DSA sizes in use (reported; assessor not named) [^cyberinsider-meta].",
    "so": "**So what:** the new locks still stand, but even they may need changing one day. Build to swap."
   },
   {
@@ -1693,6 +1707,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "Meta says it will finish its planned post-quantum protections by the end of 2027, citing AI-assisted code-breaking; WhatsApp has begun hybrid post-quantum protection for one-to-one chats (reported) [^cyberinsider-meta].",
    "OpenAI says its models' code-breaking abilities have advanced significantly. It has added safeguards against attacks on today's and post-quantum encryption, and plans trusted access for vetted researchers. No dates were given [^openai-gpt62].",
    "A senior ECB supervisor says banks must act on post-quantum encryption \"as quickly as possible\". She cited the European Commission's recommended dates of 2030 for critical services and 2035 for lower-risk uses. She set no new ECB deadline [^ecb-tuominen].",
    "Saudi Arabia's new national standard requires quantum-safe encryption for \"national entities\", and no longer accepts the P-256 or Curve25519 elliptic curves. It gives no deadline and does not name banks [^sa-ncs2].",
@@ -1994,6 +2009,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Late Jan 2027",
    "text": "Microsoft's promised detailed post-quantum plan and roadmap: which products count as critical, and the dates for each [^ms-accel]."
+  },
+  {
+   "date": "H1 2027",
+   "text": "WhatsApp's promised extension of post-quantum protection beyond one-to-one chats, and progress on Meta's end-2027 target (reported) [^cyberinsider-meta]."
   },
   {
    "date": "1 Jul 2027",
@@ -4398,9 +4417,41 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "Daybreak for Cryptography",
     "trusted access"
    ]
+  },
+  "nacha": {
+   "group": "events",
+   "title": "Nacha",
+   "short": "The US body that runs the rules for ACH, the country's main bank-to-bank payment network.",
+   "plain": "Nacha governs the ACH network, which moves direct deposits, bill payments and transfers between US bank accounts. Its Payments Innovation Alliance is a members' forum that publishes guidance on new payment risks, including the [[pqc|post-quantum]] move [^nacha-faq].",
+   "bank": "Its Alliance papers are guidance, not rules. They are a useful checklist for payments teams, and a sign of what US payment partners may ask.",
+   "deep": "On 22 December 2026 the Alliance's Quantum Payments Project Team published \"Quantum Payments: Frequently Asked Questions\". It covers the new threats, what they mean for payments firms, and five immediate steps towards post-quantum readiness [^nacha-faq]. It cites the NSA's 2 December call to speed up [^nacha-faq].\n\nThe Alliance's members include banks and technology firms; an IBM Quantum executive is quoted in the announcement [^nacha-faq].",
+   "related": [
+    "pqc",
+    "emv",
+    "fs-isac"
+   ],
+   "aliases": [
+    "Nacha"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "cyberinsider-meta",
+   "pub": "CyberInsider",
+   "title": "WhatsApp begins rolling out quantum-resistant end-to-end encryption",
+   "date": "22 Dec 2026",
+   "url": "https://cyberinsider.com/meta-accelerates-post-quantum-cryptography-migration/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "nacha-faq",
+   "pub": "Nacha (via Business Wire)",
+   "title": "Nacha's Payments Innovation Alliance releases new resource urging payments industry to accelerate post-quantum cryptography readiness",
+   "date": "22 Dec 2026",
+   "url": "https://www.financialcontent.com/article/bizwire-2026-12-22-nachas-payments-innovation-alliance-releases-new-resource-urging-payments-industry-to-accelerate-post-quantum-cryptography-readiness",
+   "tag": "Primary"
+  },
   {
    "id": "sa-ncs2",
    "pub": "National Cybersecurity Authority, Saudi Arabia",
@@ -8350,7 +8401,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Keep one accurate list of technology suppliers, with the date each expects post-quantum support. The UK's NCSC names this as a step to take now, and plans advice on supplier questions early in 2027 [^ncsc-support].",
      "Point smaller suppliers without a plan to a free starting kit: the HKMA says its toolkit will be openly licensed for service providers and other industries [^tokenpost-qfeg].",
      "Rank suppliers by the critical services they support. Around 40% of the operational incidents banks report to the ECB trace back to outside suppliers [^ecb-tuominen].",
-     "Set your own migration dates first, then ask each critical supplier to confirm it can meet them. If it cannot commit credibly, assess other products, providers or safeguards; FS-ISAC, the sector's threat-sharing body, now advises this [^sitg-weekly]."
+     "Set your own migration dates first, then ask each critical supplier to confirm it can meet them. If it cannot commit credibly, assess other products, providers or safeguards; FS-ISAC, the sector's threat-sharing body, now advises this [^sitg-weekly].",
+     "Ask large technology suppliers whether their dates match Microsoft's and Meta's new end-2027 targets [^ms-accel] [^cyberinsider-meta]."
     ],
     "links": [
      [
@@ -8404,7 +8456,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Agree who can suspend card, mobile or online payments for security, and prepare customer messages. Denmark's supervisor has told the public to expect short interruptions [^dfsa-pr].",
      "Ask payment networks and main counterparties when they will start, sunset and switch off. Europol's report gives no dates for payments, so these need agreeing [^europol-coord].",
      "If you work with Canadian payment firms, expect questions shaped by the Bank of Canada's 17 December letter: inventory, priorities, suppliers and crypto-agility [^boc-psp-letter].",
-     "Ask market-infrastructure and shared-ledger networks when post-quantum keys become the default. Canton made all nodes upgrade by a set date in December 2026 [^cryptotimes-canton] [^cryptonews-canton]."
+     "Ask market-infrastructure and shared-ledger networks when post-quantum keys become the default. Canton made all nodes upgrade by a set date in December 2026 [^cryptotimes-canton] [^cryptonews-canton].",
+     "Use Nacha's new quantum payments FAQ, with its five immediate steps, as a checklist for payments teams and US payment partners [^nacha-faq]."
     ],
     "links": [
      [
@@ -8424,6 +8477,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.rba.gov.au/media-releases/2026/mr-26-34.html",
       "Official",
       "A central bank asks the payments industry to prioritise post-quantum upgrades."
+     ],
+     [
+      "Nacha Payments Innovation Alliance: Quantum Payments FAQ (22 Dec 2026)",
+      "https://www.financialcontent.com/article/bizwire-2026-12-22-nachas-payments-innovation-alliance-releases-new-resource-urging-payments-industry-to-accelerate-post-quantum-cryptography-readiness",
+      "Industry",
+      "Announcement of a payments-industry FAQ with five immediate readiness steps."
      ],
      [
       "EMVCo: quantum computing and EMV chip",
@@ -8947,24 +9006,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-21T19:50:51Z",
+   "from": "2026-12-22T09:35:45Z",
    "items": [
     {
-     "tag": "Official",
-     "text": "OpenAI plans a pilot, called \"Daybreak for Cryptography\", to give vetted researchers more access to its models for encryption research [^openai-gpt62]. It follows a call from over 280 cryptographers; no dates or entry criteria were given [^crypto-letter] [^tc-daybreak]."
-    },
-    {
-     "tag": "Official",
-     "text": "OpenAI also says its models' code-breaking abilities have advanced significantly. It has added safeguards against attacks on today's and post-quantum encryption, but did not name the weakness [^openai-gpt62]."
+     "tag": "Reported",
+     "text": "Meta, which owns Facebook, Instagram and WhatsApp, says it will finish its planned post-quantum protections by the end of 2027, citing AI-assisted code-breaking. It says today's encryption cannot currently be broken [^cyberinsider-meta]."
     },
     {
      "tag": "Reported",
-     "text": "Coinbase, a large cryptocurrency exchange, reportedly says 92% of the Bitcoin it holds now meets its own quantum-resistance standard. The report notes this is not a full move to post-quantum encryption [^financefeeds-cb]."
+     "text": "WhatsApp has begun rolling out hybrid post-quantum protection for one-to-one chats on mobile and web, with more features due in the first half of 2027 [^cyberinsider-meta]."
+    },
+    {
+     "tag": "Reported",
+     "text": "Meta cites an unnamed independent assessment that Anthropic's theoretical quantum attack on the new standards is impractical at the key sizes in use [^cyberinsider-meta]."
+    },
+    {
+     "tag": "Confirmed",
+     "text": "Nacha's Payments Innovation Alliance, a US payments-industry forum, published a quantum payments FAQ with five immediate steps towards post-quantum readiness [^nacha-faq]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "22 Dec, 14:25 UTC",
+     "tag": "Confirmed",
+     "text": "Nacha's Payments Innovation Alliance published a quantum payments FAQ urging payments firms to speed up [^nacha-faq]."
+    },
+    {
+     "when": "21–22 Dec",
+     "tag": "Reported",
+     "text": "Meta set an end-2027 target for its post-quantum protections, and WhatsApp began post-quantum protection for one-to-one chats [^cyberinsider-meta]."
+    },
     {
      "when": "21 Dec, 21:35 UTC",
      "tag": "Official",
@@ -8979,18 +9052,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "21 Dec",
      "tag": "Reported",
      "text": "Coinbase reportedly expects to finish moving its remaining Bitcoin wallets by 19 January 2027, under its own quantum-resistance standard [^financefeeds-cb]."
-    },
-    {
-     "when": "21 Dec, 15:58 UTC",
-     "tag": "Unverified",
-     "text": "A reported order from Hong Kong's banking regulator for all banks to recheck their cyber security is still not confirmed on the record. The regulator said only that it would share more on its expert group \"in due course\" [^latintimes-hkma]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-22T09:41:04Z",
-   "update": 65,
-   "v": "65-0941",
+   "recorded": "2026-12-22T15:48:24Z",
+   "update": 66,
+   "v": "66-1548",
    "voices": [
     "emma",
     "boss"
