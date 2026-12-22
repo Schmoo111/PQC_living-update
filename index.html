@@ -474,20 +474,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   <div class="dbody" id="dbody"></div>
 </aside>
 
-<script type="application/json" id="data">
-{
+<script type="application/json" id="data">{
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-22T07:33:44Z",
-  "lastMaterial": "2026-12-21T19:50:51Z",
-  "update": 64,
+  "updated": "2026-12-22T09:35:45Z",
+  "lastMaterial": "2026-12-22T09:35:45Z",
+  "update": 65,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-22",
+   "title": "OpenAI plans trusted access for cryptography researchers",
+   "body": "Cryptographers' letter card updated and moved to top with OpenAI's 21 December announcement (new safeguards; Daybreak for Cryptography pilot). What's new, bottom line, known facts and watch list updated. New explainer: trusted access. Five new sources."
+  },
   {
    "date": "2026-12-21",
    "title": "Saudi Arabia's new quantum-safe encryption standard; US contractor rule overdue",
@@ -842,7 +846,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "bottomLine": [
   "**No one can break bank encryption today.** No [[quantum-computer|quantum computer]] big enough exists, and officials say the newly found weaknesses are not an immediate, widespread threat [^konfirmity].",
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
-  "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography, and that an attack would cost hundreds of millions to billions of dollars: nation-state territory, not everyday criminals [^theblock-ecc] [^ct-ecc-cost]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are starting to restrict code-breaking uses of their models [^claude-crypto-policy]. Separately, a new AI-written public paper claims a shortcut against elliptic curves in theory; experts say it is far from practical [^theblock-zhang] [^ct-zhang]. An Ethereum Foundation researcher says a stronger attack has been found, but it is unpublished and unverified [^theblock-drake]. See [[ai-cryptanalysis|AI-found weaknesses]].",
+  "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography, and that an attack would cost hundreds of millions to billions of dollars: nation-state territory, not everyday criminals [^theblock-ecc] [^ct-ecc-cost]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are restricting code-breaking uses of their models [^claude-crypto-policy], though OpenAI now plans controlled access for vetted researchers [^openai-gpt62]. Separately, a new AI-written public paper claims a shortcut against elliptic curves in theory; experts say it is far from practical [^theblock-zhang] [^ct-zhang]. An Ethereum Foundation researcher says a stronger attack has been found, but it is unpublished and unverified [^theblock-drake]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
   "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson] and one of its supervisors says they must act \"as quickly as possible\" [^ecb-tuominen], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Saudi Arabia's new national standard says encryption must be quantum-safe, without giving a date [^sa-ncs2]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
  ],
@@ -1192,6 +1196,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "events": [
   {
+   "date": "11–21 Dec 2026",
+   "cls": "med",
+   "label": "Confirmed",
+   "topic": "AI labs",
+   "title": "OpenAI plans trusted access for cryptography researchers, after over 280 experts asked AI labs to open their models",
+   "text": "On 21 December OpenAI said it plans a pilot, \"Daybreak for Cryptography\", to give vetted researchers more access to its models for cryptography work [^openai-gpt62]. It gave no dates or entry criteria, only an interest form [^openai-gpt62] [^tc-daybreak]. Its chief executive said OpenAI wants to work with cryptographers (reported) [^thestreet-altman].\n\nOpenAI also said it has seen \"significant advances\" in its models' code-breaking abilities, and has added safeguards across its models against attacks on today's and post-quantum encryption [^openai-gpt62]. It admits these safeguards can block legitimate maths research [^openai-gpt62]. It did not name the weakness or say more about it [^openai-gpt62].\n\n**Background.** Cryptography researchers, including Turing Award winner Martin Hellman, Bruce Schneier and Dan Boneh, published a statement on 11 December asking Anthropic and OpenAI to \"change course\" on their new limits [^crypto-letter]. Other signatories include Matthew Green, Phillip Rogaway, and Joan Daemen and Vincent Rijmen, who designed AES [^crypto-letter].\n\nThey ask the labs to give the cryptography community access to state-of-the-art models under narrow safeguards against misuse [^crypto-letter]. Their argument: \"restrictions that impede defenders can give attackers an advantage\" [^crypto-letter]. The statement responds to the labs' recent limits on using their models to probe widely used cryptography (see the card on restrictions below) [^crypto-letter] [^claude-crypto-policy].\n\nThe statement launched with 42 signatories and had 161 by 12 December [^crypto-letter]. By 13 December reports put it at more than 200: one outlet counted 213 names (149 academics, 38 industry researchers, 26 students), another reported 227; these counts are reported, not checked against the list [^sulat-letter] [^coinotag-letter] [^archyde-letter]. Neither lab had publicly answered the statement by 13 December, according to these reports [^sulat-letter] [^archyde-letter]; both have said the restrictions are needed [^cryptobriefing-letter]. The statement does not name the algorithm affected or add new technical detail [^crypto-letter]. On 14 December Axios reported that neither lab responded to its request for comment on the letter [^axios-secrecy]. By that evening the count had passed 280 [^tnw-letter].",
+   "so": "**So what:** independent experts may get to check the weakness and the fixes sooner, but no date is set. Banks should keep migrating rather than wait for clarity."
+  },
+  {
    "date": "21 Dec 2026",
    "cls": "high",
    "label": "Confirmed",
@@ -1471,15 +1484,6 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "so": "**So what:** governments are now doing what supervisors ask of banks: list every use of encryption first. Expect the same request from public-sector clients and partners."
   },
   {
-   "date": "11–14 Dec 2026",
-   "cls": "med",
-   "label": "Confirmed",
-   "topic": "Research",
-   "title": "Over 280 cryptographers ask AI labs to give defenders access to their most capable models",
-   "text": "Cryptography researchers, including Turing Award winner Martin Hellman, Bruce Schneier and Dan Boneh, published a statement on 11 December asking Anthropic and OpenAI to \"change course\" on their new limits [^crypto-letter]. Other signatories include Matthew Green, Phillip Rogaway, and Joan Daemen and Vincent Rijmen, who designed AES [^crypto-letter].\n\nThey ask the labs to give the cryptography community access to state-of-the-art models under narrow safeguards against misuse [^crypto-letter]. Their argument: \"restrictions that impede defenders can give attackers an advantage\" [^crypto-letter]. The statement responds to the labs' recent limits on using their models to probe widely used cryptography (see the card on restrictions below) [^crypto-letter] [^claude-crypto-policy].\n\nThe statement launched with 42 signatories and had 161 by 12 December [^crypto-letter]. By 13 December reports put it at more than 200: one outlet counted 213 names (149 academics, 38 industry researchers, 26 students), another reported 227; these counts are reported, not checked against the list [^sulat-letter] [^coinotag-letter] [^archyde-letter]. Neither lab had publicly answered the statement by 13 December, according to these reports [^sulat-letter] [^archyde-letter]; both have said the restrictions are needed [^cryptobriefing-letter]. The statement does not name the algorithm affected or add new technical detail [^crypto-letter]. On 14 December Axios reported that neither lab responded to its request for comment on the letter [^axios-secrecy]. By that evening the count had passed 280 [^tnw-letter].",
-   "so": "**So what:** the experts who check encryption say they cannot yet see the evidence. Independent confirmation of the weakness, and of the fixes, may take longer, so banks should keep migrating rather than wait for clarity."
-  },
-  {
    "date": "11–16 Dec 2026",
    "cls": "high",
    "label": "Confirmed",
@@ -1689,6 +1693,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "OpenAI says its models' code-breaking abilities have advanced significantly. It has added safeguards against attacks on today's and post-quantum encryption, and plans trusted access for vetted researchers. No dates were given [^openai-gpt62].",
    "A senior ECB supervisor says banks must act on post-quantum encryption \"as quickly as possible\". She cited the European Commission's recommended dates of 2030 for critical services and 2035 for lower-risk uses. She set no new ECB deadline [^ecb-tuominen].",
    "Saudi Arabia's new national standard requires quantum-safe encryption for \"national entities\", and no longer accepts the P-256 or Curve25519 elliptic curves. It gives no deadline and does not name banks [^sa-ncs2].",
    "The US missed its 19 December date to propose encryption rules for government contractors; a drafting team is due to report by 20 January 2027 (reported) [^sitg-far].",
@@ -2065,7 +2070,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   {
    "date": "Open",
    "open": true,
-   "text": "Whether Anthropic and OpenAI respond to the cryptographers' call (over 280 signatories; no response to press questions by 14 December) for controlled researcher access to their models [^crypto-letter] [^tnw-letter] [^axios-secrecy]."
+   "text": "When OpenAI's \"Daybreak for Cryptography\" pilot opens and who qualifies; whether Anthropic offers similar access to researchers [^openai-gpt62] [^tc-daybreak]; and whether outside experts then confirm which encryption is affected [^crypto-letter]."
   },
   {
    "date": "Open",
@@ -4377,6 +4382,21 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    "aliases": [
     "FS-ISAC"
+   ]
+  },
+  "trusted-access": {
+   "group": "threat",
+   "title": "Trusted access (AI models for vetted researchers)",
+   "short": "Letting checked, approved researchers use AI abilities that are blocked for everyone else.",
+   "plain": "AI firms now block their models from helping to attack widely used encryption [^claude-crypto-policy] [^openai-usage]. Researchers say this also blocks defenders who need to check the weaknesses and the fixes [^crypto-letter].\n\nTrusted access is the middle way: approved people get fewer restrictions, under extra monitoring. OpenAI calls its planned cryptography pilot \"Daybreak for Cryptography\" [^openai-gpt62].",
+   "bank": "If outside experts can study the weaknesses, independent confirmation of what is affected, and of which fixes work, may come sooner. Until then, banks should keep migrating rather than wait.",
+   "deep": "On 21 December OpenAI said it had seen \"significant advances\" in its models' cryptography and code-breaking abilities [^openai-gpt62]. It has added safeguards against attacks on \"modern and post-quantum algorithms\" and secure connection protocols, and admits these can block legitimate maths research [^openai-gpt62]. It plans to \"iteratively extend trusted access\" through the pilot, with an interest form but no dates or criteria [^openai-gpt62]. Its chief executive said OpenAI wants to work with cryptographers [^thestreet-altman]. Anthropic's policy, from 8 December, applies to all customers, including vetted security researchers [^claude-crypto-policy]. Over 280 cryptographers had asked both firms for controlled access [^crypto-letter] [^tnw-letter].",
+   "related": [
+    "ai-cryptanalysis"
+   ],
+   "aliases": [
+    "Daybreak for Cryptography",
+    "trusted access"
    ]
   }
  },
@@ -7804,6 +7824,46 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "21 Dec 2026",
    "url": "https://finance.yahoo.com/economy/policy/articles/ecb-advises-keeping-cash-hand-114830281.html",
    "tag": "Secondary"
+  },
+  {
+   "id": "openai-gpt62",
+   "pub": "OpenAI",
+   "title": "Introducing GPT-6.2 Cyber and cyber-critical models in Daybreak",
+   "date": "21 Dec 2026",
+   "url": "https://openai.com/index/introducing-gpt-6-2-cyber/",
+   "tag": "Primary"
+  },
+  {
+   "id": "tc-daybreak",
+   "pub": "TechCrunch",
+   "title": "OpenAI is loosening restrictions on its models for cybersecurity pros",
+   "date": "21 Dec 2026",
+   "url": "https://techcrunch.com/2026/12/21/openai-is-loosening-restrictions-on-its-models-for-cybersecurity-pros/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "thestreet-altman",
+   "pub": "TheStreet",
+   "title": "Sam Altman wants to work with cryptographers after AI rattled Bitcoin investors",
+   "date": "22 Dec 2026",
+   "url": "https://www.thestreet.com/crypto/markets/sam-altman-wants-to-work-with-cryptographers-after-ai-rattled-bitcoin-investors",
+   "tag": "Secondary"
+  },
+  {
+   "id": "financefeeds-cb",
+   "pub": "FinanceFeeds",
+   "title": "Coinbase says 92% of its Bitcoin is now quantum-resistant",
+   "date": "22 Dec 2026",
+   "url": "https://financefeeds.com/coinbase-says-92-of-its-bitcoin-holdings-are-now-resistant-to-quantum-attacks/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "latintimes-hkma",
+   "pub": "Latin Times",
+   "title": "Hong Kong banks face a new cybersecurity review as regulators prepare for the post-quantum era",
+   "date": "21 Dec 2026",
+   "url": "https://www.latintimes.com/hong-kong-banks-cybersecurity-post-quantum-cryptography-603168",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -8887,68 +8947,50 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-21T13:37:15Z",
+   "from": "2026-12-21T19:50:51Z",
    "items": [
     {
      "tag": "Official",
-     "text": "[[nca-sa|Saudi Arabia]]'s cyber security authority has published a new encryption standard for \"national entities\". It says all cryptographic systems \"must be quantum-safe\" [^sa-ncs2]. It is dated 13 December and gives no deadline."
+     "text": "OpenAI plans a pilot, called \"Daybreak for Cryptography\", to give vetted researchers more access to its models for encryption research [^openai-gpt62]. It follows a call from over 280 cryptographers; no dates or entry criteria were given [^crypto-letter] [^tc-daybreak]."
     },
     {
      "tag": "Official",
-     "text": "The Saudi standard also drops two of the most common [[ecc|elliptic curves]], [[p-256|P-256]] and Curve25519 [^sa-ncs2]. One vendor's reading is that the usual web setting for [[hybrid|hybrid]] protection would not qualify [^sa-ncs2-tls]."
+     "text": "OpenAI also says its models' code-breaking abilities have advanced significantly. It has added safeguards against attacks on today's and post-quantum encryption, but did not name the weakness [^openai-gpt62]."
     },
     {
      "tag": "Reported",
-     "text": "The US missed its 19 December date to propose encryption rules for government contractors. A drafting team must now report by 20 January 2027 [^sitg-far]."
-    },
-    {
-     "tag": "Reported",
-     "text": "FS-ISAC, the finance industry's threat-sharing body, issued an advisory on 18 December. It asks firms to confirm that critical suppliers can meet their migration dates, and to assess alternatives if not [^sitg-weekly]."
-    },
-    {
-     "tag": "Official",
-     "text": "ECB President Christine Lagarde said on 17 December that the ECB's own post-quantum work, planned for 2030, is being brought forward. She gave no new date [^ecb-dec-qa]."
+     "text": "Coinbase, a large cryptocurrency exchange, reportedly says 92% of the Bitcoin it holds now meets its own quantum-resistance standard. The report notes this is not a full move to post-quantum encryption [^financefeeds-cb]."
     }
    ]
   },
   "day": {
    "items": [
     {
-     "when": "21 Dec",
+     "when": "21 Dec, 21:35 UTC",
      "tag": "Official",
-     "text": "A senior [[ecb|European Central Bank]] supervisor, Anneli Tuominen, says banks must act on [[pqc|post-quantum encryption]] \"as quickly as possible\" [^ecb-tuominen]. She cited the European Commission's recommended dates: 2030 at the latest for critical services, and 2035 for lower-risk ones [^ecb-tuominen]."
+     "text": "OpenAI announced new safeguards against AI-assisted attacks on encryption, and a planned trusted-access pilot for cryptography researchers [^openai-gpt62] [^tc-daybreak]."
     },
     {
-     "when": "21 Dec, 09:00 UTC",
+     "when": "21 Dec",
      "tag": "Reported",
-     "text": "CNN reports that large US banks are auditing suppliers' encryption, and that an unnamed bank executive said they will leave suppliers that fall short. Another executive said \"the digital locks are still working\" [^cnn-race]."
+     "text": "OpenAI's chief executive said AI can make the internet more secure, and that OpenAI wants to work with cryptographers [^thestreet-altman]."
     },
     {
      "when": "21 Dec",
-     "tag": "Confirmed",
-     "text": "The HKMA announced its Quantum Finance Expert Group. Members include large banks, other regulators, technology firms and 12 academics [^longbridge-qfeg]."
+     "tag": "Reported",
+     "text": "Coinbase reportedly expects to finish moving its remaining Bitcoin wallets by 19 January 2027, under its own quantum-resistance standard [^financefeeds-cb]."
     },
     {
-     "when": "21 Dec",
-     "tag": "Confirmed",
-     "text": "The HKMA said it will open its post-quantum toolkit to non-bank financial firms and their suppliers at no charge [^standard-qfeg]."
-    },
-    {
-     "when": "21 Dec",
-     "tag": "Confirmed",
-     "text": "NTT DATA, a large technology services firm, published a free spreadsheet template, in Japanese, for listing where encryption is used. It says work with financial firms helped refine it [^nttdata-pqc]."
-    },
-    {
-     "when": "21 Dec",
+     "when": "21 Dec, 15:58 UTC",
      "tag": "Unverified",
-     "text": "The HKMA has reportedly told all banks to recheck their cyber security at once, after recent attacks and data leaks. The report cites unnamed sources, and the HKMA has not confirmed the order [^unwire-hkma]."
+     "text": "A reported order from Hong Kong's banking regulator for all banks to recheck their cyber security is still not confirmed on the record. The regulator said only that it would share more on its expert group \"in due course\" [^latintimes-hkma]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-21T19:50:51Z",
-   "update": 64,
-   "v": "64-1950",
+   "recorded": "2026-12-22T09:41:04Z",
+   "update": 65,
+   "v": "65-0941",
    "voices": [
     "emma",
     "boss"
@@ -9216,8 +9258,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ],
   "note": "Examples from public sources, not endorsements or a ranking. Absence from this list says nothing about a firm's readiness."
  }
-}
-</script>
+}</script>
 
 <script>
 {
