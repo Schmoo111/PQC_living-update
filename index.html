@@ -479,15 +479,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-23T15:39:30Z",
-  "lastMaterial": "2026-12-23T11:41:48Z",
-  "update": 71,
+  "updated": "2026-12-23T17:47:28Z",
+  "lastMaterial": "2026-12-23T17:47:28Z",
+  "update": 72,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-23",
+   "title": "IOSCO reportedly issues a statement on the move to post-quantum encryption",
+   "body": "New event card on the reported IOSCO statement (single secondary source; not yet seen on IOSCO's site). What's new, known facts, rules table (new IOSCO row), watch list and risk team links updated. New explainer: IOSCO. One new source."
+  },
   {
    "date": "2026-12-23",
    "title": "Bank of Korea stability report warns AI could threaten financial encryption before quantum computers",
@@ -1230,6 +1235,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "23 Dec 2026",
    "cls": "med",
    "label": "Reported",
+   "topic": "Global regulators",
+   "title": "Global securities regulators reportedly tell firms to speed up the post-quantum move and regulators to coordinate",
+   "text": "[[iosco|IOSCO]], which brings together the world's securities and markets regulators, has issued a statement on the transition to [[pqc|post-quantum cryptography]], according to a report published on 23 December [^db-iosco-stmt]. We have not yet found the statement on IOSCO's own website, so this rests on one secondary source.\n\n**What it reportedly asks of firms.** Speed up a phased, risk-based move, with senior executives accountable [^db-iosco-stmt]. List where encryption is used, including inside suppliers' products [[inventory|(an inventory)]] [^db-iosco-stmt]. Put long-lived confidential data, critical market functions and links to other firms first [^db-iosco-stmt]. Buy replaceable, quantum-safe options when renewing long-lived systems, test before and during the move, and build in [[crypto-agility|crypto-agility]] [^db-iosco-stmt].\n\n**What it reportedly asks of regulators.** Agree priorities and timelines nationally and across borders, back compatible technical approaches, and share what they expect of firms [^db-iosco-stmt]. It points to the G7 Cyber Expert Group's January 2026 roadmap as a non-binding guide, and sets no deadline [^db-iosco-stmt].\n\nIt follows IOSCO's November report, which found most firms still at the awareness and planning stage, with little testing [^iosco].",
+   "so": "**So what:** securities, trading and market-infrastructure businesses are now in scope of the same push as banks. Expect markets supervisors to ask for milestones and progress reports, and check that your plan covers your trading and custody arms."
+  },
+  {
+   "date": "23 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
    "topic": "Central banks",
    "title": "Bank of Korea warns AI could threaten financial encryption before quantum computers, and asks for sector-wide drills",
    "text": "South Korea's central bank, the [[bok|Bank of Korea]], published its twice-yearly financial stability report on 23 December [^herald-bok-fsr]. It says advanced AI could find weaknesses in today's encryption and threaten financial security before quantum computers are available [^boannews-bok-fsr].\n\n**Why a central bank cares.** The report warns that fear alone could damage trust, even without a real break [^boannews-bok-fsr]. Customers pulling money could turn into a funding problem and disrupt payments [^herald-bok-fsr]. It says the move to [[pqc|post-quantum encryption]] is still at an early stage [^herald-bok-fsr].\n\n**What it asks for.** Firms should agree a joint contingency plan: which core services to restore first, and what to use instead [^herald-bok-fsr]. They should test it in sector-wide drills, manage the post-quantum move together, and disclose security concerns quickly and openly [^herald-bok-fsr] [^boannews-bok-fsr]. It warns that smaller firms may be the weak link [^herald-bok-fsr].\n\nThe same day, South Korea's [[fsc-kr|Financial Services Commission]] held its first sector-wide meeting on post-quantum finance [^boannews-fsc] [^wolyo-fsc]. No outcome had been reported at the time of this update. Reports come from Korean media.",
@@ -1778,6 +1792,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "IOSCO, the global body of securities regulators, has reportedly issued a statement asking firms to speed up a phased, risk-based post-quantum move and regulators to coordinate timelines. It sets no deadline; we have not yet seen it on IOSCO's site [^db-iosco-stmt].",
    "The Bank of Korea's December financial stability report warns that AI could threaten financial encryption before quantum computers do. It asks firms for a joint contingency plan, sector-wide drills and fast, open disclosure. It sets no deadline (reported) [^herald-bok-fsr] [^boannews-bok-fsr].",
    "Anthropic has published 222 cryptography research notes written by its Claude model, including post-quantum designs for Bitcoin and Zcash. They are not peer reviewed and do not disclose the December weaknesses [^gh-crypto-notes] [^aiweekly-crypto-notes] [^btcmag-crypto-notes].",
    "Leaders of the US House Financial Services and Intelligence committees, from both parties, have urged financial firms to move to post-quantum encryption \"immediately\". The letter sets no deadline and is not a rule [^house-fsc-letter] [^house-fsc-letter-pr].",
@@ -1899,6 +1914,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "G7",
     "Cyber Expert Group: coordinated roadmap for the financial sector [^g7]",
     "Published Jan 2026; phased, harmonised approach"
+   ],
+   [
+    "IOSCO (global securities regulators)",
+    "Statement: firms to speed up a phased, risk-based move; regulators to coordinate priorities and timelines (reported) [^db-iosco-stmt]",
+    "Reported 23 Dec 2026; no deadline"
    ],
    [
     "United States",
@@ -2053,6 +2073,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  ],
  "watch": [
+  {
+   "date": "Early 2027",
+   "text": "IOSCO: publication of the statement on its own website, and what its 2027 work on quantum preparedness asks of member regulators [^db-iosco-stmt] [^iosco]."
+  },
   {
    "date": "Late Dec 2026 – Jan 2027",
    "text": "South Korea: any published outcome of the Financial Services Commission's 23 December meeting, such as common standards, a phased roadmap or dates [^boannews-fsc] [^wolyo-fsc]; and whether firms act on the Bank of Korea's call for sector-wide drills [^herald-bok-fsr]."
@@ -4544,9 +4568,33 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "Bank of Korea"
    ]
+  },
+  "iosco": {
+   "group": "bank",
+   "title": "IOSCO",
+   "short": "The International Organization of Securities Commissions: the global body of securities and markets regulators.",
+   "plain": "IOSCO brings together the regulators of the world's securities and futures markets. In November 2026 it reported that most firms were still at the planning stage on post-quantum encryption [^iosco]. In December it reportedly issued a statement asking firms to speed up [^db-iosco-stmt].",
+   "bank": "IOSCO's members supervise trading, investment, custody and market infrastructure. Its statements shape what markets supervisors ask of banks' securities businesses.",
+   "deep": "IOSCO's November 2026 final report found that quantum applications in finance are early-stage, and that preparedness is mostly awareness, governance and inventories [^iosco]. It warned against \"quantum washing\": overstating quantum capabilities [^iosco].\n\nA statement reported on 23 December asks firms for executive accountability, an encryption inventory, priority for long-lived data and critical market functions, testing and crypto-agility [^db-iosco-stmt]. It asks regulators to coordinate priorities and timelines across borders, and names the G7 Cyber Expert Group roadmap as an optional reference [^db-iosco-stmt]. We have not yet seen the statement on IOSCO's own website.",
+   "related": [
+    "pqc",
+    "inventory",
+    "crypto-agility"
+   ],
+   "aliases": [
+    "IOSCO"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "db-iosco-stmt",
+   "pub": "Disruption Banking",
+   "title": "IOSCO's statement on the transition to post-quantum cryptography",
+   "date": "23 Dec 2026",
+   "url": "https://www.disruptionbanking.com/2026/12/23/ioscos-statement-on-the-transition-to-post-quantum-cryptography/",
+   "tag": "Secondary"
+  },
   {
    "id": "gh-crypto-notes",
    "pub": "Anthropic (GitHub)",
@@ -8274,6 +8322,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "US regulators' joint view of quantum risk: see pages 12, 23 and 24."
      ],
      [
+      "IOSCO: implications of quantum computing on financial markets",
+      "https://www.iosco.org/library/pubdocs/pdf/IOSCOPD833.pdf",
+      "Official",
+      "Global securities regulators' November 2026 report: readiness findings and recommended steps"
+     ],
+     [
       "FDIC request for information on IT examinations (Dec 2026)",
       "https://public-inspection.federalregister.gov/2026-24372.pdf",
       "Official",
@@ -9257,28 +9311,37 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-23T09:35:23Z",
+   "from": "2026-12-23T11:41:48Z",
    "items": [
     {
      "tag": "Reported",
-     "text": "South Korea's central bank warned on 23 December that advanced AI could threaten financial encryption before quantum computers do. Its financial stability report says fear alone could damage trust in banks [^boannews-bok-fsr] [^herald-bok-fsr]."
+     "text": "[[iosco|IOSCO]], the global body of securities regulators, has issued a statement on the move to post-quantum encryption, according to a 23 December report. We have not yet found it on IOSCO's own website, so treat details as unverified [^db-iosco-stmt]."
     },
     {
      "tag": "Reported",
-     "text": "The report asks firms for a joint contingency plan, tested in sector-wide drills, and for quick, open disclosure of security concerns. It says the post-quantum move is still at an early stage and sets no deadline [^herald-bok-fsr]."
+     "text": "The statement reportedly asks firms to speed up a phased, risk-based move, with board-level ownership, a full list of where encryption is used, and priority for long-lived secrets and critical market systems [^db-iosco-stmt]."
     },
     {
      "tag": "Reported",
-     "text": "South Korea's Financial Services Commission held its first sector-wide meeting on post-quantum finance on 23 December. No outcome had been reported at the time of this update [^boannews-fsc] [^wolyo-fsc]."
+     "text": "It also reportedly asks regulators to agree priorities and timelines across countries, and points firms to the G7 Cyber Expert Group's roadmap as an optional guide. No deadline is set [^db-iosco-stmt]."
+    },
+    {
+     "tag": "Confirmed",
+     "text": "South Korea's Financial Services Commission held its first sector-wide post-quantum meeting on 23 December. No outcome had been published by the time of this update [^boannews-fsc] [^wolyo-fsc]."
     },
     {
      "tag": "Analysis",
-     "text": "A central bank now treats loss of confidence in encryption as a financial stability risk. Expect supervisors elsewhere to ask whether crisis plans cover it [^herald-bok-fsr]."
+     "text": "Securities firms, market infrastructures and banks' trading arms now face the same message as banks: plan now, test together and report progress to supervisors [^db-iosco-stmt] [^iosco]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "23 Dec",
+     "tag": "Reported",
+     "text": "IOSCO, the global securities regulators' body, reportedly issued a statement asking firms to speed up their post-quantum move and regulators to coordinate timelines [^db-iosco-stmt]."
+    },
     {
      "when": "23 Dec",
      "tag": "Reported",
@@ -9288,23 +9351,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "22 Dec, 18:49 UTC",
      "tag": "Confirmed",
      "text": "Anthropic published 222 Claude-written cryptography research notes, including post-quantum designs for Bitcoin and Zcash; they are not peer reviewed [^gh-crypto-notes] [^btcmag-crypto-notes] [^aiweekly-crypto-notes]."
-    },
-    {
-     "when": "22 Dec",
-     "tag": "Official",
-     "text": "Leaders of the US House Financial Services and Intelligence committees urged financial firms to move to post-quantum encryption immediately [^house-fsc-letter] [^house-fsc-letter-pr]."
-    },
-    {
-     "when": "22 Dec, 16:37 UTC",
-     "tag": "Reported",
-     "text": "Bitmine announced a post-quantum alliance of crypto custodians that reportedly includes BNY and Coinbase [^yahoo-bitmine] [^bytewire-bitmine]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-23T15:39:30Z",
-   "update": 71,
-   "v": "71-1539",
+   "recorded": "2026-12-23T17:47:28Z",
+   "update": 72,
+   "v": "72-1747",
    "voices": [
     "emma",
     "boss"
