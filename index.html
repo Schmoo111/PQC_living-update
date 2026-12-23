@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-23T09:35:23Z",
-  "lastMaterial": "2026-12-23T09:35:23Z",
-  "update": 70,
+  "updated": "2026-12-23T11:41:48Z",
+  "lastMaterial": "2026-12-23T11:41:48Z",
+  "update": 71,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-23",
+   "title": "Bank of Korea stability report warns AI could threaten financial encryption before quantum computers",
+   "body": "New event card on the Bank of Korea's December financial stability report (joint contingency plans, sector-wide drills, disclosure). What's new, known facts, South Korea rules row and watch list updated. New explainer: Bank of Korea. Three new sources."
+  },
   {
    "date": "2026-12-23",
    "title": "Anthropic publishes 222 Claude-written cryptography research notes",
@@ -1221,6 +1226,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "events": [
   {
+   "date": "23 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
+   "topic": "Central banks",
+   "title": "Bank of Korea warns AI could threaten financial encryption before quantum computers, and asks for sector-wide drills",
+   "text": "South Korea's central bank, the [[bok|Bank of Korea]], published its twice-yearly financial stability report on 23 December [^herald-bok-fsr]. It says advanced AI could find weaknesses in today's encryption and threaten financial security before quantum computers are available [^boannews-bok-fsr].\n\n**Why a central bank cares.** The report warns that fear alone could damage trust, even without a real break [^boannews-bok-fsr]. Customers pulling money could turn into a funding problem and disrupt payments [^herald-bok-fsr]. It says the move to [[pqc|post-quantum encryption]] is still at an early stage [^herald-bok-fsr].\n\n**What it asks for.** Firms should agree a joint contingency plan: which core services to restore first, and what to use instead [^herald-bok-fsr]. They should test it in sector-wide drills, manage the post-quantum move together, and disclose security concerns quickly and openly [^herald-bok-fsr] [^boannews-bok-fsr]. It warns that smaller firms may be the weak link [^herald-bok-fsr].\n\nThe same day, South Korea's [[fsc-kr|Financial Services Commission]] held its first sector-wide meeting on post-quantum finance [^boannews-fsc] [^wolyo-fsc]. No outcome had been reported at the time of this update. Reports come from Korean media.",
+   "so": "**So what:** a central bank now treats loss of confidence in encryption as a stability risk. Check that your crisis plans cover a sudden loss of trust in encryption, and that you could rehearse it with other firms."
+  },
+  {
    "date": "22 Dec 2026",
    "cls": "low",
    "label": "Research",
@@ -1324,8 +1338,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "cls": "med",
    "label": "Reported",
    "topic": "Regulators",
-   "title": "South Korea calls its first sector-wide meeting on post-quantum finance; a scan compares the world's largest banks",
-   "text": "South Korea's [[fsc-kr|Financial Services Commission]], its top financial regulator, will hold a quantum security meeting on 23 December, chaired by Chairman Lee Eok-won [^boannews-fsc]. Government agencies and associations from each part of finance will attend [^boannews-fsc]. Korean media call it the first time the whole sector has discussed a joint response [^sentv-fsc].\n\n**On the agenda.** Officials are expected to discuss common standards and a shared timeline [^sentv-fsc]. Firms would first find where they use encryption, then rank systems and plan in phases [^sentv-fsc]. No decisions have been reported yet.\n\n**How large banks compare.** PostQuantumSecurity.org, a research group, scans the public websites of the world's 100 largest banks twice a month [^pqs-tracker]. On 15 December, 53 of 97 online-banking logins offered [[hybrid|hybrid post-quantum key exchange]], one more than two weeks earlier [^pqs-tracker]. None used a post-quantum [[certificates|certificate]] [^pqs-tracker].\n\nSouth Korea's five largest banks still use [[tls|TLS 1.2]] for online banking, which cannot carry the hybrid method [^sedaily-top100]. They cite older customer devices and the need to move together with linked institutions [^sedaily-top100].\n\n**Read the scan with care.** It sees only the first connection from a customer's browser [^pqs-report]. Internal systems, mobile apps and payment networks were not tested [^pqs-report]. The group also promotes its own scanning tool.",
+   "title": "South Korea holds its first sector-wide meeting on post-quantum finance; a scan compares the world's largest banks",
+   "text": "South Korea's [[fsc-kr|Financial Services Commission]], its top financial regulator, held a quantum security meeting on 23 December, chaired by Chairman Lee Eok-won [^boannews-fsc]. Government agencies and associations from each part of finance were invited [^boannews-fsc]. Korean media call it the first time the whole sector has discussed a joint response [^sentv-fsc].\n\n**On the agenda.** Officials are expected to discuss common standards and a shared timeline [^sentv-fsc]. Firms would first find where they use encryption, then rank systems and plan in phases [^sentv-fsc]. No decisions have been reported yet.\n\n**How large banks compare.** PostQuantumSecurity.org, a research group, scans the public websites of the world's 100 largest banks twice a month [^pqs-tracker]. On 15 December, 53 of 97 online-banking logins offered [[hybrid|hybrid post-quantum key exchange]], one more than two weeks earlier [^pqs-tracker]. None used a post-quantum [[certificates|certificate]] [^pqs-tracker].\n\nSouth Korea's five largest banks still use [[tls|TLS 1.2]] for online banking, which cannot carry the hybrid method [^sedaily-top100]. They cite older customer devices and the need to move together with linked institutions [^sedaily-top100].\n\n**Read the scan with care.** It sees only the first connection from a customer's browser [^pqs-report]. Internal systems, mobile apps and payment networks were not tested [^pqs-report]. The group also promotes its own scanning tool.",
    "so": "**So what:** half of the largest banks already protect the customer's first connection, so a bank that does not will increasingly stand out. Check your own login pages this week. A good result there says nothing about payments, suppliers or internal systems."
   },
   {
@@ -1763,6 +1777,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "The Bank of Korea's December financial stability report warns that AI could threaten financial encryption before quantum computers do. It asks firms for a joint contingency plan, sector-wide drills and fast, open disclosure. It sets no deadline (reported) [^herald-bok-fsr] [^boannews-bok-fsr].",
    "Anthropic has published 222 cryptography research notes written by its Claude model, including post-quantum designs for Bitcoin and Zcash. They are not peer reviewed and do not disclose the December weaknesses [^gh-crypto-notes] [^aiweekly-crypto-notes] [^btcmag-crypto-notes].",
    "Leaders of the US House Financial Services and Intelligence committees, from both parties, have urged financial firms to move to post-quantum encryption \"immediately\". The letter sets no deadline and is not a rule [^house-fsc-letter] [^house-fsc-letter-pr].",
    "Bitmine announced a post-quantum alliance of crypto custodians for Ethereum that reportedly includes BNY and Coinbase; the press release says participation may be non-binding (reported) [^yahoo-bitmine] [^bytewire-bitmine].",
@@ -1976,7 +1991,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "South Korea",
-    "The National Intelligence Service has reportedly brought forward its target for critical systems (unverified) [^kr-eweek]. Government funding pilot projects in five sectors including finance; some banks and payment firms already using or testing post-quantum cryptography (reported) [^joongang-kr]. Draft government migration guide for private companies published 9 Dec 2026 (reported) [^sedaily-kr]; [[fsc-kr|Financial Services Commission]] sector-wide meeting on 23 Dec 2026 (reported) [^boannews-fsc]",
+    "The National Intelligence Service has reportedly brought forward its target for critical systems (unverified) [^kr-eweek]. Government funding pilot projects in five sectors including finance; some banks and payment firms already using or testing post-quantum cryptography (reported) [^joongang-kr]. Draft government migration guide for private companies published 9 Dec 2026 (reported) [^sedaily-kr]; [[fsc-kr|Financial Services Commission]] sector-wide meeting held 23 Dec 2026, outcome not yet reported [^boannews-fsc]. [[bok|Bank of Korea]] stability report (23 Dec 2026) asks for joint contingency plans and sector-wide drills (reported) [^herald-bok-fsr]",
     "Critical systems by 2031, from 2035 (reported) [^kr-eweek] [^joongang-kr]"
    ],
    [
@@ -2038,8 +2053,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "watch": [
   {
-   "date": "23 Dec 2026",
-   "text": "South Korea: the Financial Services Commission's first sector-wide meeting on post-quantum finance, and whether it sets common standards or dates [^boannews-fsc] [^sentv-fsc]."
+   "date": "Late Dec 2026 – Jan 2027",
+   "text": "South Korea: any published outcome of the Financial Services Commission's 23 December meeting, such as common standards, a phased roadmap or dates [^boannews-fsc] [^wolyo-fsc]; and whether firms act on the Bank of Korea's call for sector-wide drills [^herald-bok-fsr]."
   },
   {
    "date": "Early 2027",
@@ -4379,7 +4394,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "group": "events",
    "title": "Financial Services Commission (South Korea)",
    "short": "South Korea's top financial regulator, which sets policy for banks, insurers, card firms and markets.",
-   "plain": "The commission is bringing the whole Korean financial sector together on 23 December 2026 to discuss [[pqc|post-quantum cryptography]] [^boannews-fsc]. Korean media call it the first joint discussion of its kind [^sentv-fsc].",
+   "plain": "The commission brought the whole Korean financial sector together on 23 December 2026 to discuss [[pqc|post-quantum cryptography]] [^boannews-fsc]. Korean media call it the first joint discussion of its kind [^sentv-fsc]. No outcome had been reported at the time of this update.",
    "bank": "Financial systems are linked, so one bank cannot safely change its encryption alone [^sentv-fsc]. Common standards and a shared timeline would help every firm plan, and could be a model elsewhere.",
    "deep": "The meeting is chaired by Chairman Lee Eok-won, with government agencies and industry associations [^boannews-fsc]. Expected steps are to identify the encryption in use, rank systems by importance, and move in phases [^sentv-fsc].\n\nSouth Korea aims to move its national encryption by 2035, with critical systems brought forward to about 2031 [^sentv-fsc]. A guide from the science ministry and [[kisa|KISA]] gives finance and payment systems high priority [^sentv-fsc]. The five largest banks are each running their own technical tests [^boannews-fsc].",
    "related": [
@@ -4387,7 +4402,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "pqc",
     "inventory",
     "hybrid",
-    "tls"
+    "tls",
+    "bok"
    ],
    "aliases": [
     "Financial Services Commission"
@@ -4509,6 +4525,23 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "open-weight models",
     "open-weight model"
+   ]
+  },
+  "bok": {
+   "group": "events",
+   "title": "Bank of Korea",
+   "short": "South Korea's central bank, which publishes a financial stability report twice a year.",
+   "plain": "In its December 2026 financial stability report, the Bank of Korea warned that advanced AI could threaten financial encryption before [[quantum-computer|quantum computers]] arrive [^boannews-bok-fsr]. It said fear alone could damage trust in banks [^herald-bok-fsr].",
+   "bank": "A central bank is treating loss of confidence in encryption as a financial stability risk, not only an IT problem [^herald-bok-fsr]. It asks firms to plan and rehearse together, so expect similar questions from supervisors elsewhere.",
+   "deep": "The report was released on 23 December 2026 [^herald-bok-fsr]. It says fear that encryption could be broken might trigger withdrawals, which could become a funding problem and disrupt payments [^herald-bok-fsr].\n\nIt says the move to [[pqc|post-quantum cryptography]] and controls on AI agents are both still at an early stage [^herald-bok-fsr]. It recommends a joint industry contingency plan, setting which core services to restore first and what to use instead [^herald-bok-fsr]. The plan should be tested in sector-wide drills [^herald-bok-fsr] [^boannews-bok-fsr].\n\nIt also warns that smaller firms with thinner security teams may be the system's weak link, and that reliance on a few AI suppliers is a shared risk [^herald-bok-fsr]. It asks firms to disclose security concerns quickly and openly [^herald-bok-fsr]. Reports come from Korean media; we have not seen the report itself.",
+   "related": [
+    "fsc-kr",
+    "pqc",
+    "ai-cryptanalysis",
+    "quantum-computer"
+   ],
+   "aliases": [
+    "Bank of Korea"
    ]
   }
  },
@@ -8104,6 +8137,30 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "22 Dec 2026",
    "url": "https://bytewire.news/bitmine-immersion-technologies-forms-post-quantum-institutional-alliance-ethereum",
    "tag": "Secondary"
+  },
+  {
+   "id": "herald-bok-fsr",
+   "pub": "Herald Business (Herald Corporation)",
+   "title": "1년 새 8.5배 뛴 AI 사이버 위협 지수…한은 “금융권 공동 비상계획·훈련 필요” [2026년 하반기 금융안정보고서]",
+   "date": "23 Dec 2026",
+   "url": "https://biz.heraldcorp.com/article/10978092",
+   "tag": "Secondary"
+  },
+  {
+   "id": "boannews-bok-fsr",
+   "pub": "Boan News",
+   "title": "한은 “양자 컴퓨터 상용화 전 AI가 먼저 금융 암호체계 위협”... PQC 전환 등 대응 주문",
+   "date": "23 Dec 2026",
+   "url": "https://boannews.com/news/articleView.html?idxno=148207",
+   "tag": "Secondary"
+  },
+  {
+   "id": "wolyo-fsc",
+   "pub": "Wolyo Shinmun",
+   "title": "양자내성암호 전환 단계별 로드맵 만든다…금융권 첫 공동 대응 회의",
+   "date": "20 Dec 2026",
+   "url": "https://www.wolyo.co.kr/news/articleView.html?idxno=322412",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -9199,28 +9256,33 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-23T07:42:52Z",
+   "from": "2026-12-23T09:35:23Z",
    "items": [
     {
-     "tag": "Confirmed",
-     "text": "Anthropic, one of the two AI labs that found the December weaknesses, published 222 cryptography research notes written by its Claude model on 22 December. They are on GitHub, free to reuse [^gh-crypto-notes] [^aiweekly-crypto-notes] [^btcmag-crypto-notes]."
-    },
-    {
-     "tag": "Confirmed",
-     "text": "The notes explore post-quantum designs, including a review of a proposed Bitcoin upgrade and twelve experimental quantum-resistant ledgers based on Zcash. They call themselves \"rough notes and working ideas\" and are not peer reviewed [^gh-crypto-notes] [^gh-crypto-notes-zcash] [^aiweekly-crypto-notes]."
-    },
-    {
-     "tag": "Analysis",
-     "text": "The notes do not mention or disclose the undisclosed weaknesses in encryption in use today, and Anthropic made no statement about them [^btcmag-crypto-notes] [^aiweekly-crypto-notes]. Nothing changes for a bank's plan; treat unreviewed AI-written claims with caution."
+     "tag": "Reported",
+     "text": "South Korea's central bank warned on 23 December that advanced AI could threaten financial encryption before quantum computers do. Its financial stability report says fear alone could damage trust in banks [^boannews-bok-fsr] [^herald-bok-fsr]."
     },
     {
      "tag": "Reported",
-     "text": "South Korea's Financial Services Commission was due to hold its first sector-wide quantum security meeting on 23 December. No outcome had been reported at the time of this update [^boannews-fsc] [^sentv-fsc]."
+     "text": "The report asks firms for a joint contingency plan, tested in sector-wide drills, and for quick, open disclosure of security concerns. It says the post-quantum move is still at an early stage and sets no deadline [^herald-bok-fsr]."
+    },
+    {
+     "tag": "Reported",
+     "text": "South Korea's Financial Services Commission held its first sector-wide meeting on post-quantum finance on 23 December. No outcome had been reported at the time of this update [^boannews-fsc] [^wolyo-fsc]."
+    },
+    {
+     "tag": "Analysis",
+     "text": "A central bank now treats loss of confidence in encryption as a financial stability risk. Expect supervisors elsewhere to ask whether crisis plans cover it [^herald-bok-fsr]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "23 Dec",
+     "tag": "Reported",
+     "text": "The Bank of Korea's financial stability report warned that AI could threaten financial encryption before quantum computers, and asked for sector-wide contingency drills [^herald-bok-fsr] [^boannews-bok-fsr]."
+    },
     {
      "when": "22 Dec, 18:49 UTC",
      "tag": "Confirmed",
@@ -9245,18 +9307,13 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "when": "22 Dec, 16:37 UTC",
      "tag": "Reported",
      "text": "Bitmine announced a post-quantum alliance of crypto custodians that reportedly includes BNY and Coinbase [^yahoo-bitmine] [^bytewire-bitmine]."
-    },
-    {
-     "when": "22 Dec, 14:25 UTC",
-     "tag": "Confirmed",
-     "text": "Nacha's Payments Innovation Alliance published a quantum payments FAQ urging payments firms to speed up [^nacha-faq]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-23T09:38:49Z",
-   "update": 70,
-   "v": "70-0938",
+   "recorded": "2026-12-23T11:41:48Z",
+   "update": 71,
+   "v": "71-1141",
    "voices": [
     "emma",
     "boss"
