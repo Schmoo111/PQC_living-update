@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-23T07:42:52Z",
-  "lastMaterial": "2026-12-23T07:42:52Z",
-  "update": 69,
+  "updated": "2026-12-23T09:35:23Z",
+  "lastMaterial": "2026-12-23T09:35:23Z",
+  "update": 70,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-23",
+   "title": "Anthropic publishes 222 Claude-written cryptography research notes",
+   "body": "New event card on Anthropic's crypto-notes repository (post-quantum designs for Bitcoin and Zcash; not peer reviewed; no disclosure of the December weaknesses). What's new, known facts and the trusted-access explainer updated. Five new sources."
+  },
   {
    "date": "2026-12-23",
    "title": "US House committee leaders urge financial firms to move to post-quantum encryption immediately",
@@ -1217,6 +1222,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "events": [
   {
    "date": "22 Dec 2026",
+   "cls": "low",
+   "label": "Research",
+   "topic": "AI labs",
+   "title": "Anthropic publishes 222 cryptography research notes written by its AI model",
+   "text": "On 22 December Anthropic put 222 research notes on cryptography and complexity theory on GitHub. Each is marked \"By Claude\", its AI model, and they are free to reuse [^gh-crypto-notes] [^aiweekly-crypto-notes] [^btcmag-crypto-notes].\n\n**What is in them.** One note reviews a 7 December design for upgrading Bitcoin's signatures, including [[hash-sigs|hash-based]] post-quantum backup keys [^btcmag-crypto-notes]. Another explores replacing the [[ecc|elliptic curves]] in Zcash, a privacy-focused cryptocurrency, with hash- and [[lattices|lattice-based]] methods, across twelve experimental designs [^gh-crypto-notes-zcash] [^cn-zcash-notes].\n\n**Caveats.** The repository describes \"rough notes and working ideas\", offered \"as is\" [^gh-crypto-notes]. The claimed proofs have not been peer reviewed [^aiweekly-crypto-notes]. The notes do not mention the weaknesses in encryption in use today that Anthropic says it found earlier, and Anthropic made no public statement with the release [^btcmag-crypto-notes] [^aiweekly-crypto-notes].",
+   "so": "**So what:** this is research, not a warning or a fix, and it changes nothing in a bank's plan. It shows AI labs can now produce cryptography research in volume; banks should rely on reviewed standards, not unreviewed AI-written claims."
+  },
+  {
+   "date": "22 Dec 2026",
    "cls": "high",
    "label": "Confirmed",
    "topic": "Lawmakers",
@@ -1749,6 +1763,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "Anthropic has published 222 cryptography research notes written by its Claude model, including post-quantum designs for Bitcoin and Zcash. They are not peer reviewed and do not disclose the December weaknesses [^gh-crypto-notes] [^aiweekly-crypto-notes] [^btcmag-crypto-notes].",
    "Leaders of the US House Financial Services and Intelligence committees, from both parties, have urged financial firms to move to post-quantum encryption \"immediately\". The letter sets no deadline and is not a rule [^house-fsc-letter] [^house-fsc-letter-pr].",
    "Bitmine announced a post-quantum alliance of crypto custodians for Ethereum that reportedly includes BNY and Coinbase; the press release says participation may be non-binding (reported) [^yahoo-bitmine] [^bytewire-bitmine].",
    "Meta says it will finish its planned post-quantum protections by the end of 2027, citing AI-assisted code-breaking; WhatsApp has begun hybrid post-quantum protection for one-to-one chats (reported) [^cyberinsider-meta].",
@@ -4455,7 +4470,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "Letting checked, approved researchers use AI abilities that are blocked for everyone else.",
    "plain": "AI firms now block their models from helping to attack widely used encryption [^claude-crypto-policy] [^openai-usage]. Researchers say this also blocks defenders who need to check the weaknesses and the fixes [^crypto-letter].\n\nTrusted access is the middle way: approved people get fewer restrictions, under extra monitoring. OpenAI calls its planned cryptography pilot \"Daybreak for Cryptography\" [^openai-gpt62].",
    "bank": "If outside experts can study the weaknesses, independent confirmation of what is affected, and of which fixes work, may come sooner. Until then, banks should keep migrating rather than wait.",
-   "deep": "On 21 December OpenAI said it had seen \"significant advances\" in its models' cryptography and code-breaking abilities [^openai-gpt62]. It has added safeguards against attacks on \"modern and post-quantum algorithms\" and secure connection protocols, and admits these can block legitimate maths research [^openai-gpt62]. It plans to \"iteratively extend trusted access\" through the pilot, with an interest form but no dates or criteria [^openai-gpt62]. Its chief executive said OpenAI wants to work with cryptographers [^thestreet-altman]. Anthropic's policy, from 8 December, applies to all customers, including vetted security researchers [^claude-crypto-policy]. Over 280 cryptographers had asked both firms for controlled access [^crypto-letter] [^tnw-letter].",
+   "deep": "On 21 December OpenAI said it had seen \"significant advances\" in its models' cryptography and code-breaking abilities [^openai-gpt62]. It has added safeguards against attacks on \"modern and post-quantum algorithms\" and secure connection protocols, and admits these can block legitimate maths research [^openai-gpt62]. It plans to \"iteratively extend trusted access\" through the pilot, with an interest form but no dates or criteria [^openai-gpt62]. Its chief executive said OpenAI wants to work with cryptographers [^thestreet-altman]. Anthropic's policy, from 8 December, applies to all customers, including vetted security researchers [^claude-crypto-policy]. Over 280 cryptographers had asked both firms for controlled access [^crypto-letter] [^tnw-letter]. On 22 December Anthropic separately published 222 cryptography research notes written by Claude, open for anyone to read; they do not cover the undisclosed weaknesses [^gh-crypto-notes] [^aiweekly-crypto-notes].",
    "related": [
     "ai-cryptanalysis"
    ],
@@ -4498,6 +4513,46 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  },
  "sources": [
+  {
+   "id": "gh-crypto-notes",
+   "pub": "Anthropic (GitHub)",
+   "title": "anthropics/crypto-notes",
+   "date": "22 Dec 2026",
+   "url": "https://github.com/anthropics/crypto-notes",
+   "tag": "Primary"
+  },
+  {
+   "id": "gh-crypto-notes-zcash",
+   "pub": "Anthropic (GitHub)",
+   "title": "Exploring post-quantum cryptography through Zcash (note 000012)",
+   "date": "22 Dec 2026",
+   "url": "https://github.com/anthropics/crypto-notes/blob/main/notes/000012-pq-zcash/README.md",
+   "tag": "Primary"
+  },
+  {
+   "id": "btcmag-crypto-notes",
+   "pub": "Bitcoin Magazine",
+   "title": "Anthropic's Claude Publishes Notes Reviewing Bitcoin's Proposed Quantum Cryptography Upgrade",
+   "date": "22 Dec 2026",
+   "url": "https://bitcoinmagazine.com/news/anthropics-claude-publishes-notes",
+   "tag": "Secondary"
+  },
+  {
+   "id": "aiweekly-crypto-notes",
+   "pub": "AI Weekly",
+   "title": "Anthropic Posts 222 Claude-Authored Crypto Notes to GitHub",
+   "date": "22 Dec 2026",
+   "url": "https://aiweekly.co/alerts/anthropic-posts-222-claude-authored-crypto-notes-to-github",
+   "tag": "Secondary"
+  },
+  {
+   "id": "cn-zcash-notes",
+   "pub": "crypto.news",
+   "title": "Zcash price rallies 18% after Anthropic praises its cryptography",
+   "date": "23 Dec 2026",
+   "url": "https://crypto.news/zcash-price-rally-anthropic-quantum-research",
+   "tag": "Secondary"
+  },
   {
    "id": "house-fsc-letter-pr",
    "pub": "US House Financial Services Committee",
@@ -9144,19 +9199,19 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-22T19:34:35Z",
+   "from": "2026-12-23T07:42:52Z",
    "items": [
     {
-     "tag": "Official",
-     "text": "The leaders of two US House of Representatives committees, from both parties, wrote to financial firms on 22 December. They urge them to \"immediately transition to post-quantum cryptography\", calling it \"a no-fail mission\" for the economy and national security [^house-fsc-letter] [^house-fsc-letter-pr]."
+     "tag": "Confirmed",
+     "text": "Anthropic, one of the two AI labs that found the December weaknesses, published 222 cryptography research notes written by its Claude model on 22 December. They are on GitHub, free to reuse [^gh-crypto-notes] [^aiweekly-crypto-notes] [^btcmag-crypto-notes]."
     },
     {
      "tag": "Confirmed",
-     "text": "The letter cites fast-improving frontier AI and criminals' use of [[open-weight|openly available AI models]]. It sets no deadline, and asks firms to report the obstacles they face so the government can help [^house-fsc-letter] [^house-fsc-letter-pr]."
+     "text": "The notes explore post-quantum designs, including a review of a proposed Bitcoin upgrade and twelve experimental quantum-resistant ledgers based on Zcash. They call themselves \"rough notes and working ideas\" and are not peer reviewed [^gh-crypto-notes] [^gh-crypto-notes-zcash] [^aiweekly-crypto-notes]."
     },
     {
      "tag": "Analysis",
-     "text": "Congress does not supervise banks, but the letter went to 48 industry groups, including the American Bankers Association, The Clearing House, Nacha and DTCC. Expect boards and trade bodies to be asked what they are doing [^house-fsc-letter] [^bitcoincom-house]."
+     "text": "The notes do not mention or disclose the undisclosed weaknesses in encryption in use today, and Anthropic made no statement about them [^btcmag-crypto-notes] [^aiweekly-crypto-notes]. Nothing changes for a bank's plan; treat unreviewed AI-written claims with caution."
     },
     {
      "tag": "Reported",
@@ -9166,6 +9221,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   "day": {
    "items": [
+    {
+     "when": "22 Dec, 18:49 UTC",
+     "tag": "Confirmed",
+     "text": "Anthropic published 222 Claude-written cryptography research notes, including post-quantum designs for Bitcoin and Zcash; they are not peer reviewed [^gh-crypto-notes] [^btcmag-crypto-notes] [^aiweekly-crypto-notes]."
+    },
     {
      "when": "22 Dec",
      "tag": "Official",
@@ -9194,9 +9254,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   },
   "audio": {
-   "recorded": "2026-12-23T07:42:52Z",
-   "update": 69,
-   "v": "69-0742",
+   "recorded": "2026-12-23T09:38:49Z",
+   "update": 70,
+   "v": "70-0938",
    "voices": [
     "emma",
     "boss"
