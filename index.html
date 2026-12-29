@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-28T19:39:18Z",
-  "lastMaterial": "2026-12-28T09:36:01Z",
-  "update": 80,
+  "updated": "2026-12-29T07:39:48Z",
+  "lastMaterial": "2026-12-29T07:39:48Z",
+  "update": 81,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-29",
+   "title": "Reuters: banks shift technology budgets to cyber defence; Thales expects HSM replacement cycle",
+   "body": "What's new rewritten around Reuters' 28 Dec report on US and European banks' cyber spending (JPMorgan's mid-2027 aim, FCA workload quote), Thales' HSM replacement comments and WhatsApp's wider post-quantum rollout. New top event card; HSM solution watch note, vendor and board team steps updated. Four new sources."
+  },
   {
    "date": "2026-12-28",
    "title": "Reuters: China's largest banks raise 2027 cyber budgets and test post-quantum encryption",
@@ -1270,6 +1275,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "28 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
+   "topic": "Banks",
+   "title": "Banks reportedly move technology money into cyber defence; a key-vault maker expects years of replacements",
+   "text": "Reuters reports that banks in the US and Europe are redirecting technology budgets and staff towards cyber defence, as AI makes attacks easier [^reuters-banks-cyber]. Bank of America spends about $1 billion a year on cyber security, out of a $14 billion technology budget [^reuters-banks-cyber].\n\n**Bank bosses.** KeyCorp's chief executive called cyber the top risk to financial services and said its security chief has an unlimited budget; other projects may pause [^reuters-banks-cyber2]. Zions' chief executive called it \"the one place there's just kind of an open checkbook\" [^reuters-banks-cyber2].\n\n**Post-quantum.** JPMorgan's chief executive reportedly told other bank bosses it aims to be ready for [[pqc|post-quantum encryption]] by mid-2027 [^reuters-banks-cyber]. A UK Financial Conduct Authority official is quoted saying cyber teams face \"at least a tripling of workload\" [^reuters-banks-cyber]. One European banker estimated cyber teams could grow by 10% to 30% [^reuters-banks-cyber].\n\n**Key vaults.** Separately, Thales told Bloomberg that [[hsm|hardware security modules]] face a three-to-four-year replacement cycle. Some can take post-quantum algorithms through a software update; others must be replaced [^tnw-thales-hsm]. This is a supplier's view of its own market.",
+   "so": "**So what:** peers are funding cyber and post-quantum work by pausing other projects. Check now which of your key vaults can be upgraded and which must be bought, because replacement takes years."
+  },
   {
    "date": "28 Dec 2026",
    "cls": "med",
@@ -8652,6 +8666,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "27 Dec 2026",
    "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography",
    "tag": "Secondary"
+  },
+  {
+   "id": "reuters-banks-cyber",
+   "pub": "Reuters (via bdnews24)",
+   "title": "Banks' new No. 1 priority: Keeping hackers out, whatever it costs",
+   "date": "28 Dec 2026",
+   "url": "https://bdnews24.com/business/fwar23egtc",
+   "tag": "Secondary"
+  },
+  {
+   "id": "reuters-banks-cyber2",
+   "pub": "Reuters (via Investing.com)",
+   "title": "Global banks focusing tech resources on cyber defenses as AI fuels hacking threats",
+   "date": "28 Dec 2026",
+   "url": "https://www.investing.com/news/stock-market-news/global-banks-focusing-tech-resources-oncyber-defenses-as-ai-fuels-hacking-threats-5104355",
+   "tag": "Secondary"
+  },
+  {
+   "id": "tnw-thales-hsm",
+   "pub": "The Next Web (citing Bloomberg)",
+   "title": "Thales expects quantum fears to drive years of encryption hardware sales",
+   "date": "28 Dec 2026",
+   "url": "https://thenextweb.com/news/thales-quantum-safe-hardware-security-modules-refresh-cycle",
+   "tag": "Secondary"
+  },
+  {
+   "id": "9to5-whatsapp-pq",
+   "pub": "9to5Mac (citing WABetaInfo)",
+   "title": "WhatsApp is bringing post-quantum protection to iPhone users",
+   "date": "28 Dec 2026",
+   "url": "https://9to5mac.com/2026/12/28/whatsapp-is-bringing-post-quantum-protection-to-iphone-users",
+   "tag": "Secondary"
   }
  ],
  "teams": {
@@ -8667,7 +8713,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Ask for a dated plan: inventory by 2027–28, critical systems by 2030–31 [^ncsc].",
      "Size funding against the industry estimate of $12–25bn [^pymnts].",
      "Ask management how the bank would respond if the affected algorithm were named tomorrow, and how fast it could switch; the Bank of England's industry council is now working on this ability [^boe-src].",
-     "Check that quantum risk has reached the board itself. In a Danish survey, fewer than a third of financial firms had dealt with it at that level [^dfsa-pr]."
+     "Check that quantum risk has reached the board itself. In a Danish survey, fewer than a third of financial firms had dealt with it at that level [^dfsa-pr].",
+     "Expect cyber and post-quantum work to compete for the same money and people. Some US banks report pausing other projects to fund cyber defence [^reuters-banks-cyber2]."
     ],
     "links": [
      [
@@ -9145,6 +9192,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Add PQC questions to vendor due diligence and renewals.",
      "Require dated roadmaps for ML-KEM, ML-DSA and hybrid support.",
      "Ask critical suppliers whether they could support a mid-2027 date for priority systems. A large US bank is reportedly working with its vendors towards 1 July 2027, so supplier capacity may be squeezed [^reuters-jpm-july].",
+     "Ask each [[hsm|HSM]] supplier which of your models can take post-quantum algorithms by software update and which must be replaced, with lead times. One large maker expects replacements to run three to four years [^tnw-thales-hsm].",
      "Ask large platform suppliers to confirm which of your products fall within their new dates. Microsoft now targets the end of 2027 for critical products, with an updated plan due in late January [^ms-accel].",
      "Ask IT service suppliers for phased dates like Fujitsu's (network traffic 2027, stored data 2028, certificates 2029), and which of your products fall in each phase [^fujitsu-pqc-roadmap].",
      "Separate advisory offers from product commitments. Core banking and payment suppliers have begun selling post-quantum services, but without dates for their own platforms [^fiserv-pqc]. Ask for both.",
@@ -9537,7 +9585,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "one": "The vaults for the most important keys now support the new algorithms; certification is catching up.",
     "what": "Generate and use ML-KEM, ML-DSA and LMS keys inside protected hardware.",
     "for": "CA keys, code signing, payment and data-protection keys.",
-    "watch": "Algorithm certification (CAVP) is not the same as full FIPS 140-3 module validation, which most mainstream HSMs still await [^enc-hsm]. ML-DSA signing costs roughly 5x ECDSA [^enc-hsm2]. One analyst counted six HSMs with approved post-quantum support in early December [^hurst-fips].",
+    "watch": "Algorithm certification (CAVP) is not the same as full FIPS 140-3 module validation, which most mainstream HSMs still await [^enc-hsm]. ML-DSA signing costs roughly 5x ECDSA [^enc-hsm2]. One analyst counted six HSMs with approved post-quantum support in early December [^hurst-fips]. Thales expects a three-to-four-year replacement cycle: some units can be upgraded by software, others must be replaced [^tnw-thales-hsm].",
     "ex": [
      [
       "Entrust nShield 5 firmware 13.8: ML-DSA, ML-KEM and SLH-DSA [^entrust]",
@@ -9770,49 +9818,58 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-28T07:39:15Z",
+   "from": "2026-12-28T09:36:01Z",
    "items": [
     {
      "tag": "Reported",
-     "text": "Three of China's largest state-owned banks plan to raise cyber security spending by about 10% to 15% in 2027, citing fears of AI-assisted hacking, Reuters reports from unnamed sources [^reuters-cn-banks]."
+     "text": "Reuters reports that banks in the US and Europe are moving technology money and staff into cyber defence as AI makes hacking easier [^reuters-banks-cyber]. KeyCorp's chief executive said its security chief has an unlimited budget, and other projects may pause [^reuters-banks-cyber2]."
     },
     {
      "tag": "Reported",
-     "text": "The banks plan to upgrade their encryption and test [[pqc|post-quantum encryption]]. For one large bank, the move is likely to cost over 50 million yuan (about $7 million) a year [^reuters-cn-banks]."
+     "text": "The same report says JPMorgan's chief executive recently told other bank bosses it aims to be ready for [[pqc|post-quantum encryption]] by the middle of 2027 [^reuters-banks-cyber]. This matches earlier reports, but has not been confirmed by the bank."
     },
     {
      "tag": "Reported",
-     "text": "At least four Chinese lenders have issued post-quantum purchasing notices since October, and the UnionPay card network has asked suppliers for a quantum-resistant payment terminal prototype [^reuters-cn-banks]."
+     "text": "A UK Financial Conduct Authority official is quoted saying cyber security teams face \"at least a tripling of workload\" [^reuters-banks-cyber] [^reuters-banks-cyber2]. When and where she said it is not stated."
     },
     {
-     "tag": "Analysis",
-     "text": "China has not yet finalised its own post-quantum standards, and most banks there are not expected to move before 2028. All details come from one news agency's unnamed sources, so treat them as unverified [^reuters-cn-banks]."
+     "tag": "Reported",
+     "text": "Thales, a large maker of [[hsm|hardware security modules]] (the vaults that hold banks' most important keys), expects a three-to-four-year replacement cycle. Some units can be upgraded by software; others must be replaced [^tnw-thales-hsm]. This is a supplier's own view, from one interview."
+    },
+    {
+     "tag": "Reported",
+     "text": "WhatsApp is widening post-quantum protection for one-to-one chats, now reaching iPhone users, with some group chats starting and calls to follow [^9to5-whatsapp-pq]."
     }
    ]
   },
   "day": {
    "items": [
     {
+     "when": "28 Dec, 17:59 UTC",
+     "tag": "Reported",
+     "text": "Thales says many hardware security modules will need upgrading or replacing over three to four years, because of quantum fears [^tnw-thales-hsm]."
+    },
+    {
+     "when": "28 Dec",
+     "tag": "Reported",
+     "text": "Reuters reports US and European banks are shifting technology budgets to cyber defence; JPMorgan reportedly aims to be post-quantum ready by mid-2027 [^reuters-banks-cyber] [^reuters-banks-cyber2]."
+    },
+    {
+     "when": "28 Dec",
+     "tag": "Reported",
+     "text": "WhatsApp's post-quantum protection for chats reaches more users, including on iPhone [^9to5-whatsapp-pq]."
+    },
+    {
      "when": "28 Dec",
      "tag": "Reported",
      "text": "Reuters reports that China's largest banks will raise cyber security budgets in 2027 and are testing post-quantum encryption, because of AI hacking fears [^reuters-cn-banks]."
-    },
-    {
-     "when": "28 Dec, 06:16 UTC",
-     "tag": "Reported",
-     "text": "South Korea's financial regulator announces a compulsory post-quantum plan for large financial firms, starting with online banking and card payments [^sedaily-fsc-plan] [^khan-fsc-plan] [^joongang-fsc-plan]."
-    },
-    {
-     "when": "27 Dec",
-     "tag": "Reported",
-     "text": "Google DeepMind starts blocking its newest Gemini models from helping to break widely used encryption, and will tighten its usage rules to match [^tc-gemini] [^officechai-gemini] [^factum-gemini]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-28T09:36:01Z",
-   "update": 80,
-   "v": "80-0936",
+   "recorded": "2026-12-29T07:42:39Z",
+   "update": 81,
+   "v": "81-0742",
    "voices": [
     "emma",
     "boss"
