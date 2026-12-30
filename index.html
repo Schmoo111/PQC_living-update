@@ -474,19 +474,25 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   <div class="dbody" id="dbody"></div>
 </aside>
 
-<script type="application/json" id="data">{
+<script type="application/json" id="data">
+{
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-30T13:39:26Z",
-  "lastMaterial": "2026-12-30T07:34:40Z",
-  "update": 82,
+  "updated": "2026-12-30T15:34:03Z",
+  "lastMaterial": "2026-12-30T15:34:03Z",
+  "update": 83,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-30",
+   "title": "Bloomberg: Huntington and PNC accelerate; BCG cost estimate; HTX roadmap",
+   "body": "What's new rewritten around Bloomberg's 30 Dec report (via republished summary) on Huntington's 2027 target, PNC's key switch and BCG's cost estimate, plus HTX's post-quantum roadmap. New top event card and peers row. Two new sources."
+  },
   {
    "date": "2026-12-30",
    "title": "Israel quantum sandbox for finance; Ethereum post-quantum test network",
@@ -1280,6 +1286,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "30 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
+   "topic": "Banks",
+   "title": "Two more US banks reportedly bring post-quantum work forward; consultants put a price on the move",
+   "text": "Bloomberg reports that Huntington moved its post-quantum readiness target from 2028 to 2027, and that PNC has switched about half its encryption keys [^wscn-bbg-pqc]. We could not open Bloomberg's article; these details come from a republished summary and are unverified [^wscn-bbg-pqc].\n\n**Cost.** A Boston Consulting Group estimate puts the move at 2.5% to 5% of a firm's yearly technology budget [^wscn-bbg-pqc]. For a $1 billion budget, that is about $25 million if started early and up to $50 million if delayed [^wscn-bbg-pqc]. Speeding up the whole banking sector's move is put at about $25 billion [^wscn-bbg-pqc].\n\n**Demand for help.** The chief executive of a company that sells encryption discovery tools said it now makes in a week the sales it used to make in a quarter [^wscn-bbg-pqc]. This is a supplier describing its own market.\n\n**Crypto exchanges.** Separately, the exchange HTX set dates for [[hybrid|hybrid key exchange]] on its website, app and interfaces in early 2027, and for moving its Bitcoin reserves to addresses whose keys have never been exposed [^htx-pq].",
+   "so": "**So what:** banks of every size are now publicly moving their dates to 2027. Starting late reportedly costs more, so a budget line and a supplier booking made now are cheaper than one made in a rush."
+  },
   {
    "date": "29 Dec 2026",
    "cls": "low",
@@ -4877,6 +4892,22 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  },
  "sources": [
+  {
+   "id": "wscn-bbg-pqc",
+   "pub": "Wallstreetcn, via Longbridge (summarising Bloomberg)",
+   "title": "AI Sounds Alarm for Global Encryption Systems! Post-Quantum Cryptography Migration Wave Hits, Consulting Orders Surge",
+   "date": "30 Dec 2026",
+   "url": "https://longbridge.com/en/news/310075233",
+   "tag": "Secondary"
+  },
+  {
+   "id": "htx-pq",
+   "pub": "HTX (press release, GlobeNewswire)",
+   "title": "HTX Unveils Post-Quantum Security Roadmap, Sets Key Targets for 2027",
+   "date": "30 Dec 2026",
+   "url": "https://www.globenewswire.com/news-release/2026/12/30/3428413/0/en/htx-unveils-post-quantum-security-roadmap-sets-key-targets-for-2027.html",
+   "tag": "Primary"
+  },
   {
    "id": "tqi-il-sandbox",
    "pub": "The Quantum Insider",
@@ -9876,31 +9907,45 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-29T07:39:48Z",
+   "from": "2026-12-30T07:34:40Z",
    "items": [
     {
      "tag": "Reported",
-     "text": "Israel's central bank and its Innovation Authority, the government's technology funding agency, have opened a joint \"sandbox\" where companies can test quantum technologies on the Bank of Israel's systems using made-up financial data [^tqi-il-sandbox] [^qcr-il-sandbox]. One of its two tracks covers [[pqc|post-quantum encryption]] and [[qkd|quantum key distribution]] for payments, digital signatures and identity checks [^qcr-il-sandbox]. A Bank of Israel official said preparation for quantum threats \"must begin now\" [^tqi-il-sandbox]."
+     "text": "Bloomberg reports that two more US banks have brought their post-quantum work forward, according to a summary republished on 30 December [^wscn-bbg-pqc]. Huntington reportedly moved its readiness target from 2028 to 2027, and PNC has reportedly switched about half its encryption keys to [[pqc|post-quantum cryptography]] [^wscn-bbg-pqc]. We could not open Bloomberg's original, so treat the details as unverified."
     },
     {
      "tag": "Reported",
-     "text": "Ethereum developers launched a second test network for post-quantum signatures on 28 December, with eight software teams taking part [^ct-orb-devnet]. It uses simulated money only and does not touch the live network; it tests replacing validators' signatures with [[hash-sigs|hash-based signatures]] [^ct-orb-devnet]."
+     "text": "The same report quotes a Boston Consulting Group estimate that the move costs 2.5% to 5% of a firm's yearly technology budget, more if started late [^wscn-bbg-pqc]. Speeding up the whole banking sector's move is put at about $25 billion, and one discovery-tool maker says demand has jumped sharply [^wscn-bbg-pqc]."
+    },
+    {
+     "tag": "Confirmed",
+     "text": "HTX, a large cryptocurrency exchange, published a post-quantum plan: [[hybrid|hybrid key exchange]] on its website, app and interfaces in early 2027, and moving its Bitcoin reserves to safer addresses by late March [^htx-pq]. It says there is no public evidence that quantum computers can yet break Bitcoin's or Ethereum's signatures [^htx-pq]."
     }
    ]
   },
   "day": {
    "items": [
     {
-     "when": "",
+     "when": "30 Dec, 12:05 UTC",
+     "tag": "Reported",
+     "text": "Bloomberg reports that two more US banks have brought their post-quantum work forward, according to a summary republished on 30 December [^wscn-bbg-pqc]. Huntington reportedly moved its readiness target from 2028 to 2027, and PNC has reportedly switched about half its encryption keys to [[pqc|post-quantum cryptography]] [^wscn-bbg-pqc]. We could not open Bloomberg's original, so treat the details as unverified."
+    },
+    {
+     "when": "30 Dec, 12:05 UTC",
+     "tag": "Reported",
+     "text": "The same report quotes a Boston Consulting Group estimate that the move costs 2.5% to 5% of a firm's yearly technology budget, more if started late [^wscn-bbg-pqc]. Speeding up the whole banking sector's move is put at about $25 billion, and one discovery-tool maker says demand has jumped sharply [^wscn-bbg-pqc]."
+    },
+    {
+     "when": "30 Dec, 11:08 UTC",
      "tag": "Confirmed",
-     "text": "No new official statements in the last 24 hours."
+     "text": "HTX, a large cryptocurrency exchange, published a post-quantum plan: [[hybrid|hybrid key exchange]] on its website, app and interfaces in early 2027, and moving its Bitcoin reserves to safer addresses by late March [^htx-pq]. It says there is no public evidence that quantum computers can yet break Bitcoin's or Ethereum's signatures [^htx-pq]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-30T09:46:59Z",
-   "update": 82,
-   "v": "82-0946",
+   "recorded": "2026-12-30T15:37:25Z",
+   "update": 83,
+   "v": "83-1537",
    "voices": [
     "emma",
     "boss"
@@ -10091,6 +10136,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "Dec 2026 (reported)"
    ],
    [
+    "Huntington and PNC",
+    "Huntington reportedly moved its post-quantum readiness target from 2028 to 2027; PNC has reportedly switched about half its encryption keys [^wscn-bbg-pqc].",
+    "Dec 2026 (reported, unverified)"
+   ],
+   [
     "Banco Santander and BBVA",
     "Founding members of Europol's Quantum Safe Financial Forum [^bbva-2024] [^santander-2025]. Santander expects quantum threats within 10–15 years [^santander-2025].",
     "Apr 2024 – Feb 2025"
@@ -10168,7 +10218,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ],
   "note": "Examples from public sources, not endorsements or a ranking. Absence from this list says nothing about a firm's readiness."
  }
-}</script>
+}
+</script>
 
 <script>
 {
