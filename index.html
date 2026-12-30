@@ -474,20 +474,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   <div class="dbody" id="dbody"></div>
 </aside>
 
-<script type="application/json" id="data">
-{
+<script type="application/json" id="data">{
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-29T19:35:36Z",
-  "lastMaterial": "2026-12-29T07:39:48Z",
-  "update": 81,
+  "updated": "2026-12-30T07:34:40Z",
+  "lastMaterial": "2026-12-30T07:34:40Z",
+  "update": 82,
   "level": "Accelerate",
   "levelNote": "No live break",
   "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-30",
+   "title": "Israel quantum sandbox for finance; Ethereum post-quantum test network",
+   "body": "What's new rewritten around the Bank of Israel and Innovation Authority quantum sandbox (29 Dec) and Ethereum's second post-quantum devnet. New top event card, Israel rules row, watch item and Bank of Israel explainer. Three new sources."
+  },
   {
    "date": "2026-12-29",
    "title": "Reuters: banks shift technology budgets to cyber defence; Thales expects HSM replacement cycle",
@@ -1276,6 +1280,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "29 Dec 2026",
+   "cls": "low",
+   "label": "Reported",
+   "topic": "Regulators",
+   "title": "Israel's central bank opens a quantum test environment for finance, with a post-quantum track",
+   "text": "Israel's central bank and its Innovation Authority, the government's technology funding agency, have opened a joint \"sandbox\" where companies can test quantum technologies on the Bank of Israel's systems using made-up financial data [^tqi-il-sandbox] [^qcr-il-sandbox]. One of its two tracks covers [[pqc|post-quantum encryption]] and [[qkd|quantum key distribution]] for payments, digital signatures and identity checks [^qcr-il-sandbox].\n\n**How it works.** The second track covers using quantum computers for financial problems such as liquidity management [^tqi-il-sandbox]. Israeli technology companies, especially start-ups, can apply to run pilots at the Bank of Israel or at another approved test site [^tqi-il-sandbox]. The sandbox also aims to find where banking rules may need to change [^qcr-il-sandbox].\n\n**What was said.** Yoram Cohen of the Bank of Israel said preparations for quantum threats \"must begin now\" [^tqi-il-sandbox]. No application deadline was reported, and we did not find the official announcement itself; both reports rely on the joint press release [^tqi-il-sandbox] [^qcr-il-sandbox].\n\n**Background.** Israel's banks already work under a January 2025 Bank of Israel directive on quantum readiness [^ynet-incd].",
+   "so": "**So what:** a central bank is offering its own systems for testing post-quantum products. Banks can watch which payment and signature products come through such sandboxes, and ask their own suppliers for similar test evidence."
+  },
   {
    "date": "28 Dec 2026",
    "cls": "med",
@@ -2166,7 +2179,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "Israel",
-    "National Cyber Directorate, 6 Dec 2026: speed up the move; guidance due in coming weeks [^toi-incd]; Bank of Israel directive of January 2025 for banks [^ynet-incd]",
+    "National Cyber Directorate, 6 Dec 2026: speed up the move; guidance due in coming weeks [^toi-incd]; Bank of Israel directive of January 2025 for banks [^ynet-incd]; Bank of Israel and Innovation Authority quantum sandbox for finance, with a post-quantum track, launched 29 Dec 2026 (reported) [^tqi-il-sandbox]",
     "Banks: preliminary readiness plans by January 2026, reviewed at least every two years [^ynet-incd]"
    ],
    [
@@ -2212,6 +2225,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  ],
  "watch": [
+  {
+   "date": "2027",
+   "text": "Israel: which companies join the Bank of Israel's quantum sandbox, what its post-quantum pilots test, and which banking rules it says need to change [^tqi-il-sandbox] [^qcr-il-sandbox]."
+  },
   {
    "date": "2027",
    "text": "China: whether it finalises its own post-quantum standards, and whether its largest banks move from trials to roll-out, as Reuters reports some may in 2027 [^reuters-cn-banks]."
@@ -4841,9 +4858,49 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "Public Service Commission"
    ]
+  },
+  "boi": {
+   "group": "events",
+   "title": "Bank of Israel",
+   "short": "Israel's central bank, which also supervises its banks.",
+   "plain": "The Bank of Israel sets monetary policy and supervises Israeli banks. In December 2026 it opened a quantum test environment for finance with Israel's Innovation Authority, including a [[pqc|post-quantum]] track [^tqi-il-sandbox].",
+   "bank": "It already requires Israeli banks to prepare for quantum risks under a January 2025 directive [^ynet-incd]. Its sandbox is a place where post-quantum products for payments and signatures may be tested.",
+   "deep": "The sandbox, launched on 29 December 2026, has two tracks: protecting the financial system against quantum threats with post-quantum encryption and [[qkd|quantum key distribution]], and using quantum computing for financial problems [^tqi-il-sandbox] [^qcr-il-sandbox]. The Bank provides synthetic financial data and a secure test interface [^qcr-il-sandbox].\n\nIn the same month, Israel's National Cyber Directorate said the move to new encryption must speed up [^toi-incd].",
+   "related": [
+    "pqc",
+    "qkd",
+    "hash-sigs"
+   ],
+   "aliases": [
+    "Bank of Israel"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "tqi-il-sandbox",
+   "pub": "The Quantum Insider",
+   "title": "Israel Launches Regulatory Sandbox for Quantum Technologies in Finance",
+   "date": "29 Dec 2026",
+   "url": "https://thequantuminsider.com/2026/12/29/israel-launches-regulatory-sandbox-for-quantum-technologies-in-finance/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "qcr-il-sandbox",
+   "pub": "Quantum Computing Report",
+   "title": "Israel Innovation Authority and Bank of Israel Launch Quantum Financial Regulatory Sandbox",
+   "date": "29 Dec 2026",
+   "url": "https://quantumcomputingreport.com/israel-innovation-authority-and-bank-of-israel-launch-quantum-financial-regulatory-sandbox/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "ct-orb-devnet",
+   "pub": "The Crypto Times",
+   "title": "Ethereum Launches Second Post-Quantum Testnet to Trial PQ Orbit",
+   "date": "29 Dec 2026",
+   "url": "https://cryptotimes.io/2026/12/29/ethereum-launches-second-post-quantum-testnet-to-trial-pq-orbit",
+   "tag": "Secondary"
+  },
   {
    "id": "reuters-cn-banks",
    "pub": "Reuters (via Investing.com)",
@@ -9819,43 +9876,31 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-28T09:36:01Z",
+   "from": "2026-12-29T07:39:48Z",
    "items": [
     {
      "tag": "Reported",
-     "text": "Reuters reports that banks in the US and Europe are moving technology money and staff into cyber defence as AI makes hacking easier [^reuters-banks-cyber]. KeyCorp's chief executive said its security chief has an unlimited budget, and other projects may pause [^reuters-banks-cyber2]."
+     "text": "Israel's central bank and its Innovation Authority, the government's technology funding agency, have opened a joint \"sandbox\" where companies can test quantum technologies on the Bank of Israel's systems using made-up financial data [^tqi-il-sandbox] [^qcr-il-sandbox]. One of its two tracks covers [[pqc|post-quantum encryption]] and [[qkd|quantum key distribution]] for payments, digital signatures and identity checks [^qcr-il-sandbox]. A Bank of Israel official said preparation for quantum threats \"must begin now\" [^tqi-il-sandbox]."
     },
     {
      "tag": "Reported",
-     "text": "The same report says JPMorgan's chief executive recently told other bank bosses it aims to be ready for [[pqc|post-quantum encryption]] by the middle of 2027 [^reuters-banks-cyber]. This matches earlier reports, but has not been confirmed by the bank."
-    },
-    {
-     "tag": "Reported",
-     "text": "A UK Financial Conduct Authority official is quoted saying cyber security teams face \"at least a tripling of workload\" [^reuters-banks-cyber] [^reuters-banks-cyber2]. When and where she said it is not stated."
-    },
-    {
-     "tag": "Reported",
-     "text": "Thales, a large maker of [[hsm|hardware security modules]] (the vaults that hold banks' most important keys), expects a three-to-four-year replacement cycle. Some units can be upgraded by software; others must be replaced [^tnw-thales-hsm]. This is a supplier's own view, from one interview."
-    },
-    {
-     "tag": "Reported",
-     "text": "WhatsApp is widening post-quantum protection for one-to-one chats, now reaching iPhone users, with some group chats starting and calls to follow [^9to5-whatsapp-pq]."
+     "text": "Ethereum developers launched a second test network for post-quantum signatures on 28 December, with eight software teams taking part [^ct-orb-devnet]. It uses simulated money only and does not touch the live network; it tests replacing validators' signatures with [[hash-sigs|hash-based signatures]] [^ct-orb-devnet]."
     }
    ]
   },
   "day": {
    "items": [
     {
-     "when": "",
-     "tag": "Confirmed",
-     "text": "No new official statements in the last 24 hours."
+     "when": "29 Dec",
+     "tag": "Reported",
+     "text": "Israel's central bank and Innovation Authority launched a quantum sandbox for finance, including a [[pqc|post-quantum encryption]] track for payments, signatures and identity checks [^tqi-il-sandbox] [^qcr-il-sandbox]. No official statement on it was found for this update; reports quote the press release."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-29T19:35:36Z",
-   "update": 81,
-   "v": "81-1935",
+   "recorded": "2026-12-30T07:39:33Z",
+   "update": 82,
+   "v": "82-0739",
    "voices": [
     "emma",
     "boss"
@@ -10123,8 +10168,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ],
   "note": "Examples from public sources, not endorsements or a ranking. Absence from this list says nothing about a firm's readiness."
  }
-}
-</script>
+}</script>
 
 <script>
 {
