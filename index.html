@@ -474,20 +474,24 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   <div class="dbody" id="dbody"></div>
 </aside>
 
-<script type="application/json" id="data">
-{
+<script type="application/json" id="data">{
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-30T19:33:38Z",
-  "lastMaterial": "2026-12-30T15:34:03Z",
-  "update": 83,
+  "updated": "2026-12-31T07:35:48Z",
+  "lastMaterial": "2026-12-31T07:35:48Z",
+  "update": 84,
   "level": "Accelerate",
-  "levelNote": "No live break",
-  "statusLine": "Officials say there is no immediate, widespread threat, but governments, regulators and Big Tech now all say: move to the new locks faster.",
+  "levelNote": "Weak algorithms named",
+  "statusLine": "US agencies have now named the weakened algorithms: rarely used ones must be fixed immediately, and common 256-bit curves such as P-256 replaced quickly. No public attack has been shown.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2026-12-31",
+   "title": "US agencies name weakened algorithms; NIST brings retirement dates forward",
+   "body": "What's new rewritten around the 30 Dec USG follow-up joint statement (DSA, deprecated DH groups, pairing-based: immediate; prime-field ECC below P-384: quickly) and NIST's revised transition statuses (curves under 384 bits deprecated now, disallowed after 2027; RSA and P-384+ deprecated after 2028; general disallowance after 2032). New top event card; status line, known/unknown, bottom line, actions, controls, US rules row, clock, watch, infra and architecture teams and several explainers updated; new DSA explainer. Five new sources."
+  },
   {
    "date": "2026-12-30",
    "title": "Bloomberg: Huntington and PNC accelerate; BCG cost estimate; HTX roadmap",
@@ -937,9 +941,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "bottomLine": [
   "**No one can break bank encryption today.** No [[quantum-computer|quantum computer]] big enough exists, and officials say the newly found weaknesses are not an immediate, widespread threat [^konfirmity].",
   "**But the risk is live now for long-lived secrets.** Data stolen today can be stored and unlocked later: [[hndl|harvest now, decrypt later]] [^hsbc].",
-  "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; neither has named the method affected [^thn-confirm]. The New York Times reports it is in elliptic-curve cryptography, and that an attack would cost hundreds of millions to billions of dollars: nation-state territory, not everyday criminals [^theblock-ecc] [^ct-ecc-cost]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are restricting code-breaking uses of their models [^claude-crypto-policy], though OpenAI now plans controlled access for vetted researchers [^openai-gpt62]. Separately, a new AI-written public paper claims a shortcut against elliptic curves in theory; experts say it is far from practical [^theblock-zhang] [^ct-zhang]. An Ethereum Foundation researcher says a stronger attack has been found, but it is unpublished and unverified [^theblock-drake]. See [[ai-cryptanalysis|AI-found weaknesses]].",
+  "**The new accelerant is AI.** OpenAI and Anthropic each found weaknesses in [[public-key|public-key]] maths in use today while testing unreleased models; on 30 December US agencies named what is affected: [[dsa|DSA]], old Diffie-Hellman groups and pairing-based cryptography need fixing immediately, and curves such as P-256 must be replaced quickly [^nsa-usg-followup]. The New York Times reports it is in elliptic-curve cryptography, and that an attack would cost hundreds of millions to billions of dollars: nation-state territory, not everyday criminals [^theblock-ecc] [^ct-ecc-cost]. Microsoft now warns AI could bring forward the date today's encryption can be broken [^ms-aisafety], and AI firms are restricting code-breaking uses of their models [^claude-crypto-policy], though OpenAI now plans controlled access for vetted researchers [^openai-gpt62]. Separately, a new AI-written public paper claims a shortcut against elliptic curves in theory; experts say it is far from practical [^theblock-zhang] [^ct-zhang]. An Ethereum Foundation researcher says a stronger attack has been found, but it is unpublished and unverified [^theblock-drake]. See [[ai-cryptanalysis|AI-found weaknesses]].",
   "**The replacement locks exist.** [[nist|NIST]]'s [[pqc|post-quantum]] standards, published in 2024, are still recommended, and the companies say they are untouched [^thn-confirm] [^nist]. See [[how-it-works|how the old and new locks differ]].",
-  "**Deadlines are converging, and moving earlier.** Plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson] and one of its supervisors says they must act \"as quickly as possible\" [^ecb-tuominen], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Saudi Arabia's new national standard says encryption must be quantum-safe, without giving a date [^sa-ncs2]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. Leaders of two US House committees have now written to financial firms asking them to move \"immediately\" [^house-fsc-letter]. Microsoft and Meta have both brought their own targets forward to the end of 2027 [^ms-accel] [^cyberinsider-meta]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
+  "**Deadlines are converging, and moving earlier.** [[nist|NIST]] now deprecates curves under 384 bits and disallows them after 2027 [^nist-transitions]. Elsewhere: plans and inventories by 2027–28, critical systems by about 2030–31, everything by 2035 [^ncsc] [^a-team]. The UK government now says AI could undermine encryption used in banking [^gov-ncap], Germany's supervisor has set dated milestones for banks [^bafin-am], the German and French cyber agencies want 256-bit elliptic curves replaced by larger ones in the meantime [^bsi-384] [^anssi-384], the ECB has begun checking eurozone banks' readiness [^reuters-ecb-elderson] and one of its supervisors says they must act \"as quickly as possible\" [^ecb-tuominen], the EU's technology chief calls the move \"a very urgent priority\" [^tpp-eu], Denmark's supervisor says the sector is moving too slowly [^dfsa-pr], Australia's financial authorities say firms \"must take steps now\" [^fin-cfr-au], Hong Kong wants banks ready by 2030 and now has an expert group to test the way there [^reuters-hkma] [^standard-qfeg], and an Indian central bank panel proposes 2029 [^reuters-rbi]. Saudi Arabia's new national standard says encryption must be quantum-safe, without giving a date [^sa-ncs2]. Some dates are weeks away: India wants its national identity links upgraded by 15 January 2027 [^uidai-c12]. In the US, the council of top financial regulators now encourages firms to invest in the move [^fsoc-2026], and the FDIC's chairman says it \"needs to speed up dramatically\" [^reuters-hill]. Leaders of two US House committees have now written to financial firms asking them to move \"immediately\" [^house-fsc-letter]. Microsoft and Meta have both brought their own targets forward to the end of 2027 [^ms-accel] [^cyberinsider-meta]. NIST says a more aggressive timetable is coming [^nist-stmt]; Certificate changes by Apple, Microsoft and Google bite from January 2027 [^pbx-apple] [^ctlogs] [^google-chrome]."
  ],
  "oneLine": "**If you take one thing away:** treat this as a programme to replace a hidden layer of the whole bank, start with the data that must stay secret longest, and build so the locks can be swapped again ([[crypto-agility|crypto-agility]]).",
  "clock": {
@@ -995,7 +999,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "id": "ai-weaknesses",
       "see": "events",
       "title": "AI-found weaknesses in today's locks",
-      "when": "Disclosed 2 December 2026; details still withheld",
+      "when": "Disclosed 2 December 2026; weakened algorithms named 30 December",
       "dates": [
        [
         "Jul 2026",
@@ -1018,11 +1022,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
         "The New York Times reports the weakness is in elliptic-curve cryptography; not officially confirmed [^theblock-ecc]."
        ],
        [
+        "30 Dec 2026",
+        "US agencies name the weakened algorithms; NIST deprecates curves under 384 bits now [^nsa-usg-followup] [^nist-transitions]."
+       ],
+       [
         "H1 2027",
         "OpenAI and Anthropic aim to finish their own post-quantum moves, critical systems first [^thn-confirm]."
        ]
       ],
-      "text": "Which algorithm is affected, and whether an attack needs a quantum computer, have not been officially disclosed [^thn-confirm].\n\nThe bar runs to 2030 because that is roughly when regulators expect critical systems to be migrated. It is the page's marker, not an official date.",
+      "text": "US agencies have named the affected algorithms, but not how much security was lost or whether an attack needs a quantum computer [^nsa-usg-followup].\n\nThe bar runs to 2030 because that is roughly when regulators expect critical systems to be migrated. It is the page's marker, not an official date.",
       "related": [
        "ai-cryptanalysis",
        "ecc",
@@ -1275,7 +1283,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "cls": "high",
     "when": "Months, not years",
     "title": "AI finds the cracks",
-    "text": "Weaknesses found by AI may not need a quantum computer at all. Details are being withheld. [[ai-cryptanalysis|More]]"
+    "text": "Weaknesses found by AI may not need a quantum computer at all. US agencies have now named the weakest algorithms; the details are withheld. [[ai-cryptanalysis|More]]"
    },
    {
     "cls": "med",
@@ -1286,6 +1294,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "30 Dec 2026",
+   "cls": "crit",
+   "label": "Confirmed",
+   "topic": "AI-found weaknesses",
+   "title": "US agencies name the weakened algorithms, and NIST brings its retirement dates forward",
+   "text": "On 30 December the [[nsa|NSA]], [[cisa|CISA]], NIST, the White House cyber office and the intelligence director's office issued a follow-up to their 2 December warning [^nsa-usg-followup]. It is the first official list of what the AI labs' \"mathematical discoveries\" affect [^nsa-usg-followup].\n\nThe most vulnerable group is [[dsa|DSA]], deprecated [[diffie-hellman|Diffie-Hellman]] groups (such as IKE groups 22, 23 and 24) and [[bn254|pairing-based cryptography]]: these should be fixed immediately [^nsa-usg-followup]. Prime-field [[ecc|elliptic curves]] other than [[p-384|P-384]] and P-521, for example [[p-256|P-256]] and Ed25519, should be \"quickly transitioned\" [^nsa-usg-followup]. [[rsa|RSA]] is not mentioned, X25519 is not named, and the statement does not say whether a [[quantum-computer|quantum computer]] is needed [^nsa-usg-followup].\n\nThe same day [[nist|NIST]] published new statuses that override its earlier transition plan. Curves under 384 bits are deprecated now and disallowed after 31 December 2027, except to check old signatures; RSA and larger curves are deprecated after 2028; and all such methods are planned to be disallowed after 2032 [^nist-transitions].\n\nA senior official reportedly called an attack on the weakest group \"fairly low-resource\", while a Johns Hopkins cryptographer says no public attack on DSA at standard sizes is known (reported) [^axios-nsa]. Analysts note the statement does not say how much security the 256-bit curves have lost [^symbolic-followup].",
+   "so": "**So what:** banks should find and remove DSA, old Diffie-Hellman groups and pairing-based cryptography now, often in VPNs, older appliances and digital-asset systems. P-256 and similar curves need a dated replacement plan measured in months, with P-384 or RSA-3072 as a stop-gap and post-quantum as the destination."
+  },
   {
    "date": "30 Dec 2026",
    "cls": "med",
@@ -1946,6 +1963,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  ],
  "known": {
   "yes": [
+   "US agencies have named the weakened algorithms. [[dsa|DSA]], deprecated Diffie-Hellman groups and pairing-based cryptography need fixing immediately; elliptic curves smaller than P-384, such as P-256 and Ed25519, need replacing quickly [^nsa-usg-followup].",
+   "[[nist|NIST]] has tightened its dates: curves under 384 bits are deprecated now and disallowed after 2027; RSA and larger curves are deprecated after 2028; general disallowance is planned after 2032 [^nist-transitions].",
    "South Korea's financial regulator has announced that large financial firms must move to post-quantum encryption, starting with online banking, share trading and card payments. Firms must submit plans with a named officer and budget; deadlines per phase follow a council that starts in January 2027 (reported) [^khan-fsc-plan] [^sedaily-fsc-plan].",
    "Google DeepMind has begun blocking its newest Gemini models from helping to break widely used encryption, and will tighten its usage rules, joining Anthropic and OpenAI (reported) [^officechai-gemini] [^mezha-gemini] [^tc-gemini].",
    "Fujitsu has published dates to move its main products to post-quantum encryption: network traffic in its 2027 financial year, stored data by 2028, certificates by the end of 2029 [^fujitsu-pqc-roadmap].",
@@ -2014,12 +2033,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "The payment card industry's standards council has no current plans to change the encryption it accepts, but says preparation is more urgent (reported) [^pq-pci]."
   ],
   "no": [
-   "**Which algorithm is affected.** Not named by the NSA or the companies [^thn-confirm]. The New York Times reports it is elliptic-curve cryptography, citing unnamed people [^theblock-ecc].",
-   "**Whether RSA is affected.** The FT, citing two people, reported the findings did not break RSA-2048 [^decrypt-rsa]; this is not officially confirmed [^claims-reuters].",
-   "**Whether it is P-256 and X25519.** That is cryptographer Filippo Valsorda's reading of the NSA's wording, not confirmed [^cyble]. A source told Bruce Schneier \"P-256 was broken\", with no details [^darkreading].",
+   "**How much security was lost.** The agencies named groups of algorithms but not how much weaker each has become, or what an attack would cost [^nsa-usg-followup] [^symbolic-followup]. A senior official reportedly called an attack on the weakest group \"fairly low-resource\" [^axios-nsa].",
+   "**Whether RSA is affected.** The 30 December statement does not mention RSA [^nsa-usg-followup], and NIST keeps it until after 2028 [^nist-transitions]. The FT, citing two people, reported the findings did not break RSA-2048 [^decrypt-rsa].",
+   "**Whether X25519 is affected.** P-256 is now named; X25519 is not, though as a prime-field curve smaller than P-384 it falls within the group as worded [^nsa-usg-followup] [^symbolic-followup].",
    "**Whether the 16 December elliptic-curve paper is correct,** how far it can be improved, and whether it resembles the AI labs' secret findings. It awaits human review [^zhang-ecdlp]; one developer saw no link [^theblock-zhang].",
    "**Whether the Ethereum Foundation team's unpublished attack is real and practical.** A researcher calls it \"much more devastating\", but has not said which curves it affects or what it would cost [^theblock-drake] [^btccom-drake].",
-   "**Whether a quantum computer is needed,** or what an attack would cost. Neither is officially confirmed [^thn-confirm]. Some New York Times sources say no quantum computer is needed; one says only a weaker version is affected [^theblock-ecc]. The paper also reports an Anthropic estimate of hundreds of millions to billions of dollars per attack [^ct-ecc-cost] [^cb-ecc-cost]. Mozilla's wording also points to an advance on ordinary computers [^thn-confirm].",
+   "**Whether a quantum computer is needed,** or what an attack would cost. The 30 December statement speaks of \"mathematical discoveries\" by AI labs but does not say outright [^nsa-usg-followup]. Some New York Times sources say no quantum computer is needed [^theblock-ecc]; an Anthropic estimate reportedly put an attack at hundreds of millions to billions of dollars [^ct-ecc-cost].",
    "**Whether Chrome's change is linked** to the discovery [^bleeping].",
    "**Whether US bank regulators will set a date.** The Federal Reserve's supervision chief and the FDIC's chair offered none when asked by a senator on 15 December, press reports say [^cb-senate] [^tp-senate]. The FDIC's chair did say the move must speed up [^reuters-hill].",
    "**Whether the NSA will restrict AI cryptography research,** and how that would affect public disclosure. Reported by Reuters from unnamed sources [^theblock-nsa]; some AI firms are already restricting this work themselves [^claude-crypto-policy]."
@@ -2084,8 +2103,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "United States",
-    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]; the [[fdic|FDIC]] is consulting on how its IT exams should assess post-quantum migration [^fdic-rfi], and its chairman says the move \"needs to speed up dramatically\" [^reuters-hill]; the [[fed|Federal Reserve]] chair said on 9 Dec 2026 the Fed is working with banks on preparedness and resilience, with no specific post-quantum expectation [^national-warsh] [^benzinga-warsh]; after a classified briefing from OpenAI and Anthropic on 9 Dec 2026, House Homeland Security members from both parties backed a faster federal shift, and a funding law signed on 12 Dec 2026 adds $2 billion for Pentagon cyber security and AI [^nextgov-briefing] [^wh-hr1520] [^afa-cr]; the [[fsoc|Financial Stability Oversight Council]]'s annual report, 10 Dec 2026, encourages financial firms to prioritise and invest in migration [^fsoc-2026]; California's order of 11 Dec 2026 covers state bodies only [^ca-n1626] [^ppc-ca]; at a Senate hearing on 15 Dec 2026, Federal Reserve and [[fdic|FDIC]] leaders gave no deadline for banks (reported) [^cb-senate] [^tp-senate]; the Federal Reserve is drafting messages to banks on cyber resilience [^fedscoop-senate]; on 22 Dec 2026 the leaders of the House Financial Services and Intelligence committees urged financial firms to \"immediately transition\", without a deadline [^house-fsc-letter] [^house-fsc-letter-pr]; separately, New York's utility regulator has ordered major utilities onto post-quantum encryption for their most critical systems by 15 March 2027 [^utilitydive-nypsc]",
-    "Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs]; proposed rule for government contractors missed its 19 Dec 2026 date; drafting team reports by 20 Jan 2027, with compliance still by 31 Dec 2030 (reported) [^sitg-far] [^wiley-eo]; no federal bank regulator date (reported, 15 Dec 2026) [^cb-senate] [^tp-senate]"
+    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]; the [[fdic|FDIC]] is consulting on how its IT exams should assess post-quantum migration [^fdic-rfi], and its chairman says the move \"needs to speed up dramatically\" [^reuters-hill]; the [[fed|Federal Reserve]] chair said on 9 Dec 2026 the Fed is working with banks on preparedness and resilience, with no specific post-quantum expectation [^national-warsh] [^benzinga-warsh]; after a classified briefing from OpenAI and Anthropic on 9 Dec 2026, House Homeland Security members from both parties backed a faster federal shift, and a funding law signed on 12 Dec 2026 adds $2 billion for Pentagon cyber security and AI [^nextgov-briefing] [^wh-hr1520] [^afa-cr]; the [[fsoc|Financial Stability Oversight Council]]'s annual report, 10 Dec 2026, encourages financial firms to prioritise and invest in migration [^fsoc-2026]; California's order of 11 Dec 2026 covers state bodies only [^ca-n1626] [^ppc-ca]; at a Senate hearing on 15 Dec 2026, Federal Reserve and [[fdic|FDIC]] leaders gave no deadline for banks (reported) [^cb-senate] [^tp-senate]; the Federal Reserve is drafting messages to banks on cyber resilience [^fedscoop-senate]; on 22 Dec 2026 the leaders of the House Financial Services and Intelligence committees urged financial firms to \"immediately transition\", without a deadline [^house-fsc-letter] [^house-fsc-letter-pr]; separately, New York's utility regulator has ordered major utilities onto post-quantum encryption for their most critical systems by 15 March 2027 [^utilitydive-nypsc]; on 30 Dec 2026 five federal agencies named the weakened algorithms and NIST published tighter transition statuses [^nsa-usg-followup] [^nist-transitions]",
+    "NIST: curves under 384 bits deprecated now, disallowed after 2027; RSA and larger curves deprecated after 2028; general disallowance planned after 2032 [^nist-transitions]; Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs]; proposed rule for government contractors missed its 19 Dec 2026 date; drafting team reports by 20 Jan 2027, with compliance still by 31 Dec 2030 (reported) [^sitg-far] [^wiley-eo]; no federal bank regulator date (reported, 15 Dec 2026) [^cb-senate] [^tp-senate]"
    ],
    [
     "US national security",
@@ -2215,6 +2234,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "now": true,
    "items": [
     "Name one accountable executive; put PQC on the risk register and board agenda.",
+    "Find and remove [[dsa|DSA]], old Diffie-Hellman groups and pairing-based cryptography, which US agencies say need fixing immediately; check VPNs, SSH, older appliances and digital-asset systems first [^nsa-usg-followup] [^symbolic-followup].",
     "Switch on [[hybrid|hybrid]] key exchange wherever products already support it; browsers already do [^konfirmity].",
     "Check every public website's and mobile app's certificate chain for P-256 issuers before 15 January 2027 (Apple, new certificates), 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge, Firefox, Apple devices). Include certificates uploaded to content-delivery and cloud providers; Cloudflare's deadline for these is 23 February [^pbx-apple] [^ctlogs] [^google-chrome] [^mozilla-p256] [^cf-pqdomain].",
     "Warn staff and customers about fake \"quantum-safe upgrade\" requests [^cyble]."
@@ -2240,6 +2260,10 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  ],
  "watch": [
+  {
+   "date": "2027",
+   "text": "Whether US agencies say how much security P-256, X25519 and Ed25519 have lost, whether RSA is affected, and whether NIST's new dates are written into SP 800-131A and IR 8547 [^nsa-usg-followup] [^nist-transitions] [^symbolic-followup]."
+  },
   {
    "date": "2027",
    "text": "Israel: which companies join the Bank of Israel's quantum sandbox, what its post-quantum pilots test, and which banking rules it says need to change [^tqi-il-sandbox] [^qcr-il-sandbox]."
@@ -2793,7 +2817,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The most common elliptic-curve lock on the web, and the main suspect after December's warnings.",
    "plain": "P-256 is a specific elliptic curve standardised by NIST. Many certificate issuers sign certificates with P-256 keys.\n\nGoogle will make Chrome stop trusting certificate issuers that use P-256 keys from 15 March 2027 [^google-chrome]. Microsoft Edge and Mozilla's Firefox follow on the same date [^mozilla-p256], and Windows drops P-256 root certificates on 23 February 2027 [^ctlogs]. Apple reportedly blocks P-256 issuers on its devices from 15 March 2027 and bars new website certificates from them from 15 January [^pbx-apple]; Android will follow a similar timeline [^google-android-pqc]. Google has not said this is linked to the AI discovery [^bleeping].",
    "bank": "Every public domain, login page and subdomain must be checked, including ones a CDN or hosting provider manages. Unfixed sites get a full-page browser warning.",
-   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag]. On 10 December about 3.57 million certificates from Chrome-trusted P-256 issuers were still valid past 15 March 2027, 98.5% of them issued by Amazon Trust Services [^ctlogs].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].\n\nGoogle Trust Services, Google's own certificate issuer, is moving away from P-256 issuing certificates towards P-384 and RSA [^google-android-pqc].\n\nMozilla has asked issuers to tell customers that P-256 \"is insecure\" and to guide them to P-384 or RSA-3072 [^mozilla-p256]. It has not said which weakness, if any, prompted this wording.\n\nFrom 15 December 2026, new 90-day certificates outlast the 15 March 2027 cut-off, so issuers were urged to stop using P-256 chains before then [^hurst-ca].\n\nOn 18 December 2026 Germany's BSI advised replacing 256-bit curves with at least 384-bit ones, as a precaution, where a post-quantum move must wait [^bsi-384]. France's ANSSI gave similar advice [^anssi-384].\n\nIndia's licensed digital-signature issuers may no longer issue certificates with P-256 keys from 1 January 2027 [^pq-cca] [^newstoday-cca].\n\nSaudi Arabia's December 2026 national standard no longer accepts P-256 [^sa-ncs2].",
+   "deep": "The rule targets certificate authority keys (roots and intermediates) in the chain, not the website's own server key; a site with an RSA server key can still be hit if an issuer above it uses P-256 [^circleid]. Google also recommends moving server keys off P-256 and enabling hybrid X25519MLKEM768 [^digitbin]. About 27.5% of new certificates in November chained to P-256 issuers [^sqmag]. On 10 December about 3.57 million certificates from Chrome-trusted P-256 issuers were still valid past 15 March 2027, 98.5% of them issued by Amazon Trust Services [^ctlogs].\n\nIndia's CERT-In advised website operators on 4 December 2026 to phase out ECDSA P-256 keys [^varindia].\n\nGoogle Trust Services, Google's own certificate issuer, is moving away from P-256 issuing certificates towards P-384 and RSA [^google-android-pqc].\n\nMozilla has asked issuers to tell customers that P-256 \"is insecure\" and to guide them to P-384 or RSA-3072 [^mozilla-p256]. It has not said which weakness, if any, prompted this wording.\n\nFrom 15 December 2026, new 90-day certificates outlast the 15 March 2027 cut-off, so issuers were urged to stop using P-256 chains before then [^hurst-ca].\n\nOn 18 December 2026 Germany's BSI advised replacing 256-bit curves with at least 384-bit ones, as a precaution, where a post-quantum move must wait [^bsi-384]. France's ANSSI gave similar advice [^anssi-384].\n\nIndia's licensed digital-signature issuers may no longer issue certificates with P-256 keys from 1 January 2027 [^pq-cca] [^newstoday-cca].\n\nSaudi Arabia's December 2026 national standard no longer accepts P-256 [^sa-ncs2].\n\nOn 30 December 2026 US agencies named P-256 among the curves to be \"quickly transitioned\" [^nsa-usg-followup]. NIST now lists curves under 384 bits, including P-256, as deprecated, and disallowed after 31 December 2027 except to check old signatures [^nist-transitions].",
    "related": [
     "certificates",
     "ecc",
@@ -2985,7 +3009,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "AI systems finding new flaws in encryption maths: the accelerant of 2026.",
    "plain": "In July 2026 an Anthropic model broke a test version of HAWK, a candidate signature scheme, and sped up an attack on a weakened AES [^thn-confirm]. In December the US government said AI labs had disclosed discoveries affecting cryptography in use [^konfirmity]; OpenAI and Anthropic then confirmed they each found weaknesses while testing unreleased models [^thn-confirm].\n\nThe labs say the weaknesses \"have always existed\" in the maths; they are withholding methods and adding safeguards so their models cannot help build attacks [^thn-confirm].",
    "bank": "The threat may arrive without a quantum computer, and attackers will use AI too. Expect further findings; this is why timelines are compressing.",
-   "deep": "Officially unknown: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 1 December she was \"very concerned\" about cryptography weaknesses [^reuters-pra]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 9 December the paper reported that Anthropic researchers estimated an attack would cost hundreds of millions to billions of dollars on ordinary computers, putting it within reach of nation-states [^ct-ecc-cost] [^cb-ecc-cost]; one summary adds they said China was likely close to similar findings, which is unverified [^aiweekly-china]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety]. The same day Anthropic barred use of Claude to develop new or improved methods to break widely used cryptography, for all customers [^claude-crypto-policy]. OpenAI adopted a similar ban on 17 December [^openai-usage]. On 7 December Chinese AI firm MiniMax said it was restricting its M4 model's advanced cryptanalysis to qualified researchers and delaying its open release [^lds-minimax]; the schemes it broke were candidates and academic designs, not deployed standards [^minimax-blog]. On 11 December cryptography researchers (42 at launch, more than 200 by 13 December and more than 280 by 14 December, according to reports [^sulat-letter] [^tnw-letter]), including Martin Hellman, Bruce Schneier and Dan Boneh, asked Anthropic and OpenAI to give defenders controlled access to state-of-the-art models under narrow safeguards [^crypto-letter].\n\nOn 13 December Anthropic's chief executive, Dario Amodei, told CBS that AI models had found that today's codes \"were never as secure as we thought they were\" [^cbs-amodei]. He dated Anthropic's discoveries to \"roughly September\", earlier than the October date in press reports [^clash-amodei] [^sbs-ecc]. He predicted Chinese models would reach the same point 6 to 12 months later [^clash-amodei]. He did not name a method or curve [^biggo-amodei].\n\nOn 16 December a Tsinghua University researcher published a largely AI-generated paper claiming a faster theoretical attack on elliptic curves [^zhang-ecdlp]. It is unreviewed, and outside experts say it is far from practical [^theblock-zhang] [^ct-zhang]. Bitcoin developer Matt Corallo saw no link to the AI labs' undisclosed findings [^theblock-zhang].\n\nThe same day an Ethereum Foundation researcher said colleagues had found a \"much more devastating\" attack on elliptic curves [^theblock-drake]. It is unpublished and unverified, and any link to the AI labs' findings is unknown [^btccom-drake].\n\nBy late December the three big US AI labs had all restricted this use of their models: Anthropic on 8 December, OpenAI on 17 December and Google DeepMind on 27 December (reported) [^claude-crypto-policy] [^openai-usage] [^officechai-gemini].",
+   "deep": "Officially unknown: which algorithms, whether quantum hardware is needed, and attack cost [^thn-confirm]. Mozilla understands there was an advance in ordinary (classical) cryptanalysis against at least one widely deployed public-key system [^thn-confirm]. The Bank of England's PRA head said the risk may now arise from frontier AI [^pymnts]. The US statement calls these firms \"Frontier SI companies\" [^thn-confirm]. The PRA's chief told MPs on 1 December she was \"very concerned\" about cryptography weaknesses [^reuters-pra]. On 6 December Reuters reported that the NSA is weighing restrictions on AI-powered cryptography research, including clearances for lab staff and early NSA access to findings; Google, OpenAI and Anthropic have reportedly paused such work at its request [^theblock-nsa]. The FT reported the findings did not break RSA-2048; the UK NCSC's technical chief said they involve \"other algorithms currently in use\" [^decrypt-rsa]. On 7 December the New York Times reported the weakness is in elliptic-curve cryptography, found by Anthropic in October and largely reproduced by OpenAI in November [^sbs-ecc]. On 9 December the paper reported that Anthropic researchers estimated an attack would cost hundreds of millions to billions of dollars on ordinary computers, putting it within reach of nation-states [^ct-ecc-cost] [^cb-ecc-cost]; one summary adds they said China was likely close to similar findings, which is unverified [^aiweekly-china]. On 8 December Microsoft's president wrote that AI advances could bring forward the date when current encryption can be broken, and called for limits on private use of AI designed to break encryption [^ms-aisafety]. The same day Anthropic barred use of Claude to develop new or improved methods to break widely used cryptography, for all customers [^claude-crypto-policy]. OpenAI adopted a similar ban on 17 December [^openai-usage]. On 7 December Chinese AI firm MiniMax said it was restricting its M4 model's advanced cryptanalysis to qualified researchers and delaying its open release [^lds-minimax]; the schemes it broke were candidates and academic designs, not deployed standards [^minimax-blog]. On 11 December cryptography researchers (42 at launch, more than 200 by 13 December and more than 280 by 14 December, according to reports [^sulat-letter] [^tnw-letter]), including Martin Hellman, Bruce Schneier and Dan Boneh, asked Anthropic and OpenAI to give defenders controlled access to state-of-the-art models under narrow safeguards [^crypto-letter].\n\nOn 13 December Anthropic's chief executive, Dario Amodei, told CBS that AI models had found that today's codes \"were never as secure as we thought they were\" [^cbs-amodei]. He dated Anthropic's discoveries to \"roughly September\", earlier than the October date in press reports [^clash-amodei] [^sbs-ecc]. He predicted Chinese models would reach the same point 6 to 12 months later [^clash-amodei]. He did not name a method or curve [^biggo-amodei].\n\nOn 16 December a Tsinghua University researcher published a largely AI-generated paper claiming a faster theoretical attack on elliptic curves [^zhang-ecdlp]. It is unreviewed, and outside experts say it is far from practical [^theblock-zhang] [^ct-zhang]. Bitcoin developer Matt Corallo saw no link to the AI labs' undisclosed findings [^theblock-zhang].\n\nThe same day an Ethereum Foundation researcher said colleagues had found a \"much more devastating\" attack on elliptic curves [^theblock-drake]. It is unpublished and unverified, and any link to the AI labs' findings is unknown [^btccom-drake].\n\nBy late December the three big US AI labs had all restricted this use of their models: Anthropic on 8 December, OpenAI on 17 December and Google DeepMind on 27 December (reported) [^claude-crypto-policy] [^openai-usage] [^officechai-gemini].\n\nOn 30 December 2026 five US agencies named what the findings affect. DSA, deprecated Diffie-Hellman groups and pairing-based cryptography should be fixed immediately; prime-field elliptic curves other than P-384 and P-521 should be replaced quickly [^nsa-usg-followup]. RSA is not mentioned [^nsa-usg-followup]. NIST tightened its dates the same day [^nist-transitions].",
    "related": [
     "cirg",
     "lattices",
@@ -3021,7 +3045,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The US standards body whose post-quantum standards the world is adopting.",
    "plain": "NIST ran a public, ten-year competition [^gsma] and published its first three post-quantum standards in 2024 [^nist]. Governments and Big Tech say: adopt them as soon as possible [^ibt].",
    "bank": "Buy and build to these standards; they are what supervisors and auditors will expect.",
-   "deep": "FIPS 203 = [[ml-kem|ML-KEM]] (key exchange); FIPS 204 = [[ml-dsa|ML-DSA]] (signatures); FIPS 205 = [[hash-sigs|SLH-DSA]] (hash-based signatures). NIST's transition plan (IR 8547), finalised in October 2026, deprecates RSA and elliptic-curve signatures after 2030 and disallows them after 2035 [^nist-ir8547]. Elliptic-curve key exchange follows the same dates [^nist-ir8547]. On 3 December 2026 NIST said it remains confident in its post-quantum standards after reviewing research reported by Anthropic, and that it will soon publish a revised, more aggressive deprecation timeline [^nist-stmt].",
+   "deep": "FIPS 203 = [[ml-kem|ML-KEM]] (key exchange); FIPS 204 = [[ml-dsa|ML-DSA]] (signatures); FIPS 205 = [[hash-sigs|SLH-DSA]] (hash-based signatures). NIST's transition plan (IR 8547), finalised in October 2026, deprecates RSA and elliptic-curve signatures after 2030 and disallows them after 2035 [^nist-ir8547]. Elliptic-curve key exchange follows the same dates [^nist-ir8547]. On 3 December 2026 NIST said it remains confident in its post-quantum standards after reviewing research reported by Anthropic, and that it will soon publish a revised, more aggressive deprecation timeline [^nist-stmt].\n\nOn 30 December 2026 NIST published new transition statuses that override SP 800-131A and IR 8547. Curves under 384 bits are deprecated now and disallowed after 2027; RSA and larger curves are deprecated after 2028; quantum-vulnerable public-key methods are planned to be generally disallowed after 2032 [^nist-transitions].",
    "related": [
     "ml-kem",
     "ml-dsa",
@@ -3394,7 +3418,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "title": "BN254 curve",
    "short": "A specialised elliptic curve used for 'pairings', mostly in blockchains and zero-knowledge proofs. Already weaker than designed, and now publicly flagged.",
    "plain": "BN254 (also called alt_bn128) is a 'pairing-friendly' curve: it supports a special operation that lets systems prove something is true without revealing the details (zero-knowledge proofs, or zk-SNARKs). It became popular in Ethereum and other crypto-asset systems.\n\nIt is not one of the mainstream curves used for websites, cards or payments.",
-   "bank": "Check whether any digital-asset, tokenisation or blockchain work, or vendor product, depends on BN254 or other pairing-based schemes. The NSA's December inventory list includes pairing-based cryptography [^cyble].",
+   "bank": "Check whether any digital-asset, tokenisation or blockchain work, or vendor product, depends on BN254 or other pairing-based schemes. The NSA's December inventory list includes pairing-based cryptography [^cyble]. On 30 December 2026 US agencies put pairing-based cryptography in the most vulnerable group, to be fixed immediately [^nsa-usg-followup].",
    "deep": "BN254 was adopted as a 128-bit curve, but improved number-field-sieve attacks (exTNFS) mean the IETF draft on pairing-friendly curves rates it at no more than about 100 bits of security [^cfrg-pairing]. In December 2026 the Ethereum Foundation said it should now be treated as insecure, while saying ordinary Ethereum wallets are not affected [^ct-bn254].\n\nLike all elliptic curves, it would also fall to a large quantum computer.\n\nOn 16 December Ethereum Foundation researcher Justin Drake said it is \"plausible that we will have a very bad attack on BN254\" [^ct-drake]. He urged users of Tornado Cash, which relies on the curve, to withdraw within days [^ct-drake]. No practical attack has been shown publicly.",
    "related": [
     "ecc",
@@ -3420,7 +3444,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The most widely used elliptic-curve method for agreeing a session key on the web. Fast and safe today, not quantum-safe.",
    "plain": "X25519 is how most browsers and servers agree a fresh secret key at the start of a secure connection. It is the classical half of today's leading [[hybrid|hybrid]] scheme, X25519MLKEM768, which pairs it with [[ml-kem|ML-KEM]].",
    "bank": "Seeing X25519 alone in network scans means traffic is exposed to harvest now, decrypt later. Seeing X25519MLKEM768 means the connection already has post-quantum protection.",
-   "deep": "Its sister signature scheme is Ed25519. Both sit outside the NSA's preferred P-384 and P-521 curves, so they appear on its December inventory list of methods to track [^cyble].\n\nSaudi Arabia's December 2026 standard removed Curve25519 from its accepted curves [^sa-ncs2]. One vendor reads this as ruling out X25519MLKEM768 there [^sa-ncs2-tls].",
+   "deep": "Its sister signature scheme is Ed25519. Both sit outside the NSA's preferred P-384 and P-521 curves, so they appear on its December inventory list of methods to track [^cyble].\n\nSaudi Arabia's December 2026 standard removed Curve25519 from its accepted curves [^sa-ncs2]. One vendor reads this as ruling out X25519MLKEM768 there [^sa-ncs2-tls].\n\nThe US agencies' 30 December 2026 statement does not name X25519, but it covers prime-field curves other than P-384 and P-521, which as worded includes it [^nsa-usg-followup] [^symbolic-followup]. One consultancy still recommends hybrid X25519MLKEM768 now, because the post-quantum half protects the connection [^symbolic-followup].",
    "related": [
     "ecc",
     "hybrid",
@@ -3457,7 +3481,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The classic method for two parties to agree a secret key over a public line without ever sending it.",
    "plain": "Each side mixes a private value with public information and swaps the result; both end up with the same secret, while an eavesdropper cannot work it out. ECDH is the elliptic-curve version; X25519 is the most common one.\n\nA large quantum computer could undo it, which is why it is being replaced by [[kem|key encapsulation]] methods such as ML-KEM.",
    "bank": "Diffie-Hellman variants protect most VPN and web sessions. Older 'finite-field' groups are on the NSA's December inventory list [^cyble].",
-   "deep": "**How it works, step by step.**\n\n**1.** Both sides agree a public starting point on a curve. **2.** Each picks a secret number and sends the point it reaches by 'hopping' that many times. **3.** Each then hops its own secret number of times from the other's point; both arrive at the same place, which becomes the shared key [^cf-ecc].\n\nAn eavesdropper sees both public points but would need one of the secret numbers, which means solving the elliptic-curve discrete logarithm problem [^cf-ecc]. In X25519 every input and output is a 32-byte string [^rfc7748].\n\nIn TLS 1.3 the ephemeral variant (ECDHE) gives 'forward secrecy': stealing a server's long-term key later does not unlock past sessions. It does not protect against a future quantum computer that attacks each recorded exchange directly.",
+   "deep": "**How it works, step by step.**\n\n**1.** Both sides agree a public starting point on a curve. **2.** Each picks a secret number and sends the point it reaches by 'hopping' that many times. **3.** Each then hops its own secret number of times from the other's point; both arrive at the same place, which becomes the shared key [^cf-ecc].\n\nAn eavesdropper sees both public points but would need one of the secret numbers, which means solving the elliptic-curve discrete logarithm problem [^cf-ecc]. In X25519 every input and output is a 32-byte string [^rfc7748].\n\nIn TLS 1.3 the ephemeral variant (ECDHE) gives 'forward secrecy': stealing a server's long-term key later does not unlock past sessions. It does not protect against a future quantum computer that attacks each recorded exchange directly.\n\nOn 30 December 2026 US agencies said deprecated Diffie-Hellman groups, such as IKE groups 22, 23 and 24, should be fixed immediately [^nsa-usg-followup]. NIST now disallows finite-field Diffie-Hellman with older FIPS 186-type parameters [^nist-transitions].",
    "related": [
     "key-exchange",
     "x25519",
@@ -3597,7 +3621,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The US National Security Agency: code-maker and code-breaker for the US government. Author of CNSA 2.0.",
    "plain": "Besides intelligence work, the NSA sets the cryptography rules for US national-security systems. Its [[cnsa2|CNSA 2.0]] suite and its advisories strongly influence vendors worldwide.",
    "bank": "NSA rules do not bind most banks directly, but vendors build to them and regulators read them, so they set the pace for products you buy.",
-   "deep": "In December 2026 it issued a joint statement and advisory on accelerating migration, including a list of methods to inventory [^cyble].\n\nThe New York Times reports that the NSA is working with the Treasury and Energy departments to give classified briefings to banks and critical infrastructure providers [^nyt-star]. How much they reveal about the labs' findings is unclear [^nyt-star].",
+   "deep": "In December 2026 it issued a joint statement and advisory on accelerating migration, including a list of methods to inventory [^cyble].\n\nThe New York Times reports that the NSA is working with the Treasury and Energy departments to give classified briefings to banks and critical infrastructure providers [^nyt-star]. How much they reveal about the labs' findings is unclear [^nyt-star].\n\nOn 30 December 2026 the NSA led a follow-up joint statement naming the algorithms affected by AI labs' discoveries, and pointing national security systems to CNSA 2.0 [^nsa-usg-followup].",
    "related": [
     "cnsa2",
     "cisa",
@@ -4889,9 +4913,66 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "aliases": [
     "Bank of Israel"
    ]
+  },
+  "dsa": {
+   "group": "threat",
+   "title": "DSA (Digital Signature Algorithm)",
+   "short": "An old US government signature method, now named by US agencies as among the most vulnerable to the AI-found weaknesses.",
+   "plain": "DSA is a way of signing data digitally, published by the US government in the 1990s. It relies on a maths problem called the discrete logarithm.\n\nIt has largely been replaced by elliptic-curve signatures and RSA, but still lingers in older systems, VPNs, SSH keys and appliances.",
+   "bank": "Search for DSA keys and certificates in older appliances, SSH servers, VPNs and long-lived file signatures, and remove them now. On 30 December 2026 US agencies said DSA should be fixed immediately [^nsa-usg-followup].",
+   "deep": "The 30 December 2026 US statement puts DSA in its most vulnerable group, with deprecated [[diffie-hellman|Diffie-Hellman]] groups and pairing-based cryptography [^nsa-usg-followup]. One analyst notes 1024-bit DSA was already rated at about 80 bits of security [^symbolic-followup]. A Johns Hopkins cryptographer says no public attack on DSA at standard key sizes is known (reported) [^axios-nsa].\n\nDSA is unrelated to [[ml-dsa|ML-DSA]], the post-quantum signature standard, despite the similar name.",
+   "related": [
+    "signatures",
+    "discrete-log",
+    "diffie-hellman",
+    "ai-cryptanalysis"
+   ],
+   "aliases": [
+    "DSA"
+   ]
   }
  },
  "sources": [
+  {
+   "id": "nsa-usg-followup",
+   "pub": "NSA (with ODNI, ONCD, CISA and NIST)",
+   "title": "USG Follow-Up Joint Statement on Post-Quantum Cryptography",
+   "date": "30 Dec 2026",
+   "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+   "tag": "Primary"
+  },
+  {
+   "id": "nist-transitions",
+   "pub": "NIST Computer Security Resource Center",
+   "title": "Crypto Transitions (revised transition statuses)",
+   "date": "30 Dec 2026",
+   "url": "https://csrc.nist.gov/projects/crypto-transitions",
+   "tag": "Primary"
+  },
+  {
+   "id": "axios-nsa",
+   "pub": "Axios",
+   "title": "The NSA's latest warning suggests some encryption attacks may be within reach",
+   "date": "31 Dec 2026",
+   "url": "https://www.axios.com/2026/12/31/nsa-cryptography-algorithms-ai-threats",
+   "tag": "Secondary"
+  },
+  {
+   "id": "bs-bbg-pqc",
+   "pub": "Business Standard (Bloomberg)",
+   "title": "Post-quantum cryptography gains urgency after AI labs flag encryption risks",
+   "date": "31 Dec 2026",
+   "url": "https://business-standard.com/amp/technology/tech-news/post-quantum-cryptography-gains-urgency-after-ai-labs-flag-encryption-risks-126123100172_1.html",
+   "tag": "Secondary"
+  },
+  {
+   "id": "symbolic-followup",
+   "pub": "Symbolic Software",
+   "title": "How to Interpret the NSA's Followup Guidance on Post-Quantum Migration",
+   "date": "31 Dec 2026",
+   "url": "https://symbolic.software/blog/2026-12-31-usg-post-quantum-follow-up/",
+   "tag": "Secondary"
+  },
   {
    "id": "wscn-bbg-pqc",
    "pub": "Wallstreetcn, via Longbridge (summarising Bloomberg)",
@@ -9070,6 +9151,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "name": "Architecture and cryptography",
     "who": "Chooses the algorithms, patterns and standards the bank will use.",
     "steps": [
+     "Plan for [[nist|NIST]]'s new dates: curves under 384 bits are deprecated now and disallowed after 2027; RSA and larger curves are deprecated after 2028 [^nist-transitions].",
      "Adopt [[ml-kem|ML-KEM]] and [[ml-dsa|ML-DSA]] as targets; [[hash-sigs|hash-based signatures]] for firmware.",
      "Use [[hybrid|hybrid]] modes during transition; check where full [[cnsa2|CNSA 2.0]] is required.",
      "Design for [[crypto-agility|crypto-agility]]: central crypto services, policy-driven choices.",
@@ -9078,6 +9160,18 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Do not hard-code one hybrid pairing. Saudi Arabia's new standard no longer accepts Curve25519, which today's most common pairing uses; keep a P-384 option ready [^sa-ncs2] [^sa-ncs2-tls]."
     ],
     "links": [
+     [
+      "US agencies' follow-up joint statement (30 Dec 2026)",
+      "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/",
+      "Official",
+      "Which algorithms to fix immediately and which to replace quickly."
+     ],
+     [
+      "NIST: crypto transitions (revised 30 Dec 2026)",
+      "https://csrc.nist.gov/projects/crypto-transitions",
+      "Official",
+      "New deprecation and disallowance dates that override earlier plans."
+     ],
      [
       "NIST statement on recent cryptographic research (3 Dec 2026)",
       "https://www.nist.gov/pqc/nist-statement-implications-recent-research-cryptographic-security",
@@ -9139,6 +9233,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "name": "Infrastructure, PKI and certificates",
     "who": "Runs networks, certificates, key vaults and edge services.",
     "steps": [
+     "Remove [[dsa|DSA]] and old Diffie-Hellman groups (such as IKE groups 22, 23 and 24) from VPNs, SSH, TLS and older appliances now; US agencies say fix these immediately [^nsa-usg-followup] [^symbolic-followup].",
      "Check every public and mobile-app certificate chain for [[p-256|P-256]] issuers before 15 January 2027 (Apple, new certificates), 23 February 2027 (Windows) and 15 March 2027 (Chrome, Edge, Firefox, Apple devices) [^pbx-apple] [^mozilla-p256].",
      "Check that every public login page supports [[tls|TLS 1.3]] and offers hybrid key exchange. TLS 1.2 cannot carry it, and about half of the largest banks' logins already do this [^pqs-tracker] [^pqs-report].",
      "Ask every certificate supplier to confirm that new and renewed certificates no longer use P-256 issuers; a 90-day certificate issued from 15 December outlasts the 15 March cut-off [^hurst-ca].",
@@ -9851,6 +9946,11 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
     "name": "Harden what you have",
     "items": [
      [
+      "Remove DSA, legacy Diffie-Hellman groups and pairing-based cryptography",
+      "US agencies call these the most vulnerable and say fix them immediately [^nsa-usg-followup].",
+      "Now"
+     ],
+     [
       "Use stronger interim classical settings",
       "Where PQC isn't ready: at least 384-bit curves or RSA-3072, and AES-256 [^konfirmity] [^bsi-384] [^anssi-384].",
       "Now"
@@ -9907,24 +10007,47 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-30T07:34:40Z",
+   "from": "2026-12-30T15:34:03Z",
    "items": [
     {
-     "tag": "Reported",
-     "text": "Bloomberg reports that two more US banks have brought their post-quantum work forward, according to a summary republished on 30 December [^wscn-bbg-pqc]. Huntington reportedly moved its readiness target from 2028 to 2027, and PNC has reportedly switched about half its encryption keys to [[pqc|post-quantum cryptography]] [^wscn-bbg-pqc]. We could not open Bloomberg's original, so treat the details as unverified."
+     "tag": "Official",
+     "text": "Five US agencies, led by the [[nsa|NSA]], named the algorithms affected by the AI labs' findings on 30 December. [[dsa|DSA]], old [[diffie-hellman|Diffie-Hellman]] groups and [[bn254|pairing-based cryptography]] are the most vulnerable and should be fixed immediately [^nsa-usg-followup]."
+    },
+    {
+     "tag": "Official",
+     "text": "Common elliptic curves smaller than [[p-384|P-384]], such as [[p-256|P-256]] and Ed25519, should be replaced quickly [^nsa-usg-followup]. The statement does not mention [[rsa|RSA]], and does not name X25519, though it is a curve of the same kind [^nsa-usg-followup] [^symbolic-followup]."
+    },
+    {
+     "tag": "Official",
+     "text": "[[nist|NIST]] has brought its retirement dates forward: curves under 384 bits are deprecated now and disallowed after 2027; RSA and larger curves are deprecated after 2028, and all old public-key methods are planned to be disallowed after 2032 [^nist-transitions]."
     },
     {
      "tag": "Reported",
-     "text": "The same report quotes a Boston Consulting Group estimate that the move costs 2.5% to 5% of a firm's yearly technology budget, more if started late [^wscn-bbg-pqc]. Speeding up the whole banking sector's move is put at about $25 billion, and one discovery-tool maker says demand has jumped sharply [^wscn-bbg-pqc]."
+     "text": "A senior US official reportedly called an attack on the most vulnerable methods \"fairly low-resource\"; a Johns Hopkins cryptographer says no public attack on DSA at standard sizes is known [^axios-nsa]. One security firm told Bloomberg it got a quarter's demand in a week [^bs-bbg-pqc]."
     },
     {
-     "tag": "Confirmed",
-     "text": "HTX, a large cryptocurrency exchange, published a post-quantum plan: [[hybrid|hybrid key exchange]] on its website, app and interfaces in early 2027, and moving its Bitcoin reserves to safer addresses by late March [^htx-pq]. It says there is no public evidence that quantum computers can yet break Bitcoin's or Ethereum's signatures [^htx-pq]."
+     "tag": "Analysis",
+     "text": "A cryptography consultancy notes the statement does not say how much security 256-bit curves have lost. It advises removing DSA and old Diffie-Hellman groups now and switching on [[hybrid|hybrid]] key exchange [^symbolic-followup]."
     }
    ]
   },
   "day": {
    "items": [
+    {
+     "when": "30 Dec",
+     "tag": "Official",
+     "text": "Five US agencies, led by the [[nsa|NSA]], named the algorithms affected by the AI labs' findings on 30 December. [[dsa|DSA]], old [[diffie-hellman|Diffie-Hellman]] groups and [[bn254|pairing-based cryptography]] are the most vulnerable and should be fixed immediately [^nsa-usg-followup]. Common curves such as [[p-256|P-256]] should be replaced quickly [^nsa-usg-followup]."
+    },
+    {
+     "when": "30 Dec",
+     "tag": "Official",
+     "text": "[[nist|NIST]] has brought its retirement dates forward: curves under 384 bits are deprecated now and disallowed after 2027; RSA and larger curves are deprecated after 2028, and all old public-key methods are planned to be disallowed after 2032 [^nist-transitions]."
+    },
+    {
+     "when": "31 Dec, 01:57 UTC",
+     "tag": "Reported",
+     "text": "A senior US official reportedly called an attack on the most vulnerable methods \"fairly low-resource\"; a Johns Hopkins cryptographer says no public attack on DSA at standard sizes is known [^axios-nsa]. One security firm told Bloomberg it got a quarter's demand in a week [^bs-bbg-pqc]."
+    },
     {
      "when": "30 Dec, 12:05 UTC",
      "tag": "Reported",
@@ -9943,9 +10066,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   },
   "audio": {
-   "recorded": "2026-12-30T15:37:25Z",
-   "update": 83,
-   "v": "83-1537",
+   "recorded": "2026-12-31T07:40:24Z",
+   "update": 84,
+   "v": "84-0740",
    "voices": [
     "emma",
     "boss"
@@ -10218,8 +10341,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ],
   "note": "Examples from public sources, not endorsements or a ranking. Absence from this list says nothing about a firm's readiness."
  }
-}
-</script>
+}</script>
 
 <script>
 {
