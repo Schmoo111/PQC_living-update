@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2026-12-31T19:33:15Z",
-  "lastMaterial": "2026-12-31T13:39:16Z",
-  "update": 85,
+  "updated": "2027-01-01T07:39:09Z",
+  "lastMaterial": "2027-01-01T07:39:09Z",
+  "update": 86,
   "level": "Accelerate",
   "levelNote": "Weak algorithms named",
   "statusLine": "US agencies have now named the weakened algorithms: rarely used ones must be fixed immediately, and common 256-bit curves such as P-256 replaced quickly. No public attack has been shown.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2027-01-01",
+   "title": "NYDFS tells regulated firms to act on the US list of weakened algorithms",
+   "body": "What's new rewritten around the NYDFS cybersecurity alert of 31 Dec 2026 (reassess exposure incl. third parties; prioritise internet-facing, high-value and sensitive systems; revisit PQC plans against NIST's revised timelines; escalate to senior management and governing bodies; no deadline). New top event card; US rules row, NYDFS explainer, watch item, risk team steps and links updated. One new source; removed day items older than 24 hours."
+  },
   {
    "date": "2026-12-31",
    "title": "Android: hybrid post-quantum key exchange from January; P-256 issuers distrusted after March",
@@ -1299,6 +1304,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "31 Dec 2026",
+   "cls": "high",
+   "label": "Confirmed",
+   "topic": "Regulators",
+   "title": "New York's financial regulator tells firms to act on the US list of weakened algorithms",
+   "text": "On 31 December New York's Department of Financial Services ([[nydfs|NYDFS]]) issued a cybersecurity alert to every organisation it regulates [^nydfs-1231]. It follows the 30 December statement from five US agencies that named the algorithms weakened by the AI labs' discoveries [^nydfs-1231] [^nsa-usg-followup].\n\nThe alert lists [[dsa|DSA]], deprecated [[diffie-hellman|Diffie-Hellman]] groups, [[bn254|pairing-based cryptography]], and prime-field curves other than [[p-384|P-384]] and P-521, such as [[p-256|P-256]] and Ed25519 [^nydfs-1231]. It asks firms to take four steps: \"Reassess exposure.\", \"Prioritize mitigation.\", \"Revisit migration plans.\" and \"Escalate significant risks.\" [^nydfs-1231]\n\nIn practice that means using asset inventories to find these algorithms, including in third-party providers' systems, and fixing internet-facing, high-value and sensitive systems first [^nydfs-1231]. Plans should be checked against [[nist|NIST]]'s revised dates and suppliers' readiness, and material risks and resource needs reported to senior management and governing bodies [^nydfs-1231]. The alert sets no deadline and cites no specific rule section [^nydfs-1231].",
+   "so": "**So what:** for a bank with a New York presence, the US agencies' list is now a supervisory expectation, not just federal advice. Expect examiners to ask for evidence of the four steps, including board reporting and supplier checks."
+  },
   {
    "date": "29–31 Dec 2026",
    "cls": "high",
@@ -2117,8 +2131,8 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ],
    [
     "United States",
-    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]; the [[fdic|FDIC]] is consulting on how its IT exams should assess post-quantum migration [^fdic-rfi], and its chairman says the move \"needs to speed up dramatically\" [^reuters-hill]; the [[fed|Federal Reserve]] chair said on 9 Dec 2026 the Fed is working with banks on preparedness and resilience, with no specific post-quantum expectation [^national-warsh] [^benzinga-warsh]; after a classified briefing from OpenAI and Anthropic on 9 Dec 2026, House Homeland Security members from both parties backed a faster federal shift, and a funding law signed on 12 Dec 2026 adds $2 billion for Pentagon cyber security and AI [^nextgov-briefing] [^wh-hr1520] [^afa-cr]; the [[fsoc|Financial Stability Oversight Council]]'s annual report, 10 Dec 2026, encourages financial firms to prioritise and invest in migration [^fsoc-2026]; California's order of 11 Dec 2026 covers state bodies only [^ca-n1626] [^ppc-ca]; at a Senate hearing on 15 Dec 2026, Federal Reserve and [[fdic|FDIC]] leaders gave no deadline for banks (reported) [^cb-senate] [^tp-senate]; the Federal Reserve is drafting messages to banks on cyber resilience [^fedscoop-senate]; on 22 Dec 2026 the leaders of the House Financial Services and Intelligence committees urged financial firms to \"immediately transition\", without a deadline [^house-fsc-letter] [^house-fsc-letter-pr]; separately, New York's utility regulator has ordered major utilities onto post-quantum encryption for their most critical systems by 15 March 2027 [^utilitydive-nypsc]; on 30 Dec 2026 five federal agencies named the weakened algorithms and NIST published tighter transition statuses [^nsa-usg-followup] [^nist-transitions]",
-    "NIST: curves under 384 bits deprecated now, disallowed after 2027; RSA and larger curves deprecated after 2028; general disallowance planned after 2032 [^nist-transitions]; Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs]; proposed rule for government contractors missed its 19 Dec 2026 date; drafting team reports by 20 Jan 2027, with compliance still by 31 Dec 2030 (reported) [^sitg-far] [^wiley-eo]; no federal bank regulator date (reported, 15 Dec 2026) [^cb-senate] [^tp-senate]"
+    "Executive Order 14412 (federal agencies) [^keyfactor]; no binding rule yet for private banks [^csis]; Treasury task force on finance-sector migration [^a-team]; NIST will soon publish a more aggressive retirement timetable [^nist-stmt]; New York's [[nydfs|NYDFS]] letter of 3 Dec 2026 asks regulated firms to speed up inventories and update risk assessments [^sidley-nydfs]; the [[fdic|FDIC]] is consulting on how its IT exams should assess post-quantum migration [^fdic-rfi], and its chairman says the move \"needs to speed up dramatically\" [^reuters-hill]; the [[fed|Federal Reserve]] chair said on 9 Dec 2026 the Fed is working with banks on preparedness and resilience, with no specific post-quantum expectation [^national-warsh] [^benzinga-warsh]; after a classified briefing from OpenAI and Anthropic on 9 Dec 2026, House Homeland Security members from both parties backed a faster federal shift, and a funding law signed on 12 Dec 2026 adds $2 billion for Pentagon cyber security and AI [^nextgov-briefing] [^wh-hr1520] [^afa-cr]; the [[fsoc|Financial Stability Oversight Council]]'s annual report, 10 Dec 2026, encourages financial firms to prioritise and invest in migration [^fsoc-2026]; California's order of 11 Dec 2026 covers state bodies only [^ca-n1626] [^ppc-ca]; at a Senate hearing on 15 Dec 2026, Federal Reserve and [[fdic|FDIC]] leaders gave no deadline for banks (reported) [^cb-senate] [^tp-senate]; the Federal Reserve is drafting messages to banks on cyber resilience [^fedscoop-senate]; on 22 Dec 2026 the leaders of the House Financial Services and Intelligence committees urged financial firms to \"immediately transition\", without a deadline [^house-fsc-letter] [^house-fsc-letter-pr]; separately, New York's utility regulator has ordered major utilities onto post-quantum encryption for their most critical systems by 15 March 2027 [^utilitydive-nypsc]; on 30 Dec 2026 five federal agencies named the weakened algorithms and NIST published tighter transition statuses [^nsa-usg-followup] [^nist-transitions]; on 31 Dec 2026 [[nydfs|NYDFS]] told regulated firms to reassess exposure to those algorithms, prioritise fixes, revisit plans against NIST's dates and escalate risks to the board [^nydfs-1231]",
+    "NIST: curves under 384 bits deprecated now, disallowed after 2027; RSA and larger curves deprecated after 2028; general disallowance planned after 2032 [^nist-transitions]; Key exchange 31 Dec 2030; signatures 31 Dec 2031 [^konfirmity]; NYDFS sets no deadline [^sidley-nydfs] [^nydfs-1231]; proposed rule for government contractors missed its 19 Dec 2026 date; drafting team reports by 20 Jan 2027, with compliance still by 31 Dec 2030 (reported) [^sitg-far] [^wiley-eo]; no federal bank regulator date (reported, 15 Dec 2026) [^cb-senate] [^tp-senate]"
    ],
    [
     "US national security",
@@ -2537,7 +2551,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "Apr 2027",
-   "text": "NYDFS annual cybersecurity certifications, where post-quantum readiness may first be tested (law-firm analysis) [^sidley-nydfs]."
+   "text": "NYDFS annual cybersecurity certifications, where readiness against its 3 and 31 December post-quantum letters may first be tested (law-firm analysis) [^sidley-nydfs] [^nydfs-1231]."
   },
   {
    "date": "Apr 2027",
@@ -3753,7 +3767,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "New York State's financial regulator. Its cyber rule, Part 500, covers many banks and insurers that operate in New York.",
    "plain": "NYDFS licenses and supervises banks, insurers and other financial firms in New York State. Its cybersecurity regulation, known as Part 500, requires covered firms to run a cyber programme, keep an asset inventory, assess risk and certify compliance each year [^sidley-nydfs].",
    "bank": "Many international banks have New York branches or subsidiaries, so NYDFS expectations reach well beyond US-headquartered firms.",
-   "deep": "On 3 December 2026 NYDFS issued an industry letter, \"Cybersecurity Advisory: Transitioning to Post-Quantum Cryptography\" [^sidley-nydfs]. It points firms to the NSA's 2 December advisory and asks them to use their Part 500 asset inventories to speed up a [[inventory|cryptographic inventory]] [^sidley-nydfs]. It strongly recommends reflecting the new findings in risk assessments, and asks firms to consider what their service providers are doing [^sidley-nydfs]. The letter is guidance: it does not change Part 500 and sets no deadline [^sidley-nydfs]. A law-firm analysis expects readiness to be tested first through annual certifications, including April 2027, and the next risk assessment cycle [^sidley-nydfs].",
+   "deep": "On 3 December 2026 NYDFS issued an industry letter, \"Cybersecurity Advisory: Transitioning to Post-Quantum Cryptography\" [^sidley-nydfs]. It points firms to the NSA's 2 December advisory and asks them to use their Part 500 asset inventories to speed up a [[inventory|cryptographic inventory]] [^sidley-nydfs]. It strongly recommends reflecting the new findings in risk assessments, and asks firms to consider what their service providers are doing [^sidley-nydfs]. The letter is guidance: it does not change Part 500 and sets no deadline [^sidley-nydfs]. A law-firm analysis expects readiness to be tested first through annual certifications, including April 2027, and the next risk assessment cycle [^sidley-nydfs].\n\nOn 31 December 2026 NYDFS issued a second alert, \"Accelerated Migration of Specific Cryptographic Algorithms to Post-Quantum Cryptography\" [^nydfs-1231]. It repeats the US agencies' 30 December list and asks firms to reassess exposure, prioritise internet-facing and high-value systems, revisit plans against NIST's revised dates, and escalate material risks to senior management and governing bodies [^nydfs-1231]. It also sets no deadline [^nydfs-1231].",
    "related": [
     "inventory",
     "nsa",
@@ -8926,6 +8940,14 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "31 Dec 2026",
    "url": "https://paymentexpert.com/2026/12/31/nsa-cryptography-alert-banks-crypto/",
    "tag": "Secondary"
+  },
+  {
+   "id": "nydfs-1231",
+   "pub": "New York State Department of Financial Services",
+   "title": "Cybersecurity Alert – Accelerated Migration of Specific Cryptographic Algorithms to Post-Quantum Cryptography",
+   "date": "31 Dec 2026",
+   "url": "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261231-Accelerated-Migration-of-Specific-Cryptographic-Algorithms-to-Post-Quantum-Cryptography",
+   "tag": "Primary"
   }
  ],
  "teams": {
@@ -9010,6 +9032,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
      "Map each market's expectations: deadlines table above.",
      "Score and rank systems by quantum risk; India's new government framework is one public example of a simple 18-question scoring method [^theprint-niti] [^itv-niti].",
      "Prepare evidence for supervisors who now check readiness directly, such as the ECB: a dated plan, inventory coverage and supplier commitments [^reuters-ecb-elderson]. An ECB supervisor now cites 2030 for critical services [^ecb-tuominen].",
+     "If you operate in New York, evidence the four steps in NYDFS's 31 December alert: exposure reassessed (suppliers included), fixes prioritised, plan checked against NIST's dates, risks escalated to the board [^nydfs-1231].",
      "Do not wait for a US supervisory date: regulators offered none on 15 December [^cb-senate] [^tp-senate]. Record which other dates your plan follows instead, and why.",
      "If you operate in the US, ask your government contacts whether a classified briefing for banks is available, and who could attend [^nyt-star].",
      "Track supervisor surveys and letters (EBA, ECB, BaFin, AMF, Bank of England and PRA, FINMA, HKMA, APRA, MAS, OSFI, NYDFS, FDIC, FSOC, RBI, Riksbank) [^sidley-nydfs] [^bafin-am] [^boursorama-amf].",
@@ -9067,6 +9090,12 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
       "https://www.bankofengland.co.uk/prudential-regulation/publication/2026/november/effective-practices-cyber-risk-and-resilience-management-relating-to-quantum-computing",
       "Official",
       "What UK supervisors look for: governance, inventory, suppliers, testing."
+     ],
+     [
+      "NYDFS alert: accelerated migration of specific algorithms (31 Dec 2026)",
+      "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261231-Accelerated-Migration-of-Specific-Cryptographic-Algorithms-to-Post-Quantum-Cryptography",
+      "Official",
+      "Four steps New York's regulator now asks of firms, following the US agencies' list."
      ],
      [
       "BaFin Supervisory Notice 11/2026 on quantum computing (German)",
@@ -10073,49 +10102,44 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-31T07:35:48Z",
+   "from": "2026-12-31T13:39:16Z",
    "items": [
     {
      "tag": "Official",
-     "text": "Google says Android phones running version 12 or newer will start using [[hybrid|hybrid post-quantum]] key exchange for app connections, rolling out through January 2027 [^android-dev-pqc]. It arrives through Google Play system updates, with nothing for users to change [^android-dev-pqc] [^aa-android-pqc]."
+     "text": "New York's financial regulator, [[nydfs|NYDFS]], issued a cyber alert on 31 December asking every firm it regulates to act on the US agencies' 30 December list of weakened algorithms [^nydfs-1231] [^nsa-usg-followup]. It is the first financial regulator to turn that list into instructions for firms [^nydfs-1231]."
     },
     {
      "tag": "Official",
-     "text": "Android will stop trusting public certificate issuers that use [[p-256|P-256]] shortly after Chrome does in March 2027, and will prefer [[p-384|P-384]] over P-256 as its fallback [^android-dev-pqc]. Google asks app makers to check any P-256 [[pinning|certificate pinning]] before March [^android-dev-pqc]."
+     "text": "NYDFS asks firms to find [[dsa|DSA]], old [[diffie-hellman|Diffie-Hellman]] groups, [[bn254|pairing-based cryptography]] and curves such as [[p-256|P-256]] and Ed25519, including in suppliers' systems [^nydfs-1231]. Internet-facing systems, high-value assets and sensitive data come first [^nydfs-1231]."
     },
     {
      "tag": "Official",
-     "text": "Google says protection depends on the bank's servers, content-delivery networks, load balancers and firewalls handling the larger post-quantum handshake [^android-dev-pqc]. Apps using their own encryption libraries do not get the update automatically [^android-dev-pqc]."
+     "text": "Firms should also check their migration plans against [[nist|NIST]]'s new retirement dates and report material encryption risks and resource needs to senior management and the board [^nydfs-1231]. The alert sets no deadline and does not change the state's cyber rule [^nydfs-1231]."
     },
     {
-     "tag": "Official",
-     "text": "Google also plans support for private [[ml-dsa|ML-DSA]] trust anchors in early 2027, and a post-quantum certificate store based on Merkle Tree Certificates later in 2027 [^android-dev-pqc]."
+     "tag": "Analysis",
+     "text": "Because many international banks have New York branches or subsidiaries, this reaches well beyond US banks [^sidley-nydfs]. It also points firms to [[cisa|CISA]]'s list of post-quantum questions to ask suppliers [^nydfs-1231]."
     }
    ]
   },
   "day": {
    "items": [
     {
+     "when": "31 Dec",
+     "tag": "Official",
+     "text": "[[nydfs|NYDFS]] told the firms it regulates to reassess exposure, prioritise fixes, revisit migration plans and escalate significant risks, following the US agencies' 30 December statement [^nydfs-1231]."
+    },
+    {
      "when": "31 Dec, 10:56 UTC",
      "tag": "Reported",
      "text": "Payments press noted that the US agencies' 30 December list and [[nist|NIST]]'s earlier retirement dates bind only US federal systems; no deadline is set for private firms [^pe-nsa-payments]. The agencies named [[dsa|DSA]], old [[diffie-hellman|Diffie-Hellman]] groups and [[bn254|pairing-based cryptography]] as most urgent, with [[p-256|P-256]] to be replaced quickly [^nsa-usg-followup]."
-    },
-    {
-     "when": "31 Dec, 07:03 UTC",
-     "tag": "Official",
-     "text": "Google's 29 December plan to bring [[hybrid|hybrid post-quantum]] key exchange to Android 12 and newer from January, and to stop trusting [[p-256|P-256]] certificate issuers after March 2027, was widely reported from 30 to 31 December [^android-dev-pqc] [^aa-android-pqc]."
-    },
-    {
-     "when": "31 Dec, 01:57 UTC",
-     "tag": "Reported",
-     "text": "A senior US official reportedly called an attack on the most vulnerable methods \"fairly low-resource\"; a Johns Hopkins cryptographer says no public attack on DSA at standard sizes is known [^axios-nsa]. One security firm told Bloomberg it got a quarter's demand in a week [^bs-bbg-pqc]."
     }
    ]
   },
   "audio": {
-   "recorded": "2026-12-31T17:47:45Z",
-   "update": 85,
-   "v": "85-1747",
+   "recorded": "2027-01-01T07:42:35Z",
+   "update": 86,
+   "v": "86-0742",
    "voices": [
     "emma",
     "boss"
