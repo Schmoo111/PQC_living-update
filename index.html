@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2027-01-01T09:33:04Z",
-  "lastMaterial": "2027-01-01T07:39:09Z",
-  "update": 86,
+  "updated": "2027-01-01T11:44:52Z",
+  "lastMaterial": "2027-01-01T11:44:52Z",
+  "update": 87,
   "level": "Accelerate",
   "levelNote": "Weak algorithms named",
   "statusLine": "US agencies have now named the weakened algorithms: rarely used ones must be fixed immediately, and common 256-bit curves such as P-256 replaced quickly. No public attack has been shown.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2027-01-01",
+   "title": "NIST lead reportedly confirms hybrids with X25519/P-256 stay allowed after 2027",
+   "body": "What's new rewritten around PostQuantum.com's 31 Dec report of Dustin Moody's pqc-forum answers (disallowed algorithm may remain a component of an approved hybrid; RFC 10042 SSH hybrids acceptable; legacy-use verification; dual signatures). New top event card (Reported, single-source); hybrid, SSH and signatures explainers and NIST watch item updated. Two new sources; removed day items older than 24 hours."
+  },
   {
    "date": "2027-01-01",
    "title": "NYDFS tells regulated firms to act on the US list of weakened algorithms",
@@ -1304,6 +1309,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "31 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
+   "topic": "Standards",
+   "title": "NIST's post-quantum lead reportedly says hybrids with X25519 or P-256 can stay after 2027",
+   "text": "After [[nist|NIST]] brought its retirement dates forward on 30 December [^nist-transitions], people asked on its public discussion list what this means for [[hybrid|hybrid]] connections. A specialist site reports that NIST's post-quantum lead replied that a retired algorithm \"may continue to be used as a component\" of an approved hybrid [^pq-nist-hybrid].\n\nIn practice, reported answers say hybrids pairing ML-KEM with X25519 or [[p-256|P-256]] can continue after 2027, as can the [[ssh|SSH]] hybrid methods in RFC 10042 [^pq-nist-hybrid] [^rfc10042]. Signatures made before an end date can still be checked as \"legacy use\", and a dual signature may keep a retired algorithm beside an approved one [^pq-nist-hybrid].\n\nThe report is single-source and the forum post itself could not be checked for this page. NIST is still revising the formal documents that will carry the new dates [^pq-nist-hybrid] [^nist-transitions].",
+   "so": "**So what:** switching on hybrid post-quantum connections now is unlikely to need undoing in 2028. Connections and certificates that rely on P-256 alone still need replacing on the 2027 timetable."
+  },
   {
    "date": "31 Dec 2026",
    "cls": "high",
@@ -2294,7 +2308,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   },
   {
    "date": "2027",
-   "text": "Whether US agencies say how much security P-256, X25519 and Ed25519 have lost, whether RSA is affected, and whether NIST's new dates are written into SP 800-131A and IR 8547 [^nsa-usg-followup] [^nist-transitions] [^symbolic-followup]."
+   "text": "Whether US agencies say how much security P-256, X25519 and Ed25519 have lost, whether RSA is affected, and whether NIST's new dates, and its reported answers on hybrids and legacy use, are written into SP 800-131A and IR 8547 [^nsa-usg-followup] [^nist-transitions] [^symbolic-followup] [^pq-nist-hybrid]."
   },
   {
    "date": "2027",
@@ -2891,7 +2905,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "An electronic seal proving who sent something and that it was not altered.",
    "plain": "Signatures protect certificates, software updates, payment messages and documents.\n\nThe risk is \"trust now, forge later\": devices that can only check old-style signatures may need physical replacement once those can be forged [^konfirmity].",
    "bank": "ATM and card-terminal firmware, HSMs, code-signing pipelines and messaging all rely on signatures, and hardware lasts for years.",
-   "deep": "Replacements are [[ml-dsa|ML-DSA]] (FIPS 204), [[hash-sigs|SLH-DSA]] (FIPS 205) and, for firmware and long-lived roots, stateful hash-based LMS or XMSS [^konfirmity]. The US deadline for federal signatures is 31 December 2031 [^konfirmity].",
+   "deep": "Replacements are [[ml-dsa|ML-DSA]] (FIPS 204), [[hash-sigs|SLH-DSA]] (FIPS 205) and, for firmware and long-lived roots, stateful hash-based LMS or XMSS [^konfirmity]. The US deadline for federal signatures is 31 December 2031 [^konfirmity].\n\nNIST's post-quantum lead reportedly said signatures made before an algorithm's end date can still be checked afterwards as legacy use, and that a dual signature may keep a retired algorithm if the other part is approved (single-source report) [^pq-nist-hybrid].",
    "related": [
     "ml-dsa",
     "hash-sigs",
@@ -3186,7 +3200,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "Running an old and a new lock together, so an attacker must break both.",
    "plain": "During the transition, connections combine a classical method (for example X25519) with a post-quantum one (ML-KEM). If either holds, the connection is safe [^cyble].",
    "bank": "Quickest win: switch it on wherever products already support it. Browsers already use it by default [^konfirmity].",
-   "deep": "Standard name in TLS: X25519MLKEM768. Chrome and Mozilla recommend server operators enable it [^thn-confirm]. It is an interim measure and not full CNSA 2.0 compliance [^konfirmity].",
+   "deep": "Standard name in TLS: X25519MLKEM768. Chrome and Mozilla recommend server operators enable it [^thn-confirm]. It is an interim measure and not full CNSA 2.0 compliance [^konfirmity].\n\nAfter NIST's 30 December 2026 change of dates, its post-quantum lead reportedly said a retired algorithm may remain one part of an approved hybrid. That would keep ML-KEM hybrids with X25519 or P-256 allowed after 2027 (single-source report) [^pq-nist-hybrid].",
    "related": [
     "key-exchange",
     "ml-kem",
@@ -4375,7 +4389,7 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "short": "The standard way administrators log in to servers remotely. OpenSSH is the most common free version.",
    "plain": "SSH (Secure Shell) creates a private, encrypted connection between an administrator and a distant server. It uses two separate locks. One protects the conversation; the other, a login key, proves who is connecting.",
    "bank": "Protect the conversation first: that is what stops [[hndl|harvest now, decrypt later]]. Then list login keys, which are often numerous and poorly tracked, and name the key type explicitly in scripts.",
-   "deep": "OpenSSH 10.0 made a [[hybrid|hybrid]] of ML-KEM and X25519 the preferred way to protect the connection, and version 10.1 warns when a server lacks post-quantum protection [^gbh-openssh].\n\nOn 3 December 2026 its developers changed the default login key from Ed25519 to [[ecdsa|ECDSA]] on the [[p-384|P-384]] curve [^gbh-openssh]. The change is in the development version, not a stable release; existing keys are unaffected and Ed25519 is still supported [^gbh-openssh]. The change does not show that Ed25519 is broken, and P-384 does not resist quantum computers [^gbh-openssh]. One developer's review says some cloud services do not accept P-384 login keys (unverified) [^devto-openssh].\n\nA hybrid login key combining ML-DSA with a traditional curve is also available in recent versions [^gbh-openssh].\n\nFreeBSD 15.2, released in December 2026, automatically creates hybrid host keys, which prove a server's identity, combining ML-DSA-44 with Ed25519 [^phoronix-fbsd].",
+   "deep": "OpenSSH 10.0 made a [[hybrid|hybrid]] of ML-KEM and X25519 the preferred way to protect the connection, and version 10.1 warns when a server lacks post-quantum protection [^gbh-openssh].\n\nOn 3 December 2026 its developers changed the default login key from Ed25519 to [[ecdsa|ECDSA]] on the [[p-384|P-384]] curve [^gbh-openssh]. The change is in the development version, not a stable release; existing keys are unaffected and Ed25519 is still supported [^gbh-openssh]. The change does not show that Ed25519 is broken, and P-384 does not resist quantum computers [^gbh-openssh]. One developer's review says some cloud services do not accept P-384 login keys (unverified) [^devto-openssh].\n\nA hybrid login key combining ML-DSA with a traditional curve is also available in recent versions [^gbh-openssh].\n\nFreeBSD 15.2, released in December 2026, automatically creates hybrid host keys, which prove a server's identity, combining ML-DSA-44 with Ed25519 [^phoronix-fbsd].\n\nThe three SSH hybrid methods (ML-KEM with P-256, P-384 or X25519) are set out in RFC 10042, an informational internet standards document [^rfc10042]. NIST's post-quantum lead reportedly called them acceptable under its rules (single-source report) [^pq-nist-hybrid].",
    "related": [
     "key-exchange",
     "hybrid",
@@ -8948,6 +8962,22 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    "date": "31 Dec 2026",
    "url": "https://www.dfs.ny.gov/industry_guidance/industry_letters/il20261231-Accelerated-Migration-of-Specific-Cryptographic-Algorithms-to-Post-Quantum-Cryptography",
    "tag": "Primary"
+  },
+  {
+   "id": "pq-nist-hybrid",
+   "pub": "PostQuantum.com",
+   "title": "NIST's Post-Quantum Lead Confirms ML-KEM Hybrids With X25519 or P-256 Stay Allowed After 2027, Including in SSH",
+   "date": "31 Dec 2026",
+   "url": "https://postquantum.com/security-pqc/nist-hybrid-key-exchange-answers/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "rfc10042",
+   "pub": "IETF (RFC Editor)",
+   "title": "RFC 10042: Post-Quantum/Traditional Hybrid Key Exchange with ML-KEM for Use in SSH",
+   "date": "Aug 2026",
+   "url": "https://www.rfc-editor.org/rfc/rfc10042.html",
+   "tag": "Primary"
   }
  ],
  "teams": {
@@ -10102,44 +10132,44 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2026-12-31T13:39:16Z",
+   "from": "2027-01-01T07:39:09Z",
    "items": [
     {
-     "tag": "Official",
-     "text": "New York's financial regulator, [[nydfs|NYDFS]], issued a cyber alert on 31 December asking every firm it regulates to act on the US agencies' 30 December list of weakened algorithms [^nydfs-1231] [^nsa-usg-followup]. It is the first financial regulator to turn that list into instructions for firms [^nydfs-1231]."
+     "tag": "Reported",
+     "text": "[[nist|NIST]]'s post-quantum lead reportedly told NIST's public discussion list that a retired algorithm \"may continue to be used as a component\" of an approved [[hybrid|hybrid]] [^pq-nist-hybrid]. That would let hybrids pairing ML-KEM with X25519 or [[p-256|P-256]], as browsers use, continue after 2027 [^pq-nist-hybrid]."
     },
     {
-     "tag": "Official",
-     "text": "NYDFS asks firms to find [[dsa|DSA]], old [[diffie-hellman|Diffie-Hellman]] groups, [[bn254|pairing-based cryptography]] and curves such as [[p-256|P-256]] and Ed25519, including in suppliers' systems [^nydfs-1231]. Internet-facing systems, high-value assets and sensitive data come first [^nydfs-1231]."
+     "tag": "Reported",
+     "text": "He also reportedly said the hybrid methods for [[ssh|SSH]], the secure log-in administrators use to manage servers, are acceptable [^pq-nist-hybrid]. These are set out in an August 2026 internet standards document, RFC 10042 [^rfc10042]."
     },
     {
-     "tag": "Official",
-     "text": "Firms should also check their migration plans against [[nist|NIST]]'s new retirement dates and report material encryption risks and resource needs to senior management and the board [^nydfs-1231]. The alert sets no deadline and does not change the state's cyber rule [^nydfs-1231]."
+     "tag": "Reported",
+     "text": "For [[signatures|digital signatures]], items signed before an algorithm's end date can reportedly still be checked afterwards as \"legacy use\" [^pq-nist-hybrid]. A dual signature may keep a retired algorithm if the other part is approved [^pq-nist-hybrid]."
     },
     {
      "tag": "Analysis",
-     "text": "Because many international banks have New York branches or subsidiaries, this reaches well beyond US banks [^sidley-nydfs]. It also points firms to [[cisa|CISA]]'s list of post-quantum questions to ask suppliers [^nydfs-1231]."
+     "text": "This rests on one specialist report of a mailing-list reply, which could not be checked directly; NIST's formal documents with the new dates are still being revised [^pq-nist-hybrid] [^nist-transitions]. It does not make P-256 on its own acceptable after 2027 [^pq-nist-hybrid] [^nsa-usg-followup]."
     }
    ]
   },
   "day": {
    "items": [
     {
+     "when": "31 Dec, 21:00 UTC",
+     "tag": "Reported",
+     "text": "A specialist site reported that [[nist|NIST]]'s post-quantum lead confirmed [[hybrid|hybrid]] connections using X25519 or [[p-256|P-256]] with ML-KEM may continue after 2027, including for [[ssh|SSH]] [^pq-nist-hybrid] [^rfc10042]. Not yet checked against the original post."
+    },
+    {
      "when": "31 Dec",
      "tag": "Official",
      "text": "[[nydfs|NYDFS]] told the firms it regulates to reassess exposure, prioritise fixes, revisit migration plans and escalate significant risks, following the US agencies' 30 December statement [^nydfs-1231]."
-    },
-    {
-     "when": "31 Dec, 10:56 UTC",
-     "tag": "Reported",
-     "text": "Payments press noted that the US agencies' 30 December list and [[nist|NIST]]'s earlier retirement dates bind only US federal systems; no deadline is set for private firms [^pe-nsa-payments]. The agencies named [[dsa|DSA]], old [[diffie-hellman|Diffie-Hellman]] groups and [[bn254|pairing-based cryptography]] as most urgent, with [[p-256|P-256]] to be replaced quickly [^nsa-usg-followup]."
     }
    ]
   },
   "audio": {
-   "recorded": "2027-01-01T07:42:35Z",
-   "update": 86,
-   "v": "86-0742",
+   "recorded": "2027-01-01T11:46:52Z",
+   "update": 87,
+   "v": "87-1146",
    "voices": [
     "emma",
     "boss"
