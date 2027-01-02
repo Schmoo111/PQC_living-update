@@ -478,15 +478,20 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  "meta": {
   "headline": "PQC Today",
   "deck": "For decades, global finance has trusted a handful of maths problems to stay unsolvable. In December 2026 that trust cracked: AI models, not quantum computers, found weaknesses in encryption in use today. Nothing is broken in practice yet, but post-quantum migration has changed from a 2030 exercise to an immediate priority.",
-  "updated": "2027-01-02T09:33:32Z",
-  "lastMaterial": "2027-01-01T11:44:52Z",
-  "update": 87,
+  "updated": "2027-01-02T11:37:25Z",
+  "lastMaterial": "2027-01-02T11:37:25Z",
+  "update": 88,
   "level": "Accelerate",
   "levelNote": "Weak algorithms named",
   "statusLine": "US agencies have now named the weakened algorithms: rarely used ones must be fixed immediately, and common 256-bit curves such as P-256 replaced quickly. No public attack has been shown.",
   "statusSub": "Status is set by this page's editor from official statements; it is not an official rating."
  },
  "log": [
+  {
+   "date": "2027-01-02",
+   "title": "White House adviser says cyber risks have eased; page catches up",
+   "body": "What's new rewritten around Kevin Hassett's 31 Dec CNBC remarks (risks smaller, 'SWAT team' response, advising a post-quantum move; no new guidance) and an unverified FT report on China speeding up. New top event card (Reported). Four new sources. Day panel unchanged (FNN item still within 24 hours)."
+  },
   {
    "date": "2027-01-01",
    "title": "NIST lead reportedly confirms hybrids with X25519/P-256 stay allowed after 2027",
@@ -1309,6 +1314,15 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   ]
  },
  "events": [
+  {
+   "date": "31 Dec 2026",
+   "cls": "med",
+   "label": "Reported",
+   "topic": "US government",
+   "title": "White House economic adviser says cyber risks have eased since the agencies' warning",
+   "text": "Kevin Hassett, director of the White House National Economic Council (the President's main economic advisory body), discussed the AI-found weaknesses on US television on 31 December [^cb-hassett] [^tb-hassett]. He said the risks are now smaller than when they first emerged, crediting a fast response across government [^cb-hassett] [^tb-hassett].\n\nHe described \"a SWAT team of people\" moving to get ahead of attackers [^cb-hassett]. One report quotes him saying \"we're advising a move to post-quantum encryption\" [^cn-hassett]. He said chief executives he speaks to worry most about the cost of security spending [^cb-hassett] [^cn-hassett].\n\nHis remarks came the day after five US agencies named the algorithms to fix immediately or replace quickly [^nsa-usg-followup]. They are a spoken view, not new guidance: no deadline or rule was announced, and the agencies' 30 December instructions stand [^cb-hassett] [^fnn-2027].",
+   "so": "**So what:** a calmer tone from the White House does not change what the agencies asked banks to do. Plans to remove the weakest algorithms now and replace P-256 within months should not be slowed."
+  },
   {
    "date": "31 Dec 2026",
    "cls": "med",
@@ -4995,6 +5009,38 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
   }
  },
  "sources": [
+  {
+   "id": "cb-hassett",
+   "pub": "Crypto Briefing",
+   "title": "Hassett says cyber risks have eased while NSA urges faster post-quantum upgrades",
+   "date": "31 Dec 2026",
+   "url": "https://cryptobriefing.com/hassett-cyber-risks-nsa-post-quantum-upgrades/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "cn-hassett",
+   "pub": "crypto.news",
+   "title": "White House adviser Hassett on post-quantum encryption",
+   "date": "31 Dec 2026",
+   "url": "https://crypto.news/post-quantum-encryption-white-house-hassett/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "tb-hassett",
+   "pub": "Times Brasil (CNBC licensee)",
+   "title": "Hassett vê menor risco cibernético apesar de alerta da NSA",
+   "date": "31 Dec 2026",
+   "url": "https://timesbrasil.com.br/mundo/hassett-ve-menor-risco-cibernetico-apesar-de-alerta-da-nsa/",
+   "tag": "Secondary"
+  },
+  {
+   "id": "cb-ft-china",
+   "pub": "Crypto Briefing (citing the Financial Times)",
+   "title": "China accelerates shift to post-quantum cryptography amid AI encryption fears: FT",
+   "date": "31 Dec 2026",
+   "url": "https://cryptobriefing.com/china-accelerates-shift-to-post-quantum-cryptography-amid-ai-encryption-fears-ft/",
+   "tag": "Secondary"
+  },
   {
    "id": "fnn-2027",
    "pub": "Federal News Network",
@@ -10140,23 +10186,23 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
  },
  "whatsnew": {
   "since": {
-   "from": "2027-01-01T07:39:09Z",
+   "from": "2027-01-01T11:44:52Z",
    "items": [
     {
      "tag": "Reported",
-     "text": "[[nist|NIST]]'s post-quantum lead reportedly told NIST's public discussion list that a retired algorithm \"may continue to be used as a component\" of an approved [[hybrid|hybrid]] [^pq-nist-hybrid]. That would let hybrids pairing ML-KEM with X25519 or [[p-256|P-256]], as browsers use, continue after 2027 [^pq-nist-hybrid]."
+     "text": "Kevin Hassett, the White House's top economic adviser, said on US television on 31 December that cyber risks have eased since the AI-found weaknesses emerged [^cb-hassett] [^tb-hassett]. He credited a fast response across government [^cb-hassett]."
     },
     {
      "tag": "Reported",
-     "text": "He also reportedly said the hybrid methods for [[ssh|SSH]], the secure log-in administrators use to manage servers, are acceptable [^pq-nist-hybrid]. These are set out in an August 2026 internet standards document, RFC 10042 [^rfc10042]."
-    },
-    {
-     "tag": "Reported",
-     "text": "For [[signatures|digital signatures]], items signed before an algorithm's end date can reportedly still be checked afterwards as \"legacy use\" [^pq-nist-hybrid]. A dual signature may keep a retired algorithm if the other part is approved [^pq-nist-hybrid]."
+     "text": "One report quotes him saying the White House is \"advising a move to post-quantum encryption\" [^cn-hassett]. He said chief executives worry most about what security will cost [^cb-hassett]."
     },
     {
      "tag": "Analysis",
-     "text": "This rests on one specialist report of a mailing-list reply, which could not be checked directly; NIST's formal documents with the new dates are still being revised [^pq-nist-hybrid] [^nist-transitions]. It does not make P-256 on its own acceptable after 2027 [^pq-nist-hybrid] [^nsa-usg-followup]."
+     "text": "His comments are not new guidance: no deadline or rule was announced [^cb-hassett] [^fnn-2027]. The agencies' 30 December list of algorithms to fix immediately, or replace quickly, still stands [^nsa-usg-followup]."
+    },
+    {
+     "tag": "Unverified",
+     "text": "A specialist site reports the Financial Times as saying China is speeding up its own move to post-quantum encryption because of AI [^cb-ft-china]. We could not check the original report."
     }
    ]
   },
@@ -10170,9 +10216,9 @@ footer{color:var(--muted);font-size:13px;border-top:1px solid var(--line);paddin
    ]
   },
   "audio": {
-   "recorded": "2027-01-02T07:44:08Z",
-   "update": 87,
-   "v": "87-0744",
+   "recorded": "2027-01-02T11:37:25Z",
+   "update": 88,
+   "v": "88-1137",
    "voices": [
     "emma",
     "boss"
